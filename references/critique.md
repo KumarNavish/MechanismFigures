@@ -1,10 +1,10 @@
 # Critique and repair
 
-You must look at the rendered files. Open `figure.png` after each render. Open each detail tile and the grayscale copy after pass C and after the last repair. A critique of the source code is not a critique of the figure.
+Inspect actual rendered outputs, including final print-size detail and grayscale where relevant. A critique of source code is not a critique of the figure.
 
 ## The seven questions
 
-Ask them in this sequence. Stop at the first failure, repair it, render and start again from question 1.
+Prioritize truth and explanatory power; repair the largest remaining weakness and inspect again.
 
 | # | Question | Test |
 |---|---|---|
@@ -26,13 +26,13 @@ Put your render adjacent to the two reference images that you studied. Ask:
 - Does my figure have more labels, more colours or more parts than the reference for the same quantity of explanation?
 - Which thing does the reference do that my figure does not?
 
-Write one sentence for each answer. Then repair the largest difference.
+Use the comparison to repair the largest meaningful difference.
 
 ## Defects and repairs
 
 | You see | Cause | Repair |
 |---|---|---|
-| The figure is a row of labelled boxes | No construction | Go back to step 4. Draw the object that the first box operates on. |
+| The figure is a row of labelled boxes | No construction | Draw the object that the first box operates on. |
 | Everything has a strong colour | No cast list | Give all context the pale context colour. Give strong colour to two things only. |
 | The eye goes to a shadow | Shadow too dark or too large | Lower `shadow` in the view, or set `shadow: false` on that part. |
 | Cells or data surfaces have uneven tones | A shadow falls on them | Set `receive: false` on those parts. |

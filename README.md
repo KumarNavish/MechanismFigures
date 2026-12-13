@@ -1,6 +1,6 @@
 <h1 align="center">MechanismFigures</h1>
 
-<p align="center"><b>An agent skill for figures that show how a system works.</b><br>Think in 3D first. Look at real published figures. Render, look, repair.</p>
+<p align="center"><b>An agent skill for figures that show how a system works.</b><br>Think in 3D first. Prefer C++ for original mechanisms. Render, look, repair.</p>
 
 <p align="center"><a href="https://kumarnavish.github.io/MechanismFigures/assets/gallery.html"><img src="assets/calibration/photonic-braids-figure.png" width="880" alt="A photonic chip drawn as two physical layers. One building block is enlarged, and its algebra is adjacent to it."></a></p>
 <p align="center"><sub>A published reference from the atlas, not an output of this skill. Sun et al., <i>Nature Communications</i> 2025, Figure 1. <a href="THIRD_PARTY.md">Source and rights</a>.</sub></p>
@@ -21,13 +21,13 @@ git clone https://github.com/KumarNavish/MechanismFigures.git && cd MechanismFig
 
 Then ask the agent: *"Use mechanism-figures. Show how [your system] works. Read the code and the paper first."*
 
-The 3D stage needs Node 22 or later and an installed Chrome or Chromium. Details: [docs/INSTALL.md](docs/INSTALL.md).
+The optional bundled 3D stage needs Node 22 or later and an installed Chrome or Chromium. Details: [docs/INSTALL.md](docs/INSTALL.md).
 
 ## What the agent gets
 
 | Part | What it is |
 |---|---|
-| **[The loop](SKILL.md)** | Six steps: write the mechanism sentence, name the cast, look at real figures, select a move, build in three passes, look and repair. |
+| **[The loop](SKILL.md)** | Understand the claim, study published references, choose an insightful construction, render and verify. |
 | **[The atlas](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** | 42 published figures, 55 images. 37 of the figures use 3D. Each one has a claim title, three places to look, the reason that it works and what to take from it. |
 | **[Fifteen moves](references/moves.md)** | Cutaway, exploded view, layer stack, ghost and focus, fixed-camera sequence, unroll pair, ray trace, field on geometry, linked zoom, state-space geometry, index to geometry, target to consequence, matched counterfactual, loop through one object, block diagram. |
 | **[The 3D stage](references/stage.md)** | A three.js studio with an orthographic camera, soft contact shadows, outlines, capped cuts, exploded parts with tethers and vector labels. One command renders a PNG, an SVG with editable labels, detail tiles, a grayscale copy and a report. |

@@ -14,7 +14,7 @@ Use the absolute path of `scripts/render.mjs` in the installed skill. The comman
 |---|---|
 | `figure.png` | The figure at 4 times screen resolution. Open it after each render. |
 | `figure.svg` | The 3D raster with the labels as editable vector text. This is the file for the paper. |
-| `figure-detail-R-C.png` | Four tiles at twice the zoom. Check joins, outlines and text. Open them after pass C and after the last repair. |
+| `figure-detail-R-C.png` | Four tiles at twice the zoom. Check joins, outlines and text. Inspect final detail and after relevant repairs. |
 | `figure-gray.png` | Grayscale copy. Check the entry point and the colour-free distinctions. |
 | `figure.report.json` | Warnings: hidden label anchors, text out of the frame, small text, text collisions. |
 

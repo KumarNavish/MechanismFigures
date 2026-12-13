@@ -1,6 +1,6 @@
 # Craft
 
-These rules make a 3D figure clear at the first look. Read them before the blockout pass.
+These are useful defaults for clear 3D figures, not a required rendering recipe. Adapt them to the science and the renderer.
 
 ## Camera
 
@@ -14,7 +14,7 @@ These rules make a 3D figure clear at the first look. Read them before the block
 
 ## Depth cues
 
-The reader gets depth from these cues, in this order of strength. Use the first three always.
+The reader gets depth from these cues, in this order of strength. Use the cues that clarify the geometry.
 
 1. **Occlusion.** Near parts cover far parts. Arrange the scene so that the important overlaps occur.
 2. **Contact shadow.** A soft shadow on the ground tells the reader that a part rests or floats. An exploded part with no shadow link looks like an error.
@@ -22,11 +22,11 @@ The reader gets depth from these cues, in this order of strength. Use the first 
 4. **Outline.** A dark thin line on silhouettes and creases separates parts that have the same tone.
 5. **Tone with distance.** Make far context lighter. Use this only for context.
 
-Do not use fog, depth of field, reflections, gloss, textures or gradients on the background. They are decoration, and they lower contrast where the mechanism is.
+Avoid decorative fog, blur, reflections, gloss, textures and background gradients. Use physically meaningful effects only when they reveal the mechanism without obscuring or changing data.
 
 ## Material and colour
 
-- Materials are matte. Roughness 0.7, no metal. A shiny highlight looks like a data value.
+- Prefer matte materials for abstract geometry. Use realistic materials when they convey the physical mechanism; avoid highlights that look like data values.
 - **Context is pale and cool, not grey.** Use `palette.context` and `palette.quiet`. Grey makes a figure look dead, and a shaded grey looks like a low data value. The contact shadow has a blue tint for the same reason.
 - **Data colour is exact.** Set `unlit: true` on a part when the reader must read a value from its colour. An unlit part has no shading, thus give it crease lines or a mesh so that its shape stays readable.
 - **One colour is the persistent object. One colour is the operation or intervention.** `palette.focus` (blue) and `palette.act` (orange) are a pair that stays distinct in grayscale and for colour-blind readers. Add a third colour only for a third entry in your cast list.

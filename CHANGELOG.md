@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2 — 2026-12-13
+
+- Prefer original C++ computational graphics for mechanisms; retain the offline stage and validated flat plots.
+- Shorten the skill to outcome-driven visual reasoning, scientific truth and rendered inspection; use guides on demand.
+
 ## 1.0.1 — 2026-11-13
 
 - **No grey.** The palette context colours are pale cool blues. The contact shadow has a blue tint (`shadowColor`). The default cap of a cut is darker and more saturated, not greyer. The guides tell the agent not to use grey.
