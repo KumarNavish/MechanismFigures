@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.2.0 — 2026-12-23
+
+One idea in one picture. The figures of 2.1.0 were still cluttered.
+
+- **Method.** One sentence, one shape that shows it, at most 3 states and about 35 words. Then take away all that can go.
+- **Examples.** The five examples are redrawn, three are new and drawn by agents with only this repository: `pin-lock` (3D), `edge-of-stability`, `rectified-flow`. The four technique scenes are removed.
+- **Kit.** `fig.save()` warns when a figure has more than 45 words.
+- **Tests.** Effort to follow 2, 3 and 3 with the repository, 7, 7 and 8 without: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.1.0 — 2026-12-23
 
 The figures of 2.0.0 looked like abstract art. The method now starts from one small real case.

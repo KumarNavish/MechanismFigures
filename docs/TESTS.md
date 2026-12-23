@@ -30,9 +30,25 @@ One new reader for each figure sees the image without caption or brief, explains
 | `collapse` | without the repository | 5 | threads, curves and fans that overlap |
 | | with 2.1.0 | 4 | arrows, rods and dots that overlap |
 
-All readers explained the mechanism correctly, so the test separates figures by effort only. The two redrawn figures for `scaling` and `descent` were made by the session that wrote the method, not by a test agent. The agents for `rope`, `spec` and `collapse` had only the repository and the brief; `rope`, `spec` and `collapse` were also used in earlier rounds, and the figures without the repository are the ones from those rounds. One reader for each figure, the same model as the agents: a direction, not a proof. Five topics (`scaling`, `descent`, `rope`, `spec`, and checkpointing) are now worked examples and cannot be used for a test again.
+All readers explained the mechanism correctly, so the test separates figures by effort only. The two redrawn figures for `scaling` and `descent` were made by the session that wrote the method, not by a test agent. The agents for `rope`, `spec` and `collapse` had only the repository and the brief; `rope`, `spec` and `collapse` were also used in earlier rounds, and the figures without the repository are the ones from those rounds. One reader for each figure, the same model as the agents: a direction, not a proof. The topics of the worked examples and cannot be used for a test again.
+
+## Round 6: one idea
+
+The owner found the figures of 2.1.0 better, but still cluttered. The method of 2.2.0 allows one idea, three states and about 35 words. Two new readers saw figures from both sides, mixed, without caption or brief. 23 December 2026, Claude Opus 5.6.
+
+| Topic | Without the repository | With 2.2.0 |
+|---|---|---|
+| `eos` | 7, cluttered | 2, not cluttered |
+| `reflow` | 7, cluttered | 3, not cluttered |
+| `collapse` | 8, cluttered | 3, mostly clean |
+
+Each figure was drawn in 60 to 110 seconds. The briefs ask for a full paper figure; the figures with the repository show one idea of the brief and leave the rest to the caption, so they are easier partly because they say less. The figures without the repository are the ones of the earlier rounds, whose agents were not asked to be simple. One reader for each figure.
+
+`eos` was drawn a second time with the same text: a good figure, but a record over time that was harder to take in. One sentence was added (draw what a teacher would draw on a whiteboard, not a record over time), and a third agent then drew nearly the same picture as the first. A brief about a pin tumbler lock tested a thing with depth: the agent chose 3D, a cutaway in three states, in under 5 minutes. No reader has rated these last figures.
 
 ## What was learned
+
+- One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
 
 - Ask a reader to explain, not to choose. Preference between two figures rewards rich pictures.
 - One small real case, carried through every step, beats a general picture. The reader checks it by eye.

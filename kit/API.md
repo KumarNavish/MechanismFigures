@@ -47,7 +47,7 @@ Meshes have `.move(v)`, `.rotate(axis, degrees, about)`, `.scale(s, about)`, `.m
 import sys; sys.path.insert(0, "<repo>/kit"); import mf
 fig = mf.Figure(180, 90)                                   # mm
 a = fig.scene("scene.cpp", "name", x, y)                   # x, y in mm from the top left
-fig.title(3, 6, "a", "The claim, as a sentence")
+fig.text(5, 7, "The state", 11, mf.INK, "bold"); fig.text(5, 13, "What happens in it", 8.5)
 a.label("mark", "words", dx=6, dy=-6, color=mf.BLUE)       # dx, dy in mm, dy down; leader=False for no line; ha, va, size, weight
 a.at((x, y, z))                                            # page position of any 3D point; label() takes points too
 a.axis((0, 0, 0), (4, 0, 0), ["0", "1", "2"], "steps", dy=3.5)   # numbers along a 3D line

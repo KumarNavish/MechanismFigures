@@ -56,13 +56,13 @@ class Repo(unittest.TestCase):
         from install import install
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(install(Path(tmp))['path'])
-            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/checkpointing/scene.cpp', 'kit/scenes/shadows/scene.cpp', 'atlas/change.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
+            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'atlas/change.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
                 self.assertTrue((dest / name).is_file(), name)
             self.assertFalse((dest / 'tools').exists())
             self.assertFalse((dest / 'tests').exists())
 
     def test_examples_are_complete(self):
-        for d in (p for p in [*(ROOT / 'examples').iterdir(), *(ROOT / 'kit/scenes').iterdir()] if p.is_dir()):
+        for d in (p for p in (ROOT / 'examples').iterdir() if p.is_dir()):
             for name in ['figure.py', 'figure.png']:
                 self.assertTrue((d / name).is_file(), f'{d.name}/{name}')
 

@@ -4,7 +4,7 @@
 |---|---|---|
 | The method | `SKILL.md`, one page | none |
 | The kit | `kit/mf.hpp`, `kit/mf.py`, and `kit/API.md` for each change that an agent can see | none |
-| Worked examples | `examples/*/figure.py`, `kit/scenes/*` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
+| Worked examples | `examples/*/figure.py`, `scene.cpp` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
 | Published figures | `assets/references.json`, `assets/calibration/` | `references/`, `assets/gallery.html`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/` with `tools/sheets.py` |
 | Install routes | `tools/agent_hosts.json`, `tools/install.py`, `tools/global_install.py` | none |
 

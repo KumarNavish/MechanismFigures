@@ -175,6 +175,7 @@ class Figure:
             if mine and under.size and (under > 30).mean() > 0.035: self.warn.append(f'"{txt}" lies on lines or edges of the picture, move it to a calm place')
         half = (full.width // 2 - 10, full.height // 2 * (full.width - 20) // full.width); sheet = Image.new("RGB", (full.width, full.height + half[1] + 30), VIOLET)
         sheet.paste(full, (0, 0)); sheet.paste(bare.resize(half), (0, full.height + 30)); sheet.paste(full.convert("L").convert("RGB").resize(half), (half[0] + 20, full.height + 30)); sheet.save(f"{name}-review.png")
+        if words > 45: self.warn.append(f"{words} words: a figure with one idea needs about 30. What can go, or move to the caption?")
         pic = sum(w * h for _, _, _, w, h in self.pictures) / (self.w * self.h)
         print(f"{name}.pdf, .png\nopen {name}-review.png: the figure, then without words, then in greyscale\nwords: {words}   scenes cover {pic:.0%} of the page")
         print("\n".join("check: " + w for w in dict.fromkeys(self.warn)) or "no layout faults found; the check does not see the picture, you must")

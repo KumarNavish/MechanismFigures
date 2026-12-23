@@ -2,8 +2,9 @@
 
 <p align="center"><b>Give an agent this link, and it draws figures that show how something works.</b></p>
 
-<p align="center"><img src="examples/double-descent/figure.png" width="900" alt="Eight noisy points fitted with 4, 8 and 800 waves. With 8 waves exactly one curve reaches every point and it goes wild; one point is raised and the whole curve is thrown. With 4 or 800 waves it hardly moves. Below, the test error with its peak at 8."></p>
-<p align="center"><sub>Why the test error peaks when a model has as many parameters as data points. <a href="examples/double-descent">Source and caption</a>.</sub></p>
+<p align="center"><img src="examples/pin-lock/figure.png" width="900" alt="Three cutaway locks. With the right key all five joints between the pins lie on one line and the plug has turned. With one cut too deep or too shallow, one red pin crosses the line and blocks it."></p>
+<p align="center"><img src="examples/double-descent/figure.png" width="900" alt="The same eight points fitted with 4, 8 and 800 parameters. With 8, the only curve that reaches all points swings wildly. With 800, many curves do and the calmest is taken."></p>
+<p align="center"><sub>One idea, one picture. <a href="examples">All eight examples with source and captions</a>.</sub></p>
 
 ## Use it
 
@@ -21,16 +22,24 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 
 ## What the agent gets
 
-- **[One page of method](SKILL.md).** Work one small real case by hand, draw the things themselves, change one thing and show what follows, then give the picture to a stranger who must explain it.
+- **[One page of method](SKILL.md).** Say the one idea in a sentence, find the shape that shows it, draw it large, take away all that can go, ask a stranger.
 - **[A C++ ray tracer and a layout tool](kit/API.md).** One header and one Python file. Surfaces, solids, cuts, glass, arrows, exact colours, vector labels, plots beside the scene, and a check of the layout. A draft takes seconds.
-- **[Five worked examples](examples)** with their source, and [four scenes](kit/scenes) that show what the ray tracer can draw.
+- **[Eight worked examples](examples)** with their short source.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).
 
-<p align="center"><img src="examples/sheet.jpg" width="900" alt="The five worked examples."></p>
+<p align="center"><img src="examples/sheet.jpg" width="900" alt="The eight worked examples."></p>
 
 ## Does it help?
 
-Agents drew three topics with and without the repository. New readers saw only the picture, without caption, and had to explain the mechanism. All readers got it right. They rated the effort 4 of 10 with the repository and 5 of 10 without it, in every topic, with one reader for each figure. This is a small difference. Drawing took 2 to 9 minutes; without the repository, earlier runs took 10 to 21. [All rounds, also the lost ones](docs/TESTS.md).
+New readers saw only the picture, without caption, and rated the effort to follow it from 1 (instant) to 10 (a puzzle).
+
+| Topic | Agent without the repository | Agent with it |
+|---|---|---|
+| Edge of stability | 7 | 2 |
+| Rectified flow | 7 | 3 |
+| Neural collapse | 8 | 3 |
+
+Drawing took 1 to 2 minutes, against 10 to 21. One AI reader for each figure. [All rounds, also the lost ones](docs/TESTS.md).
 
 A person must still check the science.
 
