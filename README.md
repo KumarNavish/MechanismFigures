@@ -2,9 +2,9 @@
 
 <p align="center"><b>Give an agent this link, and it draws figures that show how something works.</b></p>
 
-<p align="center"><img src="examples/where-it-rests/figure.png" width="900" alt="Two maps of a loss with the path of one run. The part that is sharper than two over the step size is tinted red, and it grows with the step size: the run with the larger step leaves it and rests below the border. Right: 3,280 runs that came to rest, none of them above the border that the theory gives."></p>
+<p align="center"><img src="examples/half-pipe/figure.png" width="900" alt="The same step in three valleys. In the narrow one it climbs out, in the one that just fits it swings for ever, in the wide one it settles. Right: 26 networks, none of which ends in a valley that is too narrow for its step."></p>
 <p align="center"><img src="examples/way-round/figure.png" width="900" alt="The measured loss of a network as a hill between two trained networks. The straight way in red climbs over it, the green way goes round it in the valley. Right: the loss along both ways for eight pairs of networks."></p>
-<p align="center"><sub>A real run, the hidden cause, and the prediction that it had to obey. <a href="examples">All seven examples with source and captions</a>.</sub></p>
+<p align="center"><sub>Something the body knows, computed, and the prediction beside it. <a href="examples">All eight examples with source and captions</a>.</sub></p>
 
 ## The standard
 
@@ -29,16 +29,18 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 ## What the agent gets
 
 - **[One page of method](SKILL.md).** Say why it happens and what must follow. Make it happen in the smallest real system. Record the quantity that nobody plots. Sketch several pictures of the same run and take the one in which the law is a shape. Take away what can go. Ask a stranger.
-- **[Seven worked examples](examples)** with their simulations and short source.
+- **[Eight worked examples](examples)** with their simulations and short source.
 - **[A kit](kit/API.md)** of four files. `run.hpp` runs a small system thousands of times in seconds. `mf.py` draws paper panels: maps, forbidden parts, theory lines, one run for each pixel. `mf.hpp` is a C++ ray tracer for what is truly in space, measured surfaces too. The layout is checked at each render.
 - **[Twelve theorems that come true](atlas/optimisation)**: what the theory says, and the real run or image that shows it.
 - **[Twenty-four updates on a map](atlas/contours)**: what a step of training does, drawn on the level lines of the loss.
 - **[Twenty landmark figures](atlas/landmarks)** from all sciences that made a very hard idea simple.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).
 
-<p align="center"><img src="examples/sheet.jpg" width="900" alt="The seven worked examples."></p>
+<p align="center"><img src="examples/sheet.jpg" width="900" alt="The eight worked examples."></p>
 
 ## Does it help?
+
+The numbers below are for version 3.0.0. Version 4 is a draft, and its last change is not tested: [rounds 15 and 16](docs/TESTS.md).
 
 Six new topics from optimisation and dynamics. One agent drew each with the version before, one with this one. New readers saw only the picture, 18 readings on each side.
 

@@ -5,53 +5,60 @@ license: MIT for code and text. Published reference figures keep their own licen
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "3.0.0"
+  version: "4.0.0"
 ---
 
 # Mechanism figures
 
-**Show the thing happening in a real run, the hidden cause beside it, and the prediction that it had to obey.** A reader sees why, and believes it.
+**Show the real object, a loss, a space of states, an output, so that the reader's body recognises what happens to it. Beside it, the measurement that proves it.**
 
 If there is no `kit/` folder beside this file, get it first: `git clone --depth 1 --filter=blob:none --sparse https://github.com/KumarNavish/MechanismFigures && cd MechanismFigures && git sparse-checkout set kit examples atlas`.
 
-**See the standard first.** Open [examples/sheet.jpg](examples/sheet.jpg) and [atlas/optimisation.jpg](atlas/optimisation.jpg), twelve theorems that come true. For updates also [atlas/contours.jpg](atlas/contours.jpg); for hard ideas made simple [atlas/landmarks.jpg](atlas/landmarks.jpg).
+**See the standard first.** Open [examples/sheet.jpg](examples/sheet.jpg), then [atlas/landmarks.jpg](atlas/landmarks.jpg), hard ideas made simple, and [atlas/optimisation.jpg](atlas/optimisation.jpg), theorems that come true. For updates: [atlas/contours.jpg](atlas/contours.jpg).
 
-**1. Say it in two sentences.** *It happens because ...*: at most 20 words, no symbols, as to a friend. *So if ..., then ...*: a prediction that could have failed. One figure, one such pair.
+**1. Say it in two sentences.** *It happens because ...*: at most 20 words, no symbols, as to a friend. *So if ..., then ...*: a prediction that could have failed.
 
-**2. Make it happen.** Run the smallest real system in which it happens, thousands of times: [kit/run.hpp](kit/run.hpp) does that in seconds. Or use the project's results. Record above all the quantity that nobody plots and that decides the outcome: the effective step, the sharpness, the overlap. Then turn the one knob from where nothing happens to where it does.
+**2. Find the felt image.** This step decides. Finish the sentence "it is what happens when you ..." ten times with things that hands, feet and eyes know: a stride, a shadow, a crowd at a door, a rope that is too short. Then find the view in which your real object *is* that thing: the loss is a pipe that is too narrow for the step, the states are a road with banked walls, the output has needles.
 
-**3. Look for the picture.** Put four to six pictures of the same run on one sheet with `mf.ideas(...)` and open it. A raw curve over time is rarely the one. Change the axes until the law becomes a shape: a border that no run crosses, a bar that just fits, two lines that mirror each other, a dot that leaves the crowd, a hill with a way round it.
-
-| The idea | Show | Example |
+| The body knows | It is | Example |
 |---|---|---|
-| where a process can go or stay | its map, the forbidden part tinted, a few strong paths, then every run against the same border | `where-it-rests` |
-| how two settings decide together | one run for each pixel, theory as lines over it, the problem as an object that must fit between them | `momentum-plateau` |
-| why something is sudden | the outcome above its hidden cause on one axis, one line through both at the moment | `adam-spike` `signal-escapes` |
-| what is split, kept or lost | the geometry in space, then the measured law in the same colours | `mirror` |
-| how solutions or routes lie | the measured surface in space, the routes on it, then their heights | `way-round` |
-| how a device works | cut it open: working, and stuck for one reason | `pin-lock` |
+| a stride that is too long for a valley climbs out of it | step size times curvature above 2 | `half-pipe` |
+| what is shaken ends in the wide hole | noise prefers flat minima | `marbles` |
+| a needle hurts only where it pricks | wrong labels learned, almost no harm | `needles` |
+| a corner touches first | the smallest solution is sparse | `corner` |
+| a larger floor catches more of a shadow | more parameters take in more noise | `shadow` |
+| a step straight ahead leaves the circle | two players drive each other away | `spiral` |
+| you can walk round the hill | two networks, connected at low loss | `way-round` |
+| one wrong cut and the key does not turn | a device, cut open | `pin-lock` |
 
-The best picture for your idea may be none of these. Think of what a good teacher would draw with chalk: two states, equal in all but the one thing that matters. Then let the run draw it. Choose the picture whose shape surprises, and in which you can point at the reason with a finger.
+Never draw the known thing as a stand-in. Cups, stones, trays or people make a teaching sheet that nobody believes. Write for the best three which part is which quantity, and keep the image only if:
 
-**First ask what a third dimension could carry.** A height that was measured, a direction, a part inside another: then build it in space, one body or surface with at most three things on it. Nothing? Then flat. Depth never decorates or repeats a flat panel.
+- **each part is a quantity of the problem,** and the deciding ones carry their name from the paper. A part without a quantity goes. A quantity that decides and has no part: another image.
+- **it answers the next question.** Turn the knob in your mind: the image gives the right answer by itself.
+- **the reason is a thing in the picture** that you can touch with a finger: the rim, the tip, the corner.
+- **ten words carry it**: "too narrow for the stride, so it climbs out".
+
+**3. Make it happen.** Compute the image: run the smallest real system with [kit/run.hpp](kit/run.hpp) in seconds, or use the project's results, and take each position, width and height from it. Then run the test: many cases, larger or more real than the image, in which the prediction could fail and is not built in.
 
 **4. Draw it.** Read [kit/API.md](kit/API.md) and the short source of the example nearest to yours.
 
-- One row, two panels. Left the cause, in one case. Right the consequence, in all cases, with the prediction as a dashed line that the runs could have missed. A third panel only as a second state of the left one.
-- Each panel is read in one glance: one sentence, about five labels, no two cases on top of each other. The case from the left is marked on the right. A colour means the same thing everywhere, the strongest is for the event.
-- Name each thing where it first appears: start and end, a dot, the theory. A width, size or shade that needs explaining goes.
-- Paper look: boxed axes, serif type, white ground, no grey. No headlines, legends, cards, icons, boxed formulas. The explanation goes to the caption.
-- If the effect is small, find the setting, or the quantity, in which it is large.
+- **One event, once, large.** One slip, not five; three peaks, not forty.
+- **The image takes two thirds of the width:** the same object in two or three states, same camera, one thing changed. In space if it lives in space, else flat. Matt, thin lines.
+- **Each state has its verdict, not its name**, in at most eight words: "too narrow: it climbs out".
+- **The proof is one panel at the right**, 40 to 45 mm wide: the prediction as a dashed line, named, computed, not fitted, and every run as a dot in the colours of the image. One quantity for each axis.
+- At most 35 words in all. No headlines, legends, cards, boxed formulas; no symbol that the picture does not explain. White ground, no grey, the strongest colour for the event.
 
-**5. Take away.** At print size, hide each element in your mind. If the reason and the prediction survive, delete it. Is the reason visible, or only the result? If only the result, go back to step 2.
+First put two or three images on one sheet with `mf.ideas(...)`. Take the one that you still see with closed eyes.
 
-**6. Ask a stranger.** A new agent that sees only the image is best; else ask yourself: *What happens? Why? Which prediction was tested, and could it have failed? What did you have to guess? How hard was it, from 1 to 10?* The first three answers must be your two sentences, the last at most 3. If not, take away or change the picture. Add no text.
+**5. Take away.** At print size, hide each element in your mind. If reason and prediction survive, delete it.
+
+**6. Take the words away.** The lower left of `figure-review.png` shows the figure without words. A new agent that sees only this, and is not told the topic, must say what happens, why, and what comes next, and put a finger on the reason. No agents: do it yourself. If it fails, change the picture. Add no text.
 
 ## Always true
 
-- Every point comes from a run, the data or an equation, and the caption says which. Never a result that the project does not have.
-- The theory line is computed, not fitted. If runs miss it, show that and say why.
-- The caption counts what was left out, and names a removed detail that would change the conclusion.
+- Every point comes from a run, the data or an equation, and the caption says which. Never a result that the project does not have. A small model that only illustrates is named so.
+- Runs that miss the prediction are shown, with the reason.
+- The caption counts what was left out, and says where the image stops being true.
 - Plots of the project's results stay flat and keep every value, unit and interval of the source.
 
 Deliver `figure.pdf`, `figure.png`, the source and a caption of three to five sentences that starts with the idea. If you could not open the images, say that nobody has looked at the figure.

@@ -147,6 +147,23 @@ In both rounds together, each of the 18 readings of a new figure as a main figur
 
 Limits. The readers are models, and the questions reward a tested prediction, which is what the owner asked for. One drawing for each side and topic. The new figures still take more effort than the old ones, which explain less. After round 14 one line was added (about five labels in a panel, no two cases on top of each other); that wording is not tested.
 
+## Rounds 15 and 16: does the picture stay in the mind?
+
+New questions: could you draw it from memory in a week (NAPKIN), and, for new readers who saw it without any word, will it stay in your mind (MARK). One drawing a side and topic, two readers for each drawing and kind of question, all scores 0 to 10. Readers often opened their three images together, so their answers are not independent.
+
+| Mean of 6 readings | 3.0.0 | draft of 4.0.0 |
+|---|---|---|
+| Round 15 (delay, imitation, superposition): NAPKIN | 8.0 | 8.0 |
+| MARK, without words | 7.3 | 7.5 |
+| main figure of a strong paper | 8.5 | 7.2 |
+| Round 16 (imitation, superposition, oversmoothing), after a repair: NAPKIN | 8.0 | 8.7 |
+| MARK, without words | 6.7 | 8.2 |
+| main figure of a strong paper | 8.2 | 7.0 |
+
+The 3.0.0 drawings of imitation and superposition are the same in both rounds, read again by new readers. Round 15 lost through clutter, so the method asks for one event, once. In round 16 the drawings used stand-ins (stepping stones, cups on a tray), which readers called a teaching sheet. The method now asks for the real object. **That last change is untested:** round 17 stopped after one of three drawings.
+
+A first wordless reading in round 15 was thrown away, because the pictures had been cut wrongly and still showed words. The worked examples, one reader each: NAPKIN 9.1 for the seven new or kept ones against 6.8 for the five removed, effort 2.3 against 4.0, but 7.4 against 7.8 as a main figure.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.

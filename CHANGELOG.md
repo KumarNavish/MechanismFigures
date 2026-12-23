@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.0.0 — draft on the branch `felt-image`, not released
+
+- **Method.** Step 2 asks for the everyday experience that the real object *is*, seen from the right side. One event, once, large; verdicts, not names; the reason must be visible without words.
+- **Examples.** Six new ones: `half-pipe`, `marbles`, `needles`, `corner`, `shadow`, `spiral`. `way-round` and `pin-lock` stay, five are out.
+- **Tests.** Easier to remember, but rated lower as a paper's main figure. The change that answers this is not tested. [docs/TESTS.md](docs/TESTS.md), rounds 15 and 16.
+
 ## 3.0.0 — 2026-12-23
 
 The figures now show a real run, its hidden cause and the prediction that it had to obey, in the look of a paper.

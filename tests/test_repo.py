@@ -56,7 +56,7 @@ class Repo(unittest.TestCase):
         from install import install
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(install(Path(tmp))['path'])
-            for name in ['SKILL.md', 'scripts/refs.py', 'kit/run.hpp', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'examples/where-it-rests/sim.cpp', 'atlas/change.jpg', 'atlas/landmarks.jpg', 'atlas/landmarks/panda.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
+            for name in ['SKILL.md', 'scripts/refs.py', 'kit/run.hpp', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'examples/half-pipe/sim.cpp', 'atlas/change.jpg', 'atlas/landmarks.jpg', 'atlas/landmarks/panda.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
                 self.assertTrue((dest / name).is_file(), name)
             self.assertFalse((dest / 'tools').exists())
             self.assertFalse((dest / 'tests').exists())

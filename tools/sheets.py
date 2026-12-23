@@ -14,8 +14,8 @@ ATLAS = {'inside':[('tokamak-cutaway.png','tokamak','Cut the vessel open; the sa
  ('cohen-untangling.png','cohen-untangling','Two sheets come apart, layer by layer'),('flagellar-stator.jpg','flagellar-stator','Without the part, then with it, in the same views'),('myosin-stroke.png','myosin-stroke','Two states laid over each other')],
 'space':[('weiler-gauge-mobius.png','weiler-gauge','A surface and its flat map; one lizard is followed through both'),('a4bc70a9-torus-a.png','torus','The same field on a torus and unrolled'),('safaie-dynamics.png','safaie-dynamics','One path in two planes, then aligned'),
  ('plenoxels.png','plenoxels','One ray goes through every panel'),('wolf-tomography.png','wolf-tomography','A volume and the projections that it casts'),('frenzel-chiral.png','frenzel-chiral','A field on the real structure, and its simplest path')]}
-EXAMPLES = {'where-it-rests': 'No run stops where the theory says that none can', 'momentum-plateau': 'Each pixel is a run; the problem is a bar that must fit', 'adam-spike': 'The outcome above its hidden cause, and the moment', 'way-round': 'The measured loss as a surface, two routes on it',
- 'mirror': 'The geometry, then the law in the same colours', 'signal-escapes': 'One eigenvalue leaves the crowd, and the signal appears', 'pin-lock': 'A device cut open: working, and stuck for one reason'}
+EXAMPLES = {'half-pipe': 'A stride too long for the valley climbs out of it', 'marbles': 'Shaken marbles end in the wide hole, not in a deeper one', 'needles': 'A needle hurts only where it pricks', 'corner': 'A corner touches the wall first',
+ 'shadow': 'A larger floor catches more of the shadow', 'way-round': 'You can walk round the hill', 'spiral': 'A step straight ahead leaves the circle', 'pin-lock': 'One wrong cut, and the key does not turn'}
 
 
 def place(sheet, file, x, y, w, h):

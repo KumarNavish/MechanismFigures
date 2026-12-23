@@ -278,10 +278,10 @@ def path(ax, x, y, color=RED, lw=1.1, dots=2.2, arrows=0, start=True, end=True, 
     return ln
 
 
-def theory(ax, x, y, text="", at=0.5, color=INK, **kw):
-    """The prediction: a dashed line over the runs, with its name along it."""
+def theory(ax, x, y, text="", at=0.5, color=INK, off=2.2, **kw):
+    """The prediction: a dashed line over the runs, with its name along it. off as in along()."""
     ln, = ax.plot(x, y, color=color, **{"lw": 1.1, "ls": (0, (4, 2)), "zorder": 6, **kw})
-    if text: along(ax, x, y, text, at, color)
+    if text: along(ax, x, y, text, at, color, off)
     return ln
 
 

@@ -24,6 +24,8 @@ int main() {
 
 ## figure.py
 
+The usual page: `fig = mf.Paper(171, 60)`, the image as two or three scenes in the left two thirds, each with its verdict below in 9.5 pt, `ax = fig.panel(134, 4, 35, 40, ...)` for the proof. See `examples/marbles/figure.py`.
+
 ```python
 import sys; sys.path.insert(0, "<repo>/kit"); import mf, numpy as np
 d = mf.run("sim.cpp"); mf.ideas(first_picture, second_picture, ...)            # functions that draw on the axes they get: ideas.png, to choose from
@@ -36,7 +38,7 @@ ax = fig.panel(12, 3, 60, 38, "step size $\\eta$", "loss", "(a) What it is", xsc
 | `mf.landscape(ax, f, levels=9, vmax=)` | f(x, y) as pale levels; paths stay in front |
 | `mf.heat(ax, d["map"], vmin=, vmax=, log=True, bad="#fbe3df")` `mf.scale(ax, im, "steps", (1, 10, 100))` | one value for each run, and its colour scale at the right (leave 13 mm) |
 | `mf.path(ax, x, y, mf.RED, arrows=2)` | a run: open circle at the start, a dot for each step, full circle at the end |
-| `mf.theory(ax, x, y, "2/η", at=0.6)` | the prediction, dashed, with its name along it |
+| `mf.theory(ax, x, y, "2/η", at=0.6, off=3)` | the prediction, dashed, with its name along it; off in points |
 | `mf.forbid(ax, x, y, up=True)` | tints the side where theory says that nothing can be; same tint in all panels |
 | `mf.along(ax, x, y, "words", at=0.6, color=mf.RED, off=4)` | words that follow a curve; off in points, negative for below |
 | `mf.say(ax, x, y, "words", mf.RED, to=(x1, y1), halo=False)` | words at a data point, `to=` for a thin line; no halo on a coloured map |

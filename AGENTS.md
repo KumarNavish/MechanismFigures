@@ -1,6 +1,6 @@
 # MechanismFigures
 
-**To make a figure, read [SKILL.md](SKILL.md) and follow it.** It is one page, and it tells you when to open the other files. Its seven worked examples in [examples/](examples) are the standard for a new figure.
+**To make a figure, read [SKILL.md](SKILL.md) and follow it.** It is one page, and it tells you when to open the other files. Its eight worked examples in [examples/](examples) are the standard for a new figure.
 
 If you have only the link, this gets what you need (about 10 MB, not the 50 MB of full-size reference images):
 
