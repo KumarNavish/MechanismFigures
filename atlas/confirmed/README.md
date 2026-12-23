@@ -1,103 +1,103 @@
-# Theory, confirmed
+# From theory to a real outcome
 
-The ten best figures from papers, in any science, in which a theory says what must happen and an experiment shows that it does. Best first. The rule was fixed before the search: no fame, no field, no name counts. 40 figures met in pairs, without title or caption, and readers chose the one that explains and convinces more. [The rule, the numbers and the limits](../../docs/CURATION.md#theory-confirmed-the-blind-comparison-december-2026).
+Ten figures from papers, in any science. Each holds a theoretical result and shows what really came out of it. Three new readers saw each picture alone, without title or caption: all three could say the theory and the outcome, with little effort. Easiest first. Afterwards one reader recalled all ten from a single look. [The rule, the numbers and the limits](../../docs/CURATION.md#from-theory-to-a-real-outcome-december-2026).
 
-## Press a curved shell flat, and geometry decides where it wrinkles.
+## White paint can act as a lens, if the light arrives in the right shape.
 
-![wrinkles](wrinkles.jpg)
+![light-through-paint](light-through-paint.jpg)
 
-- **Theory:** A saddle wrinkles out to its edges. A dome wrinkles in order only at its corners.
-- **Experiment:** Real plastic films, thinner than a micrometre, do exactly that, dome and saddle.
-- **How the picture does it:** Cause at the left, then simulation, experiment and theory side by side. The second row changes only the shape.
+- **Theory:** Paint scatters light, but does not destroy it. The right wave undoes the scattering.
+- **Outcome:** Through the same paint: speckle with a plain wave, one spot about 1000 times brighter with the shaped one.
+- **How the picture does it:** The cause stands above its effect. Left and right differ only in the shape of the wave.
 
-[Tobasco, Timounay, Todorova, Leggat and others, *Exact solutions for the wrinkle patterns of confined elastic shells*, 2020, Figure 1](https://arxiv.org/pdf/2004.02839#page=2) Shown here: panels A and B.
+[Vellekoop, Mosk, *Phase control algorithms for focusing light through turbid media*, 2007, Figure 1](https://arxiv.org/pdf/0710.3295#page=3)
 
-## How many kinds of light neutrinos exist? Exactly three.
+## Small models tell how good a huge one will be.
 
-![three-neutrinos](three-neutrinos.jpg)
+![small-models-tell](small-models-tell.jpg)
 
-- **Theory:** Each further kind lowers the peak. The curves for two, three and four are drawn.
-- **Experiment:** The points of four experiments lie on three, with error bars drawn ten times too long.
-- **How the picture does it:** The wrong answers are drawn too, so that the data can choose.
+- **Theory:** The error falls along one smooth curve as the computation grows.
+- **Outcome:** The curve was fitted to small models only. GPT-4, with 10,000 times more computation, lands on it.
+- **How the picture does it:** One curve, one new point in a strong colour, and a wide gap that the prediction had to cross.
 
-[ALEPH, DELPHI, L3 and OPAL Collaborations and others, *Precision Electroweak Measurements on the Z Resonance*, 2005, Figure 1.13](https://arxiv.org/pdf/hep-ex/0509008#page=36)
+[OpenAI, *GPT-4 Technical Report*, 2023, Figure 1](https://arxiv.org/pdf/2303.08774#page=3)
 
-## One layer of atoms takes 2.3% of the light, and so does the next.
+## A trained network still holds its training pictures.
 
-![one-atom-layer](one-atom-layer.jpg)
+![inside-the-weights](inside-the-weights.jpg)
 
-- **Theory:** Each layer of graphene takes the same share, and constants of nature alone fix it: πe²/ħc.
-- **Experiment:** One to five layers: each point lands on its line.
-- **How the picture does it:** The theory is a ladder of lines. A point only has to hit its step.
+- **Theory:** Long training ends at weights that are a sum over some of the training examples. So the examples can be solved for.
+- **Outcome:** Pictures computed from the weights alone, above the real training pictures: many match.
+- **How the picture does it:** What was computed stands directly above what was true, picture by picture. The reader checks by eye.
 
-[Nair, Blake, Grigorenko, Novoselov and others, *Universal Dynamic Conductivity and Quantized Visible Opacity of Suspended Graphene*, 2008, Figure 5](https://arxiv.org/pdf/0803.3718#page=3)
+[Haim, Vardi, Yehudai, Shamir, Irani, *Reconstructing Training Data from Trained Neural Networks*, 2022, Figure 1](https://arxiv.org/pdf/2206.07758#page=2)
 
-## Two stars fall towards each other: gravitational waves take their energy.
+## Let go of a hanging spring: its lower end does not fall yet.
 
-![falling-stars](falling-stars.jpg)
+![slinky-waits](slinky-waits.jpg)
 
-- **Theory:** The curve follows from the measured orbit. Without waves, the points stay on zero.
-- **Experiment:** 25 years of timing lie on the curve.
-- **How the picture does it:** The line of no effect and the line of theory start together, and the data leave one for the other.
+- **Theory:** The lower end cannot know of the release before the collapse has run down the whole spring.
+- **Outcome:** Six frames of a film: the bottom hangs still until the top arrives.
+- **How the picture does it:** A familiar toy, the same camera, and a man who does not move as the measure of height.
 
-[Weisberg, Taylor, *The Relativistic Binary Pulsar B1913+16*, 2002, Figure 2](https://arxiv.org/pdf/astro-ph/0211217#page=5)
+[Cross, Wheatland, *Modeling a falling slinky*, 2012, Figure 2](https://arxiv.org/pdf/1208.4629#page=21)
 
-## Six numbers describe the oldest light in the sky.
+## A traffic jam needs no cause, and one car can end it.
 
-![first-light](first-light.jpg)
+![one-car-ends-the-jam](one-car-ends-the-jam.jpg)
 
-- **Theory:** Sound in the young universe leaves a row of peaks. Six fitted numbers fix the curve.
-- **Experiment:** More than 2000 angular scales follow it, peak after peak.
-- **How the picture does it:** Below, only what is left when theory is taken away: noise around zero.
+- **Theory:** Even flow is unstable: small differences grow into a wave. One steady car takes the wave out.
+- **Outcome:** 21 real cars on a ring: even at the start, bunched after 93 seconds, even again with one controlled car.
+- **How the picture does it:** The same place three times. Only the gaps between the cars change.
 
-[Planck Collaboration, *Planck 2018 results. VI. Cosmological parameters*, 2018, Figure 1](https://arxiv.org/pdf/1807.06209#page=7)
+[Stern, Cui, Delle Monache, Bhadani and others, *Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments*, 2017, Figure 1](https://arxiv.org/pdf/1705.01693#page=4)
 
-## A particle is as heavy as its grip on the Higgs field is strong.
+## The outline of a flat sheet decides which way it bulges.
 
-![mass-and-higgs](mass-and-higgs.jpg)
+![outline-sets-the-shape](outline-sets-the-shape.jpg)
 
-- **Theory:** Grip and mass are proportional: one straight line for all particles.
-- **Experiment:** Six particles lie on it, from the muon to the top quark, 1600 times heavier.
-- **How the picture does it:** One line replaces six separate tests. The ratio below shows how close each one is.
+- **Theory:** Gauss and Bonnet: the curvature along the edge fixes the total curvature inside.
+- **Outcome:** Same cuts, same pull: a round sheet becomes a dome, a square a half pipe, a waisted one a saddle.
+- **How the picture does it:** Before at the left, after at the right. From row to row only the outline changes.
 
-[CMS Collaboration, *A portrait of the Higgs boson by the CMS experiment ten years after the discovery*, 2022, Figure 3, right](https://arxiv.org/pdf/2207.00043#page=10) Shown here: right panel.
+[Hong, Chi, Li, Zhu, Yin, *Boundary curvature guided shape-programming kirigami sheets*, 2021, Figure 1](https://arxiv.org/pdf/2103.11076#page=16)
 
-## A simple program recovers everything, until it suddenly recovers nothing.
+## Your friends catch the flu before you do.
 
-![edge-of-recovery](edge-of-recovery.jpg)
+![friends-first](friends-first.jpg)
 
-- **Theory:** The boundary between the two is one number computed from geometry: the yellow curve.
-- **Experiment:** Random problems switch from success (white) to failure (black) on that curve.
-- **How the picture does it:** The predicted curve is laid over the raw outcomes. Two different problems, one theory.
+- **Theory:** A friend named by a random person has more friends than average, so an epidemic arrives there earlier.
+- **Outcome:** Among 744 students the friends fell ill about two weeks earlier: an early warning.
+- **How the picture does it:** Two groups, two curves, and an arrow that names the shift between them.
 
-[Amelunxen, Lotz, McCoy, Tropp, *Living on the edge: Phase transitions in convex programs with random data*, 2013, Figure 2.4](https://arxiv.org/pdf/1303.6672#page=9)
+[Christakis, Fowler, *Social Network Sensors for Early Detection of Contagious Outbreaks*, 2010, Figure 3](https://arxiv.org/pdf/1004.4792#page=19)
 
-## In graphene, electrons act as if they had no mass, and the steps shift by a half.
+## A generator that learns only from itself decays. Some real data saves it.
 
-![half-steps](half-steps.jpg)
+![fed-on-itself](fed-on-itself.jpg)
 
-- **Theory:** Massless electrons give steps at 1/2, 3/2, 5/2. Ordinary ones give whole numbers.
-- **Experiment:** The red staircase stands on the halves. Two layers (inset) stand on whole numbers.
-- **How the picture does it:** Lines for both answers cross the plot, dashed for halves, solid for whole numbers.
+- **Theory:** Retraining is stable if enough of the data is real.
+- **Outcome:** After 20 rounds: a ruined face with only its own pictures, a sound one with half of them.
+- **How the picture does it:** One face, followed through time. The rows differ only in the share of real data.
 
-[Novoselov, Geim, Morozov, Jiang and others, *Two-Dimensional Gas of Massless Dirac Fermions in Graphene*, 2005, Figure 4](https://arxiv.org/pdf/cond-mat/0509330#page=6)
+[Bertrand, Bose, Duplessis, Jiralerspong, Gidel, *On the Stability of Iterative Retraining of Generative Models on their own Data*, 2023, Figure 1](https://arxiv.org/pdf/2310.00429#page=1)
 
-## How fast a kernel method learns can be computed before it is trained.
+## One kind of fold can make a ball, a saddle or a vase.
 
-![learning-curves](learning-curves.jpg)
+![one-fold-any-shape](one-fold-any-shape.jpg)
 
-- **Theory:** The curves come from simple statistics of the images and of the task alone.
-- **Experiment:** Trained on real images, the dots follow them, with small gaps on a few tasks.
-- **How the picture does it:** One colour for each task: line for theory, dots for the runs. Upper right, all tasks on one diagonal.
+- **Theory:** Vary the zigzag fold from cell to cell, and a flat sheet can follow a curved surface.
+- **Outcome:** Six computed patterns in green, and below them the same six folded from paper.
+- **How the picture does it:** Computed and real models in the same order and view, so that each finds its partner.
 
-[Karkada, Turnbull, Liu, Simon, *Predicting kernel regression learning curves from only raw data statistics*, 2025, Figure 3](https://arxiv.org/pdf/2510.14878#page=9)
+[Dudte, Vouga, Tachi, Mahadevan, *Programming Curvature using Origami Tessellations*, 2018, Figure 2](https://arxiv.org/pdf/1812.08922#page=14)
 
-## A bump bends a crack around itself.
+## What stays and what moves can be separated exactly.
 
-![curved-cracks](curved-cracks.jpg)
+![who-was-walking](who-was-walking.jpg)
 
-- **Theory:** Curvature alone changes the stress in the sheet, and turns the path of the crack.
-- **Experiment:** Cracks in real rubber sheets over a bump follow the computed paths.
-- **How the picture does it:** Photograph, computation, then both paths laid over each other.
+- **Theory:** A table of numbers that is a simple part plus a few large changes splits into the two, in one way only, under mild conditions.
+- **Outcome:** A film from an airport splits into the empty hall and the people who walk. The man who stands still stays in the hall.
+- **How the picture does it:** One frame, and the two parts that add up to it. Everybody can judge the result.
 
-[Mitchell, Koning, Vitelli, Irvine, *Fracture in Sheets Draped on Curved Surfaces*, 2015, Figure 3](https://arxiv.org/pdf/1512.04061#page=2) Shown here: panels a to f.
+[Candes, Li, Ma, Wright, *Robust Principal Component Analysis?*, 2009, Figure 2](https://arxiv.org/pdf/0912.3599#page=25) Shown here: columns a to c.

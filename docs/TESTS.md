@@ -93,6 +93,17 @@ One new topic, a theory with a run that can confirm it: [`collisions`](briefs/co
 
 The confirmation is seen a little better. Three of four new figures drew the wrong theory too, as the ten best teach: a flat line for the space used, under the curve that the runs follow. Of the old four, one did. Ease did not change. One new figure (effort 6, 6, 5) drew pairs as an area without saying why. One topic, so this is a sign and not a proof.
 
+## Round 11: from theory to a real outcome
+
+One new topic, [`twochoices`](briefs/twochoices.md): why looking at two queues is enough. Two agents drew it with 2.6.0, two with the new ten figures. Three new readers for each figure, picture only. 23 December 2026, Claude Opus 5.6.
+
+| | 2.6.0 | 2.7.0 |
+|---|---|---|
+| effort, 1 is best | 3, 3, 3 and 4, 5, 4 | 2, 2, 2 and 3, 3, 3 |
+| a real outcome is seen, of 10 | 8, 8, 8 and 8, 8, 8 | 7, 7, 7 and 7, 7, 7 |
+
+All twelve readers understood the idea. The new figures are easier: one picture for each state, no second plot. But their readers could not tell whether the numbers were measured or calculated. So the method now asks to mark this in the picture; that last change was not tested. One topic and two figures on each side, so this is a sign and not a proof.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
@@ -105,3 +116,4 @@ The confirmation is seen a little better. Three of four new figures drew the wro
 - A mark that is named late, or only once at the end, was the worst obstacle in most figures of round 7.
 - Examples pull every figure towards them.
 - When two parts join into one thing, each keeps its own colour, so that the reader sees where each came from (round 8).
+- A figure that wins against others can still be hard. Test ease by itself, with a limit fixed beforehand (round 11).

@@ -18,6 +18,6 @@ Needs a C++20 compiler, and Python with matplotlib, numpy and pillow.
 - Retired references do not come back. Their IDs are in `assets/references.json`.
 - The user retained twelve references on 2026-10-08. Do not remove them or change their image bytes without the user's instruction.
 - The twenty figures in `atlas/landmarks/` were asked for by the owner on 2026-12-23, who said not to select by licence and to search widely, beyond the famous ones. A new one must be easier to understand than the hardest that is there, by the test in `docs/TESTS.md`, round 8.
-- `atlas/confirmed/` holds the best figures in which an experiment confirms a theory, `atlas/optimisation/` six more. The owner asked for an objective choice: a new one enters only by the rule and the blind comparison in docs/CURATION.md, whoever wrote it.
+- `atlas/confirmed/` holds figures that join a theoretical result to its real outcome. The owner asked for an objective choice: a new one enters only by the rule and the test with three readers in docs/CURATION.md, whoever wrote it.
 - Any other new reference needs a verified licence, a source URL, a treatment note and a look at the real image. Record who selected it in `approval`.
 - The installer does not call a model, change account settings or write outside its declared paths.

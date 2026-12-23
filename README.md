@@ -30,7 +30,7 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 
 - **[One page of method](SKILL.md).** Say the one idea in a sentence, find the shape that shows it, draw it large, take away all that can go, ask a stranger.
 - **[Twenty landmark figures](atlas/landmarks)** as the standard to reach.
-- **[The ten best figures of a theory confirmed by experiment](atlas/confirmed)**, from all sciences, chosen blind by a rule fixed beforehand. [Six more](atlas/optimisation) from optimisation.
+- **[Ten figures that join a theory to what really came out of it](atlas/confirmed)**: traffic, flu, folded paper, GPT-4. Three new readers understood each one from the picture alone, and one reader recalled all ten afterwards.
 - **[A C++ ray tracer and a layout tool](kit/API.md).** One header and one Python file. Surfaces, solids, cuts, glass, arrows, exact colours, vector labels, plots beside the scene, and a check of the layout. A draft takes seconds.
 - **[Eight worked examples](examples)** with their short source.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).

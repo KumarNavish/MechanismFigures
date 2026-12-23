@@ -131,3 +131,34 @@ The owner found the twelve above not objective enough and asked for the true bes
 | 38 | `defect`, [1212.3146](https://arxiv.org/abs/1212.3146) | 1/16 | 35-40 |
 | 39 | `ponytail`, [1204.0371](https://arxiv.org/abs/1204.0371) | 0/16 | 37-40 |
 | 40 | `coin`, [2310.04153](https://arxiv.org/abs/2310.04153) | 0/16 | 36-40 |
+
+## From theory to a real outcome, December 2026
+
+The owner asked to go on until every figure truly joins a theoretical result to its practical outcome and stays in the mind without effort. The comparison above cannot show that: it says which of two figures is better, not whether either is easy. So the rule became harder, and it was again written down before the search.
+
+**Who may enter.** (1) A theoretical result, a theorem, a law or a derived prediction, that fits into one sentence. (2) The same figure shows a real outcome that follows from it: a measurement, a trained model, a thing that was built. (3) It could have failed.
+
+**Who stays.** Three new readers see the picture alone, without title or caption. All three must state the theory and the outcome correctly, checked against a key that was written before. The middle effort is at most 3 of 10, and none is above 4. Then one reader sees all figures that passed, once, and writes down from memory what they said; another reader matches these sentences to the figures. A figure that is not recalled leaves. One figure for each paper. No filling up to a round number.
+
+About 100 further papers were looked through. 52 figures met the readers, among them all six from optimisation and eight of the ten chosen above; the other two of those had failed an earlier reading by two readers (6 and 7, 7 and 7).
+
+| Figure | Paper | Effort of the three readers |
+|---|---|---|
+| `light-through-paint` | [0710.3295](https://arxiv.org/abs/0710.3295) | 2, 2, 3 |
+| `small-models-tell` | [2303.08774](https://arxiv.org/abs/2303.08774) | 3, 2, 2 |
+| `inside-the-weights` | [2206.07758](https://arxiv.org/abs/2206.07758) | 3, 3, 2 |
+| `slinky-waits` | [1208.4629](https://arxiv.org/abs/1208.4629) | 3, 3, 3 |
+| `one-car-ends-the-jam` | [1705.01693](https://arxiv.org/abs/1705.01693) | 3, 3, 3 |
+| `outline-sets-the-shape` | [2103.11076](https://arxiv.org/abs/2103.11076) | 3, 3, 3 |
+| `friends-first` | [1004.4792](https://arxiv.org/abs/1004.4792) | 3, 3, 3 |
+| `fed-on-itself` | [2310.00429](https://arxiv.org/abs/2310.00429) | 3, 3, 3 |
+| `one-fold-any-shape` | [1812.08922](https://arxiv.org/abs/1812.08922) | 4, 3, 3 |
+| `who-was-walking` | [0912.3599](https://arxiv.org/abs/0912.3599) | 3, 3, 4 |
+
+All ten were recalled, and all ten sentences found their figure.
+
+- **All sixteen earlier figures failed.** Neutrinos, graphene, the pulsar and `batch-limit` came closest (4, 4, 4). Wrinkles 4, 4, 6. Planck, the Hall steps, recovery and cracks 6 to 7. They are proofs for people who know the field. They stay in the history of this repository.
+- Easy, but not admitted: the splash that vanishes in thin air (4, 3, 3), a discovery without a theory behind it, and the bets against bookmakers (3, 3, 3), whose theory no reader could state. The panda of the landmarks also passes this limit only in part (4, 4, 3).
+- What the ten have in common: a real thing, two or three states of it, and words in the picture that name the states. What failed: panels without words, symbols, axes without names.
+- Weak points. The curve of `small-models-tell` is a law fitted to the smaller models, not derived. In `friends-first` the right panel is a fit; the left one is data. `inside-the-weights` shows the 24 best of its pictures. The theory of `one-fold-any-shape` is a construction and a computation, not a theorem for every surface.
+- Limits: arXiv only. The readers are AI models, all of one kind, and knew some of the results. Their memory of one look is better than that of a person, so the memory test is a weak one.

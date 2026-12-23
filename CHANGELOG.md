@@ -1,11 +1,20 @@
 # Changelog
 
+## 2.7.0 — 2026-12-23
+
+Ten figures that join a theory to what really came out of it, and that explain themselves.
+
+- **From theory to a real outcome.** [`atlas/confirmed/`](atlas/confirmed) is new: light through paint, a falling slinky, a jam that one car ends, friends who catch the flu first and six more. Three new readers understood each from the picture alone, and all ten were recalled after one look. Rule, numbers and limits: [docs/CURATION.md](docs/CURATION.md).
+- **Out.** The ten of 2.6.0 and the six from optimisation: none passed the harder rule.
+- **Method.** Step 2 asks for the real outcome without and with the cause, marked as measured or simulated.
+- **Tests.** One new topic: effort 2.5 against 3.7, but the outcome looked a little less certain (7 against 8 of 10): [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.6.0 — 2026-12-23
 
 The ten best figures in which an experiment confirms a theory, from all sciences, chosen blind by a rule fixed beforehand.
 
 - **Theory, confirmed.** [`atlas/confirmed/`](atlas/confirmed): wrinkles, the number of neutrinos, light through graphene, two falling stars and six more. The rule, all 40 places and the limits: [docs/CURATION.md](docs/CURATION.md).
-- **Optimisation.** The twelve of 2.5.0 met the same test. One is among the ten, six stay in [`atlas/optimisation/`](atlas/optimisation), five left.
+- **Optimisation.** The twelve of 2.5.0 met the same test. One is among the ten, six stay in `atlas/optimisation/`, five left.
 - **Method.** Step 2 asks to lay the outcome on the prediction, and to draw what a wrong theory would give.
 - **Tests.** One new topic, eight figures: the confirmation is seen a little better (8.7 against 7.9 of 10), ease is the same: [docs/TESTS.md](docs/TESTS.md).
 
@@ -13,7 +22,7 @@ The ten best figures in which an experiment confirms a theory, from all sciences
 
 Twelve figures from optimisation in which a theorem comes true.
 
-- **Theorem to practice.** [`atlas/optimisation/`](atlas/optimisation): each with what the theory says, what happened in practice, how the picture joins the two, and a link to its page in the paper. How they were chosen: [docs/CURATION.md](docs/CURATION.md).
+- **Theorem to practice.** `atlas/optimisation/`: each with what the theory says, what happened in practice, how the picture joins the two, and a link to its page in the paper. How they were chosen: [docs/CURATION.md](docs/CURATION.md).
 - **Method.** Step 2 sends an agent there when the idea is a theorem, a limit or a prediction.
 - **Tests.** One new topic against 2.4.0: equally easy to follow, a little more striking. No proof of a gain: [docs/TESTS.md](docs/TESTS.md).
 
