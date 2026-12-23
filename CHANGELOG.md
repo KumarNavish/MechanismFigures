@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.9.0 — 2026-12-23
+
+Twelve updates drawn on level lines, at the owner's request.
+
+- **An update on a map.** `atlas/contours/` is new: noise that leaves a narrow valley, two paths with the same training loss and different test loss, a memory whose map is wrong, a bat in the loss of a network and eight more. Each says what you see, how the picture does it, and whether it is measured, computed or drawn. The search: [docs/CURATION.md](docs/CURATION.md).
+- **Method.** Step 2 sends an idea about an update there. A map of two parameters is allowed for this case only.
+- **Kept.** The twelve theorems and the twenty landmarks are unchanged.
+
 ## 2.8.0 — 2026-12-23
 
 The twelve theorems that come true are back, by the owner's choice, and stay.

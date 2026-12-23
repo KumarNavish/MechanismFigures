@@ -104,6 +104,19 @@ One new topic, [`twochoices`](briefs/twochoices.md): why looking at two queues i
 
 All twelve readers understood the idea. The new figures are easier: one picture for each state, no second plot. But their readers could not tell whether the numbers were measured or calculated. So the method now asks to mark this in the picture; that last change was not tested. One topic and two figures on each side, so this is a sign and not a proof.
 
+## Round 12: updates on a map
+
+Two new topics, one figure for each side: why momentum helps and then circles ([`momentum-loop`](briefs/momentum-loop.md)), and why a few stored examples hide forgetting (after Verwimp et al. 2021, not kept as a brief). Two new readers, picture only. 23 December 2026, Claude Opus 5.6.
+
+| | 2.8.0 | 2.9.0 |
+|---|---|---|
+| effort, momentum | 5, 3 | 4, 4 |
+| effort, stored examples | 3, 3 | 4, 5 |
+| rather the main figure | 3 of 4 | 1 of 4 |
+| shows the cause more clearly | 2 of 4 | 2 of 4 |
+
+No gain was seen. Both sides drew momentum as paths on pale level lines, also without the new figures. On the second topic neither side drew a map, both drew the data and the line, and the old side had the clearer data. So the contour figures are there because the owner wants this standard, and the step that opens them is one short paragraph for ideas about updates only. One figure for each side is too few to say more.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.

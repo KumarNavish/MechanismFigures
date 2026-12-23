@@ -439,7 +439,7 @@ D. Lange, Judson-Torres, Zangle & Lex. *Aardvark: Composite Visualizations of Tr
 
 - `assets/calibration/af521a16-aardvark.jpg`: Full Figure 1 from the authors' manuscript deposited in PMC. Presented at VIS 2024; TVCG volume 31(1), January 2025. The conference/journal date distinction is retained. SHA-256 `68aa01b4f6400d42629784cf8ef55c4af63f6e4330e233df3d5c9dc430e23b8b`.
 
-# Landmark figures in `atlas/landmarks/` and `atlas/optimisation/`
+# Landmark figures in `atlas/landmarks/`, `atlas/optimisation/` and `atlas/contours/`
 
 Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.
 
@@ -475,3 +475,15 @@ Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. 
 - `atlas/optimisation/step-back.jpg`: Chavdarova, Pagliardini, Stich, Fleuret, Jaggi, *Taming GANs with Lookahead-Minmax* (2020), Figures 1 and 2. [Source](https://arxiv.org/pdf/2006.14567#page=2). Licence: not recorded. Changed: the captions are left out.
 - `atlas/optimisation/stability-line.jpg`: Cohen, Kaur, Li, Kolter, Talwalkar, *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability* (2021), Figure 6. [Source](https://arxiv.org/pdf/2103.00065#page=6). Licence: not recorded.
 - `atlas/optimisation/route-to-chaos.jpg`: Ghosh, Kwon, Wang, Ravishankar, Qu, *Learning Dynamics of Deep Linear Networks Beyond the Edge of Stability* (2025), Figure 1. [Source](https://arxiv.org/pdf/2502.20531#page=3). Licence: not recorded.
+- `atlas/contours/four-stages.jpg`: Damian, Nichani, Lee, *Self-Stabilization: The Implicit Bias of Gradient Descent at the Edge of Stability* (2022), Figure 2. [Source](https://arxiv.org/pdf/2209.15594v2#page=6). Licence: not recorded.
+- `atlas/contours/ravine.jpg`: Nemenman, *Why can SGD prefer flatter minima? A pedagogical toy model* (2026), Figure 2. [Source](https://arxiv.org/pdf/2612.27731v1#page=5). Licence: CC BY 4.0.
+- `atlas/contours/two-landings.jpg`: Nakkiran, *Learning Rate Annealing Can Provably Help Generalization, Even for Convex Problems* (2020), Figure 1. [Source](https://arxiv.org/pdf/2005.07360v1#page=1). Licence: not recorded.
+- `atlas/contours/satellite.jpg`: Betancourt, *A Conceptual Introduction to Hamiltonian Monte Carlo* (2017), Figures 13 and 16. [Source](https://arxiv.org/pdf/1701.02434v2#page=20). Licence: not recorded. Changed: two figures side by side.
+- `atlas/contours/bent-paths.jpg`: Kunstner, Balles, Hennig, *Limitations of the Empirical Fisher Approximation for Natural Gradient Descent* (2019), Figure 1. [Source](https://arxiv.org/pdf/1905.12558v3#page=2). Licence: not recorded.
+- `atlas/contours/corrected-path.jpg`: Kunin, Sagastuy-Brena, Ganguli, Yamins, Tanaka, *Neural Mechanics: Symmetry and Broken Conservation Laws in Deep Learning Dynamics* (2020), Figure 4. [Source](https://arxiv.org/pdf/2012.04728v2#page=7). Licence: not recorded.
+- `atlas/contours/half-way-back.jpg`: Zhang, Lucas, Hinton, Ba, *Lookahead Optimizer: k steps forward, 1 step back* (2019), Figure 1, left. [Source](https://arxiv.org/pdf/1907.08610v2#page=2). Licence: not recorded. Changed: the algorithm beside it is left out.
+- `atlas/contours/centre.jpg`: Izmailov, Podoprikhin, Garipov, Vetrov, Wilson, *Averaging Weights Leads to Wider Optima and Better Generalization* (2018), Figure 1. [Source](https://arxiv.org/pdf/1803.05407v3#page=2). Licence: not recorded.
+- `atlas/contours/memory-map.jpg`: Verwimp, De Lange, Tuytelaars, *Rehearsal revealed: The limits and merits of revisiting samples in continual learning* (2021), Figure 2. [Source](https://arxiv.org/pdf/2104.07446v1#page=5). Licence: not recorded.
+- `atlas/contours/two-basins.jpg`: Ainsworth, Hayase, Srinivasa, *Git Re-Basin: Merging Models modulo Permutation Symmetries* (2022), Figure 1. [Source](https://arxiv.org/pdf/2209.04836v6#page=3). Licence: CC BY 4.0.
+- `atlas/contours/two-clouds.jpg`: Yin, Gharbi, Zhang, Shechtman, Durand, Freeman, Park, *One-step Diffusion with Distribution Matching Distillation* (2023), Figure 3. [Source](https://arxiv.org/pdf/2311.18828v4#page=4). Licence: CC BY 4.0.
+- `atlas/contours/bat.jpg`: Skorokhodov, Burtsev, *Loss Patterns of Neural Networks* (2019), Figure 1. [Source](https://arxiv.org/pdf/1910.03867v3#page=1). Licence: not recorded.

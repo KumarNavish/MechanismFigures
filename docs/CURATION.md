@@ -170,3 +170,10 @@ All ten were recalled, and all ten sentences found their figure.
 ## The owner's choice, 23 December 2026
 
 After three sets the owner chose the twelve from optimisation: "this was your best set keep this one". Most of them had done poorly in both tests with readers (only `edge-of-recovery` was among the ten of the first, only `background` among the ten of the second). So those tests measure how easy a picture is for a stranger. They do not measure how much it gives to a researcher in the field: a theorem, and beside it the training run that obeys it. For references, the owner's judgement decides.
+
+## Updates on contour plots (2.9.0)
+
+The owner asked for extraordinary diagrams that show a mechanism through updates on creative and instructive contour plots. 108 papers were opened: optimisers, noise, edge of stability, meta-learning, federated, multi-task and continual learning, model averaging, games, sampling, distillation. The pages with contour or path figures were looked at, 31 figures were cut out at full size, twelve were kept. A figure stayed if the path or the place on the map shows the idea before the caption is read, and if it shows an idea that no other one shows. No test with readers chose them, and a small test saw no gain from them yet ([TESTS.md](TESTS.md), round 12).
+
+- Four are measured on real networks: `half-way-back`, `centre`, `memory-map`, `bat`. Six are computed on small examples, two are drawings (`satellite`, `two-basins`).
+- Left out although good: elastic weight consolidation (a landmark already covers forgetting), complex momentum, adaptive restart, model soups and Model Stock (the same idea as `centre`), symmetry teleportation, the octopus of saddle points, conflict-averse gradients (too many small panels), central flows, constant step size as sampling.

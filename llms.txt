@@ -6,6 +6,7 @@
 - [The method, one page](SKILL.md)
 - [The standard: twenty landmark figures](atlas/landmarks/README.md)
 - [Theorem to practice: twelve optimisation figures](atlas/optimisation/README.md)
+- [An update on a map: twelve contour figures](atlas/contours/README.md)
 - [The kit, one page](kit/API.md)
 - [Worked examples](examples/sheet.jpg)
 - [Published figures](references/atlas.md)

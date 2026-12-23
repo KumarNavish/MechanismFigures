@@ -8,6 +8,7 @@
 | Published figures | `assets/references.json`, `assets/calibration/` | `references/`, `assets/gallery.html`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/` with `tools/sheets.py` |
 | Landmark figures | `atlas/landmarks/landmarks.json` and one JPEG each | `atlas/landmarks/README.md`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/landmarks.jpg` with `tools/sheets.py` |
 | Theorem figures | `atlas/optimisation/optimisation.json` and one JPEG each | the same two tools; `atlas/optimisation.jpg` |
+| Contour figures | `atlas/contours/contours.json` and one JPEG each | the same two tools; `atlas/contours.jpg` |
 | Install routes | `tools/agent_hosts.json`, `tools/install.py`, `tools/global_install.py` | none |
 
 ```bash
