@@ -40,7 +40,7 @@ def audit(data):
             if not a.get('note'): errors.append(f'{rid}: asset has no treatment note')
     on_disk = {p.resolve() for p in (ROOT / 'assets/calibration').iterdir() if p.is_file()}
     for p in sorted(on_disk - files): errors.append('image not in the registry: ' + p.name)
-    errors += ['landmark without an image: ' + m['id'] for m in landmarks() if not (ROOT / f'atlas/landmarks/{m["id"]}.jpg').is_file()]
+    errors += [f'landmark without an image: {m["id"]}' for name in PAGES for m in landmarks(name) if not (ROOT / f'atlas/{name}/{m["id"]}.jpg').is_file()]
     retired = set(data.get('retired_ids', []))
     for rid in sorted(retired & seen): errors.append('retired reference is back: ' + rid)
     return errors
@@ -80,16 +80,22 @@ def atlas(data):
     return '\n'.join(out) + '\n'
 
 
-def landmarks():
-    return json.loads((ROOT / 'atlas/landmarks/landmarks.json').read_text())
+def landmarks(name='landmarks'):
+    return json.loads((ROOT / f'atlas/{name}/{name}.json').read_text())
 
 
-def landmark_page():
-    out = ['# A very hard idea in a very simple picture', '',
-           'Twenty figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.', '']
-    for m in landmarks():
-        out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '', m['how'], '', f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})' + (f' Shown here: {m["treatment"]}.' if m.get('treatment') else ''), '']
+def landmark_page(name, title, intro):
+    out = [f'# {title}', '', intro, '']
+    for m in landmarks(name):
+        out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '']
+        if 'theory' in m: out += [f'- **Theory:** {m["theory"]}', f'- **Practice:** {m["practice"]}', f'- **How the picture does it:** {m["how"]}', '']
+        else: out += [m['how'], '']
+        out += [f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})' + (f' Shown here: {m["treatment"]}.' if m.get('treatment') else ''), '']
     return '\n'.join(out).rstrip() + '\n'
+
+
+PAGES = {'landmarks': ('A very hard idea in a very simple picture', 'Twenty figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.'),
+         'optimisation': ('A theorem that comes true', 'Twelve figures from optimisation papers. In each, the theory says what must happen, and a real run or a real image shows that it does. Best first, by two readers who saw only the pictures.')}
 
 
 def third_party(data):
@@ -107,9 +113,9 @@ def third_party(data):
                 f'**{rt["status"]}**' + (f' · [{rt["license"]}]({rt["license_url"]})' if rt.get('license_url') else '') + f'. {rt["note"]}', '']
         out += [f'- `{a["path"]}`: {a["note"]} SHA-256 `{a["sha256"]}`.' for a in r['assets']]
         out.append('')
-    out += ['# Landmark figures in `atlas/landmarks/`', '',
+    out += ['# Landmark figures in `atlas/landmarks/` and `atlas/optimisation/`', '',
             'Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.', '']
-    out += [f'- `atlas/landmarks/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' + (f' Changed: {m["treatment"]}.' if m.get('treatment') else '') for m in landmarks()]
+    out += [f'- `atlas/{name}/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' + (f' Changed: {m["treatment"]}.' if m.get('treatment') else '') for name in PAGES for m in landmarks(name)]
     return '\n'.join(out).rstrip() + '\n'
 
 
@@ -157,7 +163,7 @@ def gallery(data):
 def build(check=False):
     data = load()
     errors = audit(data)
-    outputs = {ROOT / 'references/atlas.md': atlas(data), ROOT / 'THIRD_PARTY.md': third_party(data), ROOT / 'assets/gallery.html': gallery(data), ROOT / 'atlas/landmarks/README.md': landmark_page()}
+    outputs = {ROOT / 'references/atlas.md': atlas(data), ROOT / 'THIRD_PARTY.md': third_party(data), ROOT / 'assets/gallery.html': gallery(data), **{ROOT / f'atlas/{name}/README.md': landmark_page(name, *text) for name, text in PAGES.items()}}
     for r in data['references']:
         outputs[ROOT / 'references/cases' / (r['id'] + '.md')] = case(r, data['moves'])
     stale = [p for p in (ROOT / 'references/cases').glob('*.md') if p not in outputs]

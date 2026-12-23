@@ -69,6 +69,18 @@ Two new topics: [`softlabels`](briefs/softlabels.md), [`luckypick`](briefs/lucky
 
 One topic became better, one slightly worse, where the 2.4.0 figure used one colour for two parts that join. One figure for each cell: too few to prove a gain. The bar for a new landmark: the readers of the second search ([CURATION.md](CURATION.md)) gave the hardest one, `electrons`, a clarity of 6.
 
+## Round 9: twelve theorems that come true
+
+One new topic, a theorem: [`momentum`](briefs/momentum.md). One agent drew it with 2.4.0, one with 2.5.0. Two new readers saw both, picture only, in opposite order. 23 December 2026, Claude Opus 5.6.
+
+| Topic | | 2.4.0 | 2.5.0 |
+|---|---|---|---|
+| `momentum` | effort | 4 and 3 | 3 and 4 |
+| | how striking | 6 and 6 | 7 and 7 |
+| | the prediction is seen to come true | 6 and 6 | 6 and 5 |
+
+No clear gain. Both readers said the same of both figures: nothing marks the prediction as a prediction, made before the result. Therefore step 2 now asks to name it as one. That last wording is not tested.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.

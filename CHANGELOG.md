@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.0 — 2026-12-23
+
+Twelve figures from optimisation in which a theorem comes true.
+
+- **Theorem to practice.** [`atlas/optimisation/`](atlas/optimisation): each with what the theory says, what happened in practice, how the picture joins the two, and a link to its page in the paper. How they were chosen: [docs/CURATION.md](docs/CURATION.md).
+- **Method.** Step 2 sends an agent there when the idea is a theorem, a limit or a prediction.
+- **Tests.** One new topic against 2.4.0: equally easy to follow, a little more striking. No proof of a gain: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.4.0 — 2026-12-23
 
 Twenty landmark figures, from a search idea by idea across the sciences.

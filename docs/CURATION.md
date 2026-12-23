@@ -61,3 +61,14 @@ The owner found the first sixteen not ambitious enough and the search not though
 - Voting and distillation now have one figure each. On replay and drift `two-tasks` is still the best that was found.
 - What the best do: turn one knob until two things become one; put the cause beside its effect; take the suspect away and put it elsewhere; carry one object through.
 - Limits: all sources are on arXiv, because the sites of journals and archives could not be opened. The readers are AI models and knew nearly all the figures, so the scores are generous.
+
+## Twelve theorems that come true, December 2026
+
+The owner asked for optimisation figures that carry a theoretical result to a practical outcome. The search went theorem by theorem: stability limits, saddles, noise and batch size, scaling with width, implicit bias, minimax games, convex recovery, momentum. 88 papers from arXiv were looked through page by page, and about 70 figures were cut out.
+
+- 25 finalists and three of the landmarks went to two readers who saw only the pictures. They rated clarity, depth and insight as before, and how directly the picture ties the theory to the outcome.
+- The first two are the closest union of theory and result: `edge-of-recovery`, where the predicted curve lies on the measured one, and `rank-collapse`, where cause and failure share an axis.
+- `head-scan` and `stability-line` have a clarity of only 6, because the paper names their parts in the caption. They stayed for what they show, and the sheet names the parts.
+- Left out: the path that joins two minima (among the clearest of all, but an observation, not a prediction), the thin band around a saddle, slow escape from saddles, lazy training, the ensemble against its kernel. Good theory, but the reader had to know it first, or saw no outcome.
+- `route-to-chaos` is a linear network, not a practical one. `batch-limit` has two tasks that lie more than ten times off its line. `rank-collapse` shows cause and failure together, not a proof that one makes the other.
+- Limits: arXiv only, and the readers are AI models that knew most of the figures.
