@@ -88,14 +88,15 @@ def landmark_page(name, title, intro):
     out = [f'# {title}', '', intro, '']
     for m in landmarks(name):
         out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '']
-        if 'theory' in m: out += [f'- **Theory:** {m["theory"]}', f'- **Practice:** {m["practice"]}', f'- **How the picture does it:** {m["how"]}', '']
+        if 'theory' in m: out += [f'- **Theory:** {m["theory"]}', f'- **Experiment:** {m["practice"]}', f'- **How the picture does it:** {m["how"]}', '']
         else: out += [m['how'], '']
         out += [f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})' + (f' Shown here: {m["treatment"]}.' if m.get('treatment') else ''), '']
     return '\n'.join(out).rstrip() + '\n'
 
 
 PAGES = {'landmarks': ('A very hard idea in a very simple picture', 'Twenty figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.'),
-         'optimisation': ('A theorem that comes true', 'Twelve figures from optimisation papers. In each, the theory says what must happen, and a real run or a real image shows that it does. Best first, by two readers who saw only the pictures.')}
+         'confirmed': ('Theory, confirmed', 'The ten best figures from papers, in any science, in which a theory says what must happen and an experiment shows that it does. Best first. The rule was fixed before the search: no fame, no field, no name counts. 40 figures met in pairs, without title or caption, and readers chose the one that explains and convinces more. [The rule, the numbers and the limits](../../docs/CURATION.md#theory-confirmed-the-blind-comparison-december-2026).'),
+         'optimisation': ('A theorem that comes true', 'Six more from optimisation, chosen in the same blind comparison as [the ten best](../confirmed) and best first. In each, the theory says what must happen, and a real run shows that it does.')}
 
 
 def third_party(data):
@@ -113,7 +114,7 @@ def third_party(data):
                 f'**{rt["status"]}**' + (f' · [{rt["license"]}]({rt["license_url"]})' if rt.get('license_url') else '') + f'. {rt["note"]}', '']
         out += [f'- `{a["path"]}`: {a["note"]} SHA-256 `{a["sha256"]}`.' for a in r['assets']]
         out.append('')
-    out += ['# Landmark figures in `atlas/landmarks/` and `atlas/optimisation/`', '',
+    out += ['# Landmark figures in `atlas/landmarks/`, `atlas/confirmed/` and `atlas/optimisation/`', '',
             'Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.', '']
     out += [f'- `atlas/{name}/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' + (f' Changed: {m["treatment"]}.' if m.get('treatment') else '') for name in PAGES for m in landmarks(name)]
     return '\n'.join(out).rstrip() + '\n'

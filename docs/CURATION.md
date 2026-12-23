@@ -72,3 +72,62 @@ The owner asked for optimisation figures that carry a theoretical result to a pr
 - Left out: the path that joins two minima (among the clearest of all, but an observation, not a prediction), the thin band around a saddle, slow escape from saddles, lazy training, the ensemble against its kernel. Good theory, but the reader had to know it first, or saw no outcome.
 - `route-to-chaos` is a linear network, not a practical one. `batch-limit` has two tasks that lie more than ten times off its line. `rank-collapse` shows cause and failure together, not a proof that one makes the other.
 - Limits: arXiv only, and the readers are AI models that knew most of the figures.
+
+## Theory, confirmed: the blind comparison, December 2026
+
+The owner found the twelve above not objective enough and asked for the true best in any science. The rule was written down before the first candidate was opened.
+
+**Who may enter.** (A) The theory gives the curve, the number or the shape without a fit to the data shown; if something is fitted, it is named. (B) Prediction and measurement stand in the same figure. (C) The figure could have come out against the theory.
+
+**Who wins.** Readers see two figures at a time, without title, author or caption, and choose the one from which they understand the prediction better and see the confirmation better. Fame, field and names do not count. The places come from all choices together (Bradley-Terry).
+
+55 papers were looked through page by page, from relativity to embryos and language models. 27 figures were admitted and met the twelve of the last search: eight AI readers, 320 choices, each pair twice with left and right exchanged. Then one figure was replaced and two more readers made 56 choices. In 164 of 180 pairs both readers chose the same figure.
+
+- The gravitational wave of the landmarks won all its 16 choices, but broke rule B on a second look: its measured curve is a reconstruction from the model. It left the comparison, and its 16 choices are not counted. The paper's raw signal took its place and came 16th.
+- One figure for each paper. `wrinkle3` and `collider` are therefore not in the set. After the tenth there is a clear gap, so there are ten and not twelve.
+- Two further readers explained the first ones alone, without a caption: `cracks` was not among them, the other nine were understood correctly by both. Effort 2 to 4 of 10, but 6 and 7 for `hall` and 7 and 7 for `curves`.
+- `planck` has six fitted numbers. `curves` misses on a few tasks. Two famous tests are missing. For the first photograph of a black hole, picture and simulation stand in two figures. For starlight bent at the sun, no figure was found that shows both.
+- Limits: arXiv only; one kind of AI model as reader, which knew many of the figures; places next to each other are often not distinguishable, as the last column shows.
+
+| Place | Figure | Choices won | Likely place |
+|---|---|---|---|
+| 1 | `wrinkle1`, [2004.02839](https://arxiv.org/abs/2004.02839) | 18/18 | 1-2 |
+| 2 | `neutrinos`, [hep-ex/0509008](https://arxiv.org/abs/hep-ex/0509008) | 18/18 | 1-3 |
+| 3 | `layers`, [0803.3718](https://arxiv.org/abs/0803.3718) | 14/16 | 2-6 |
+| 4 | `pulsar`, [astro-ph/0211217](https://arxiv.org/abs/astro-ph/0211217) | 16/16 | 3-7 |
+| 5 | `planck`, [1807.06209](https://arxiv.org/abs/1807.06209) | 18/18 | 4-10 |
+| 6 | `higgs`, [2207.00043](https://arxiv.org/abs/2207.00043) | 16/18 | 4-11 |
+| 7 | `edge-of-recovery` | 22/26 | 4-10 |
+| 8 | `hall`, [cond-mat/0509330](https://arxiv.org/abs/cond-mat/0509330) | 16/18 | 4-9 |
+| 9 | `wrinkle3`, [2004.02839](https://arxiv.org/abs/2004.02839) | 15/20 | 5-12 |
+| 10 | `collider`, [hep-ex/0509008](https://arxiv.org/abs/hep-ex/0509008) | 17/18 | 4-12 |
+| 11 | `curves`, [2510.14878](https://arxiv.org/abs/2510.14878) | 23/28 | 7-11 |
+| 12 | `cracks`, [1512.04061](https://arxiv.org/abs/1512.04061) | 13/24 | 10-13 |
+| 13 | `embryo`, [1612.08084](https://arxiv.org/abs/1612.08084) | 14/20 | 13-16 |
+| 14 | `kamland`, [0801.4589](https://arxiv.org/abs/0801.4589) | 12/24 | 13-18 |
+| 15 | `star`, [1807.09409](https://arxiv.org/abs/1807.09409) | 10/16 | 13-17 |
+| 16 | `gwave`, [1602.03837](https://arxiv.org/abs/1602.03837) | 4/24 | 14-18 |
+| 17 | `golden`, [1103.3694](https://arxiv.org/abs/1103.3694) | 13/24 | 13-18 |
+| 18 | `flatround`, [1108.2118](https://arxiv.org/abs/1108.2118) | 7/14 | 15-20 |
+| 19 | `locked`, [0804.1621](https://arxiv.org/abs/0804.1621) | 14/26 | 18-21 |
+| 20 | `catapult` | 7/16 | 18-24 |
+| 21 | `bigger-batch` | 8/16 | 19-27 |
+| 22 | `tune-small` | 6/16 | 18-27 |
+| 23 | `rank-collapse` | 8/16 | 21-28 |
+| 24 | `stability-line` | 2/16 | 22-27 |
+| 25 | `batch-limit` | 7/16 | 21-31 |
+| 26 | `digits`, [2006.13198](https://arxiv.org/abs/2006.13198) | 7/16 | 21-29 |
+| 27 | `supernova`, [1512.04654](https://arxiv.org/abs/1512.04654) | 3/14 | 23-32 |
+| 28 | `background` | 6/16 | 23-33 |
+| 29 | `sleeve`, [1503.05030](https://arxiv.org/abs/1503.05030) | 3/16 | 24-33 |
+| 30 | `head-scan` | 6/16 | 25-33 |
+| 31 | `route-to-chaos` | 4/16 | 25-34 |
+| 32 | `step-back` | 3/16 | 28-35 |
+| 33 | `language`, [2602.07488](https://arxiv.org/abs/2602.07488) | 5/16 | 26-35 |
+| 34 | `twod`, [cond-mat/0605291](https://arxiv.org/abs/cond-mat/0605291) | 2/16 | 30-37 |
+| 35 | `cloak`, [2507.03360](https://arxiv.org/abs/2507.03360) | 1/16 | 30-38 |
+| 36 | `rna`, [cond-mat/0512266](https://arxiv.org/abs/cond-mat/0512266) | 0/16 | 34-38 |
+| 37 | `rare-classes` | 1/16 | 35-40 |
+| 38 | `defect`, [1212.3146](https://arxiv.org/abs/1212.3146) | 1/16 | 35-40 |
+| 39 | `ponytail`, [1204.0371](https://arxiv.org/abs/1204.0371) | 0/16 | 37-40 |
+| 40 | `coin`, [2310.04153](https://arxiv.org/abs/2310.04153) | 0/16 | 36-40 |

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.6.0 — 2026-12-23
+
+The ten best figures in which an experiment confirms a theory, from all sciences, chosen blind by a rule fixed beforehand.
+
+- **Theory, confirmed.** [`atlas/confirmed/`](atlas/confirmed): wrinkles, the number of neutrinos, light through graphene, two falling stars and six more. The rule, all 40 places and the limits: [docs/CURATION.md](docs/CURATION.md).
+- **Optimisation.** The twelve of 2.5.0 met the same test. One is among the ten, six stay in [`atlas/optimisation/`](atlas/optimisation), five left.
+- **Method.** Step 2 asks to lay the outcome on the prediction, and to draw what a wrong theory would give.
+- **Tests.** One new topic, eight figures: the confirmation is seen a little better (8.7 against 7.9 of 10), ease is the same: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.5.0 — 2026-12-23
 
 Twelve figures from optimisation in which a theorem comes true.

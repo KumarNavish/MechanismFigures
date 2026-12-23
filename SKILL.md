@@ -5,7 +5,7 @@ license: MIT for code and text. Published reference figures keep their own licen
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "2.5.0"
+  version: "2.6.0"
 ---
 
 # Mechanism figures
@@ -18,7 +18,7 @@ If there is no `kit/` folder beside this file, get it first: `git clone --depth 
 
 **2. Find the picture of that sentence.** First open [atlas/landmarks.jpg](atlas/landmarks.jpg): twenty figures from papers that made a very hard idea simple. Yours must reach this standard. In each, one thing stays the same, one thing changes, and the change is the idea. Four ways to do it: turn one knob until two things become one (`cannon`), put the cause beside its effect (`black-hole`, `waves`), take the suspect away and put it elsewhere (`clever`), carry one object through (`owls`). The best use things that everybody knows: a throw, an owl, a cat, faces. Say for your sentence what stays the same, what changes, and which familiar thing can stand in the picture: *The cat sat on the ...* with its real next words, not word 1 to word 12. Take their thinking, not their style.
 
-Is your idea a theorem or a prediction? Open [atlas/optimisation.jpg](atlas/optimisation.jpg) too: twelve theorems that come true. Show the prediction, named as one, under the real outcome.
+Does something real confirm a prediction? Open [atlas/confirmed.jpg](atlas/confirmed.jpg) too: ten best. Lay the outcome on the prediction, name both, draw what a wrong theory would give.
 
 Then take the smallest real case and compute it: 8 points, 5 keys, 4 words, 16 layers. Think of five pictures in one line each. For each ask: is the consequence **visible as a shape**, before a word is read? A curve that shoots away, one bar that is left alone, an angle that stays, a pile half as high. Take the one that a good teacher would draw on a whiteboard: the thing at the moment when it happens, with the fewest marks. Not a record of it over time, not a plot of a result.
 

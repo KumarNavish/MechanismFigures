@@ -81,6 +81,18 @@ One new topic, a theorem: [`momentum`](briefs/momentum.md). One agent drew it wi
 
 No clear gain. Both readers said the same of both figures: nothing marks the prediction as a prediction, made before the result. Therefore step 2 now asks to name it as one. That last wording is not tested.
 
+## Round 10: a prediction, confirmed
+
+One new topic, a theory with a run that can confirm it: [`collisions`](briefs/collisions.md). Four agents drew it with 2.5.0, four with 2.6.0. Three new readers for each figure, picture only, in different orders: 12 readings on each side. 23 December 2026, Claude Opus 5.6.
+
+| Mean of 12 readings | 2.5.0 | 2.6.0 |
+|---|---|---|
+| effort, 1 is best | 3.4 | 3.5 |
+| the prediction is seen to come true, of 10 | 7.9 | 8.7 |
+| how striking, of 10 | 7.8 | 7.6 |
+
+The confirmation is seen a little better. Three of four new figures drew the wrong theory too, as the ten best teach: a flat line for the space used, under the curve that the runs follow. Of the old four, one did. Ease did not change. One new figure (effort 6, 6, 5) drew pairs as an area without saying why. One topic, so this is a sign and not a proof.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
