@@ -1,0 +1,25 @@
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parents[2] / "kit"))
+import mf
+fig = mf.Figure(180, 110)
+a = fig.scene("scene.cpp", "all", 9, 8); b = fig.scene("scene.cpp", "few", 9, 61)
+fig.title(3, 6, "a", "Going back needs the input of every layer, so all 16 wait in memory")
+a.label("peak", "16 held at once", dx=24, dy=4, weight="bold")
+a.label("path", "forward", dx=-9, dy=-5); a.label((24, 5.92, 0.55), "backward", dx=9, dy=-4)
+a.label((30.5, 0.74, 0.3), "one stored input", dx=9, dy=-5, color=mf.BLUE)
+fig.title(3, 59, "b", "Keep 4 and run the others again, one group at a time: only 7 wait")
+b.label("peak", "7 held at once", dx=7, dy=-5, weight="bold")
+b.label((24.5, 6.96, 0.6), "3 layers run again", dx=10, dy=-1.4, color=mf.ORANGE)
+for s, steps in ((a, 32), (b, 44)):
+    s.label("first", "layer 1", dx=-1, dy=0, leader=False, color=mf.SOFT); s.label("last", "layer 16", dx=-1, dy=0, leader=False, color=mf.SOFT)
+    s.label((steps, 0, 0), f"step {steps}", dx=1.5 if steps < 40 else -9, dy=-1.5 if steps < 40 else -9, leader=False, color=mf.SOFT)
+
+fig.title(138, 6, "c", "Why 4? Fewer kept,\nmore to redo at once")
+ax = fig.plot(140, 34, 37, 64); kept = [1, 2, 4, 8, 16]; x = range(5)
+redo = [16 // k - 1 for k in kept]
+ax.bar(x, kept, 0.74, color=mf.BLUE); ax.bar(x, redo, 0.74, bottom=kept, color=mf.ORANGE)
+for i, k in enumerate(kept): ax.text(i, k + redo[i] + 0.4, k + redo[i], ha="center", fontsize=10 if k == 4 else 7.5, weight="bold" if k == 4 else "normal")
+ax.set(xticks=list(x), xticklabels=kept, xlabel="inputs kept", yticks=[], ylim=(0, 17.5)); ax.spines["left"].set_visible(False); ax.tick_params(length=0)
+fig.text(140, 30, "most held at once")
+fig.text(149, 46, "run again", color=mf.ORANGE)
+fig.text(170.6, 45, "kept", size=6.5, color="white", halo=False)
+fig.save()

@@ -1,5 +1,6 @@
 """Repository checks: registry, generated files, links, install payload and one real render."""
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -10,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))
-CHROME = [p for p in ['/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', '/usr/bin/google-chrome', '/usr/bin/google-chrome-stable', '/usr/bin/chromium', '/usr/bin/chromium-browser'] if Path(p).exists()]
+CXX = os.environ.get('CXX') or shutil.which('g++') or shutil.which('clang++')
 
 
 class Repo(unittest.TestCase):
@@ -30,13 +31,13 @@ class Repo(unittest.TestCase):
     def test_skill_entry_point(self):
         text = (ROOT / 'SKILL.md').read_text()
         self.assertTrue(text.startswith('---\nname: mechanism-figures\n'))
-        self.assertLess(len(text.splitlines()), 220)
+        self.assertLess(len(text.split()), 1000)
         description = re.search(r'^description: (.+)$', text, re.M)[1]
         self.assertLessEqual(len(description), 1024)
         self.assertIn((ROOT / 'VERSION').read_text().strip(), text)
 
     def test_local_links_resolve(self):
-        for p in [ROOT / 'SKILL.md', ROOT / 'README.md', ROOT / 'AGENTS.md', *ROOT.glob('references/**/*.md'), *ROOT.glob('docs/*.md')]:
+        for p in [ROOT / 'SKILL.md', ROOT / 'README.md', ROOT / 'AGENTS.md', *ROOT.glob('references/**/*.md'), *ROOT.glob('docs/*.md'), ROOT / 'llms.txt']:
             for target in re.findall(r'\]\(([^)#]+)(?:#[^)]*)?\)', p.read_text()):
                 if not target.startswith(('http://', 'https://', 'mailto:')):
                     self.assertTrue((p.parent / target).exists(), f'{p.relative_to(ROOT)} -> {target}')
@@ -55,22 +56,43 @@ class Repo(unittest.TestCase):
         from install import install
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(install(Path(tmp))['path'])
-            for name in ['SKILL.md', 'scripts/render.mjs', 'scripts/refs.py', 'kit/stage.mjs', 'kit/template.mjs', 'kit/vendor/three.module.min.js', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
+            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/double-descent/scene.cpp', 'atlas/change.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
                 self.assertTrue((dest / name).is_file(), name)
             self.assertFalse((dest / 'tools').exists())
             self.assertFalse((dest / 'tests').exists())
 
-    @unittest.skipUnless(shutil.which('node') and CHROME, 'needs Node and Chrome')
-    def test_stage_renders_the_template(self):
+    def test_examples_are_complete(self):
+        for d in (p for p in (ROOT / 'examples').iterdir() if p.is_dir()):
+            for name in ['scene.cpp', 'figure.py', 'figure.png']:
+                self.assertTrue((d / name).is_file(), f'{d.name}/{name}')
+
+    @unittest.skipUnless(CXX, 'needs a C++20 compiler')
+    def test_kit_draws_a_figure(self):
         with tempfile.TemporaryDirectory() as tmp:
-            r = subprocess.run(['node', 'scripts/render.mjs', 'kit/template.mjs', '--out', tmp, '--scale', '2', '--tiles', '1'], cwd=ROOT, capture_output=True, text=True, timeout=240)
+            (Path(tmp) / 'scene.cpp').write_text('''#include "mf.hpp"
+using namespace mf;
+int main() {
+  for (int k : {1, 2}) {
+    Scene s(60, 45); s.frame_box({-1, -1, -1}, {2, 1, 1});
+    int ball = s.add(sphere({0, 0, 0}, 1), {.color = BLUE}); s.cut(ball, {{{0, 0, 0}, {0.3f, -1, 0}}});
+    s.add(extrude({{0, 0}, {1, 0}, {1, 1}, {0.5f, 0.2f}, {0, 1}}, -1, 0).move({1, -1, 0}), {.color = PEACH});
+    s.add(arrow(std::vector<V>{{0, 0, 0}, {0, 0, 1.4f * k / 2}}, 0.04f), {.color = RED}); s.mark("centre", {0, 0, 0}); s.render(k == 1 ? "one" : "two");
+  }
+}
+''')
+            (Path(tmp) / 'figure.py').write_text(f'''import sys; sys.path.insert(0, {str(ROOT / 'kit')!r}); import mf
+fig = mf.Figure(130, 60); a = fig.scene("scene.cpp", "one", 2, 10); b = fig.scene("scene.cpp", "two", 66, 10)
+assert [round(x - a.x, 3) for x in a.at("centre")[:1]] == [round(x - b.x, 3) for x in b.at("centre")[:1]]
+fig.title(3, 6, "a", "A cut ball"); a.label("centre", "centre", dx=0, dy=-20, leader=False); a.axis((-1, -1, -1), (1, -1, -1), ["0", "1"], "x")
+fig.save()
+''')
+            r = subprocess.run([sys.executable, 'figure.py', '--draft'], cwd=tmp, capture_output=True, text=True, timeout=240)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-            report = json.loads(r.stdout)
-            self.assertEqual(report['warnings'], [])
-            self.assertEqual(report['errors'], [])
-            for name in ['template-beat1.png', 'template-beat3.png', 'template-beat3.svg', 'template-beat3-gray.png', 'template-story.html']:
-                self.assertGreater((Path(tmp) / name).stat().st_size, 2000, name)
-            self.assertIn('<text', (Path(tmp) / 'template-beat3.svg').read_text())
+            for name in ['figure.png', 'figure.pdf', 'figure-review.png']:
+                self.assertGreater((Path(tmp) / name).stat().st_size, 5000, name)
+            for args, out in ((['sketch', 'scene.cpp'], 'scene.png'), (['turn', 'scene.cpp', 'two'], 'two-turn.png')):
+                r = subprocess.run([sys.executable, str(ROOT / 'kit/mf.py'), *args], cwd=tmp, capture_output=True, text=True, timeout=240)
+                self.assertEqual(r.returncode, 0, r.stdout + r.stderr); self.assertTrue((Path(tmp) / out).is_file())
 
 
 if __name__ == '__main__':

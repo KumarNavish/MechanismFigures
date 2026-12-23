@@ -5,3 +5,7 @@ __pycache__/
 .work/
 .local-calibration/
 *.egg-info/
+build/
+*-review.png
+*-turn.png
+examples/*/figure.pdf

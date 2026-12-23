@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.0.0 — 2026-12-23
+
+Rebuilt for an agent that gets only the link. Version 1.0.2 is kept under the tag `v1.0.2`.
+
+- **C++ renderer.** `kit/mf.hpp`, one header: ray-traced scenes with surfaces, solids, closed cuts, glass, contours and named points. It replaces the three.js stage, Node and Chrome.
+- **Layout tool.** `kit/mf.py`: vector labels on 3D points, plots, drafts of several ideas side by side, one scene from nine directions, layout checks, and a review sheet.
+- **One page of method.** `SKILL.md` replaces the six guides. Design first, draft two figures, choose as a hostile reviewer.
+- **Worked examples.** Seven figures with source. Three contact sheets show the best published figures in one look.
+- **Tested.** Four rounds of blind comparison against agents without the repository: [docs/TESTS.md](docs/TESTS.md).
+- **Kept.** All 42 references and their image bytes, the gallery, the index and the installer.
+
 ## 1.0.2 — 2026-12-13
 
 - Prefer original C++ computational graphics for mechanisms; retain the offline stage and validated flat plots.

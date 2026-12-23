@@ -11,8 +11,8 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT
-PAYLOAD_DIRS = {'assets','references','scripts','kit'}
-PAYLOAD_FILES = {'SKILL.md','LICENSE','THIRD_PARTY.md','VERSION'}
+PAYLOAD_DIRS = {'assets','references','scripts','kit','examples','atlas'}
+PAYLOAD_FILES = {'SKILL.md','AGENTS.md','LICENSE','THIRD_PARTY.md','VERSION'}
 NAME = 'mechanism-figures'
 MARKER = '.mechanismfigures-install.json'
 
@@ -23,7 +23,7 @@ def inventory(root):
         rel = path.relative_to(root)
         if Path(root).resolve() == SOURCE.resolve() and rel.parts[0] not in PAYLOAD_DIRS | PAYLOAD_FILES:
             continue
-        if '__pycache__' in rel.parts or path.name in {'.DS_Store', MARKER} or path.suffix == '.pyc': continue
+        if {'__pycache__', 'build'} & set(rel.parts) or path.name.endswith(('-review.png', '-turn.png')) or rel.match('examples/*/figure.pdf') or path.name in {'.DS_Store', MARKER} or path.suffix == '.pyc': continue
         if path.is_symlink(): raise ValueError('Symlinks are not permitted in the install tree: ' + str(rel))
         if path.is_file(): result[rel.as_posix()] = hashlib.sha256(path.read_bytes()).hexdigest()
     return result

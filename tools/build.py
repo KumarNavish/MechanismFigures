@@ -4,7 +4,6 @@ Run `python3 tools/build.py`. Run `python3 tools/build.py --check` to audit with
 import hashlib
 import html
 import json
-import re
 import sys
 from pathlib import Path
 
@@ -43,11 +42,6 @@ def audit(data):
     for p in sorted(on_disk - files): errors.append('image not in the registry: ' + p.name)
     retired = set(data.get('retired_ids', []))
     for rid in sorted(retired & seen): errors.append('retired reference is back: ' + rid)
-    # Each reference ID that the guides tell the agent to study must exist.
-    study = [l for l in (ROOT / 'references/moves.md').read_text().splitlines() if l.startswith('**Study.**')]
-    study += [l.rsplit('|', 2)[-2] for l in (ROOT / 'SKILL.md').read_text().splitlines() if l.startswith('| ') and '`' in l.rsplit('|', 2)[-2]]
-    for rid in sorted({t for l in study for t in re.findall(r'`([a-z0-9-]+)`', l)} - seen):
-        errors.append('a guide names an unknown reference: ' + rid)
     return errors
 
 
@@ -91,7 +85,8 @@ def third_party(data):
            'They are not relicensed. Each figure is here for critical study, with its source and its recorded licence.', '',
            '`bundled` means that the article page states a Creative Commons Attribution licence, which the record names. '
            '`reference-excerpt` means that the figure is included for critical reference with no claim of a general reuse licence. '
-           'Check the source terms before you reuse a figure. The authors do not endorse this skill.', '']
+           'Check the source terms before you reuse a figure. The authors do not endorse this skill.', '',
+           'The contact sheets in `atlas/` show reduced copies of these figures. The typeface in `kit/fonts/` is Inter, under the SIL Open Font License 1.1 (`kit/fonts/OFL.txt`).', '']
     for r in data['references']:
         rt = r['rights']
         out += [f'## {r["label"]}', '', f'{r["authors"]}. *{r["paper"]}*. {r["venue"]} ({r["year"]}), {r["figure"]}.', '',
@@ -133,7 +128,7 @@ def gallery(data):
 <header class="intro"><p class="meta">MechanismFigures {version} · reference atlas</p>
 <h1>See how it works.</h1>
 <p class="lead">{len(refs)} published figures. Each one lets you predict what the system does next, from the picture alone. {n3} of them do it in three dimensions. Read the title, open the image, and follow the three steps.</p>
-<p class="links"><a href="https://github.com/KumarNavish/MechanismFigures">Install the skill</a><a href="../SKILL.md">How the agent works</a><a href="../references/moves.md">The fifteen moves</a><a href="../THIRD_PARTY.md">Sources and rights</a></p></header>
+<p class="links"><a href="https://github.com/KumarNavish/MechanismFigures">Install the skill</a><a href="../SKILL.md">How the agent works</a><a href="../references/atlas.md">Index by move</a><a href="../THIRD_PARTY.md">Sources and rights</a></p></header>
 <nav class="chips" aria-label="Filter by visual move">{chips}<span id="count" role="status"></span></nav>
 <section id="atlas">{''.join(cards)}</section>
 <footer><p>All images are published figures or crops of them. No image is generated. The readings are editorial and the authors do not endorse them. Figures keep the rights of their authors and publishers. <a href="../THIRD_PARTY.md">Full record</a>.</p></footer></main>

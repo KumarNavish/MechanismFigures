@@ -1,13 +1,9 @@
 # MechanismFigures
 
-> An agent skill for figures that show how a system works. Strong bias for rendered 3D.
+> Make a figure that shows how something works: a one-page method, a C++ ray tracer, a layout tool, worked examples and published references.
 
-- [Skill entry](SKILL.md): the loop
-- [The fifteen moves](references/moves.md)
-- [Craft](references/craft.md), [Truth](references/truth.md), [Critique](references/critique.md)
-- [Clarity and cinematic flow](references/story.md)
-- [The 3D stage](references/stage.md)
-- [Atlas of published figures](references/atlas.md)
-- [Install](docs/INSTALL.md)
-
-No model call, no network at run time. All atlas images are published figures.
+- [Start here](AGENTS.md)
+- [The method, one page](SKILL.md)
+- [The kit, one page](kit/API.md)
+- [Worked examples](examples/sheet.jpg)
+- [Published figures](references/atlas.md)

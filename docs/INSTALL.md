@@ -19,7 +19,7 @@ python3 install.py --global --agents all
 python3 install.py --doctor
 ```
 
-Python 3.9+ standard library only. For this Python route: no package installation, API key, model execution, subscription, administrator privileges, or modification of unrelated configuration is required. For a fixed release, clone with `--branch v1.0.0`.
+Python 3.9+ standard library only. For this Python route: no package installation, API key, model execution, subscription, administrator privileges, or modification of unrelated configuration is required. For a fixed release, clone with `--branch v2.0.0`.
 
 **Global means one operating-system user on this machine, across local projects.** It does not mean all users, remote machines, web/mobile accounts, all cloud workers, or guaranteed automatic invocation in every message.
 
@@ -47,7 +47,7 @@ A source checkout can also be installed project-locally with the legacy narrow h
 
 ## Make the host actually use it
 
-Refresh its skill list or start a new session after installation. Select the skill once using the host's documented UI or invocation, then describe the mechanism that the figure must show. The 3D stage needs Node 22 or later and an installed Chrome or Chromium. A host may require consent, may cap its initial discovery list, or may have policy disabling skills.
+Refresh its skill list or start a new session after installation. Select the skill once using the host's documented UI or invocation, then describe the mechanism that the figure must show. The kit needs a C++20 compiler (g++ or clang++) and Python 3.9 or later with matplotlib, numpy and pillow. A host may require consent, may cap its initial discovery list, or may have policy disabling skills.
 
 The installer intentionally does **not** append an always-on instruction to every global prompt. That would consume unrelated-chat context, interfere with existing rules, and still would not install a cloud account capability. The front-loaded skill description routes scientific figure tasks; explicit invocation is the reliable fallback.
 

@@ -1,15 +1,21 @@
-# MechanismFigures: routes for an agent
+# MechanismFigures
 
-**To make a figure:** read `SKILL.md`. It gives the loop, the moves and the stage. Do not read all case files.
+**To make a figure, read [SKILL.md](SKILL.md) and follow it.** It is one page, and it tells you when to open the other files. Design before you look at the examples.
 
-**To install or update for this user:** read `docs/INSTALL.md`. Run `python3 install.py --global --agents all --dry-run`, then the same command with `--update` in place of `--dry-run`. Do not start a model to test discovery.
+If you have only the link, this gets what you need (about 8 MB, not the 50 MB of full-size reference images):
 
-**To maintain this repository:** read `docs/MAINTAINING.md`. The source of truth for the atlas is `assets/references.json`. Run `python3 tools/build.py` after each change to it, then `python3 -m unittest discover -s tests`.
+```bash
+git clone --depth 1 --filter=blob:none --sparse https://github.com/KumarNavish/MechanismFigures && cd MechanismFigures && git sparse-checkout set kit examples atlas
+```
 
-Rules:
+Needs a C++20 compiler, and Python with matplotlib, numpy and pillow.
 
-- All atlas images are published figures or crops of them. Do not add a generated image to the atlas.
-- Do not bring back a retired reference. The retired IDs are in `assets/references.json`.
-- Twelve references were retained by the user on 2026-10-08. Do not remove them or change their image bytes without an instruction from the user.
+---
+
+**To install or update the skill for this user:** [docs/INSTALL.md](docs/INSTALL.md). **To change this repository:** [docs/MAINTAINING.md](docs/MAINTAINING.md). Rules that hold for every change:
+
+- Atlas images are published figures or crops of them. No generated image goes into the atlas.
+- Retired references do not come back. Their IDs are in `assets/references.json`.
+- The user retained twelve references on 2026-10-08. Do not remove them or change their image bytes without the user's instruction.
 - A new reference needs a verified licence, a source URL, a treatment note and a look at the real image. Record who selected it in `approval`.
 - The installer does not call a model, change account settings or write outside its declared paths.

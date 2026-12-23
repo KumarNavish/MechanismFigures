@@ -4,6 +4,8 @@ The MIT licence covers the code and the text of this repository only. **The refe
 
 `bundled` means that the article page states a Creative Commons Attribution licence, which the record names. `reference-excerpt` means that the figure is included for critical reference with no claim of a general reuse licence. Check the source terms before you reuse a figure. The authors do not endorse this skill.
 
+The contact sheets in `atlas/` show reduced copies of these figures. The typeface in `kit/fonts/` is Inter, under the SIL Open Font License 1.1 (`kit/fonts/OFL.txt`).
+
 ## Reconfigurable Photonic Braids
 
 Sun et al.. *Reconfigurable non-Abelian integrated photonics*. Nature Communications (2025), Figure 1.

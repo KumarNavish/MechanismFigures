@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build a small zip of the skill for upload to claude.ai (Customize > Skills > Add).
-Images are reduced to 1600 pixels and JPEG so that the zip stays below 10 MB. Needs Pillow.
+Images are reduced to 1100 pixels and JPEG so that the zip stays below 10 MB. Needs Pillow.
 python3 tools/pack_web.py  ->  .build/mechanism-figures-web-<version>.zip"""
 import io
 import json
@@ -20,13 +20,13 @@ def build():
     renamed = {}
     with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for p in sorted((ROOT / 'assets/calibration').iterdir()):
-            im = Image.open(p).convert('RGB'); im.thumbnail((1600, 1600))
-            buf = io.BytesIO(); im.save(buf, 'JPEG', quality=80, optimize=True)
+            im = Image.open(p).convert('RGB'); im.thumbnail((1100, 1100))
+            buf = io.BytesIO(); im.save(buf, 'JPEG', quality=72, optimize=True)
             new = 'assets/calibration/' + p.stem + '.jpg'
             renamed['assets/calibration/' + p.name] = new
             z.writestr('mechanism-figures/' + new, buf.getvalue())
-        files = [ROOT / n for n in ['SKILL.md', 'LICENSE', 'THIRD_PARTY.md', 'VERSION', 'assets/references.json']]
-        files += [p for d in ['references', 'kit', 'scripts'] for p in sorted((ROOT / d).rglob('*')) if p.is_file() and '__pycache__' not in p.parts]
+        files = [ROOT / n for n in ['SKILL.md', 'AGENTS.md', 'LICENSE', 'THIRD_PARTY.md', 'VERSION', 'assets/references.json']]
+        files += [p for d in ['references', 'kit', 'scripts', 'examples', 'atlas'] for p in sorted((ROOT / d).rglob('*')) if p.is_file() and not {'__pycache__', 'build'} & set(p.parts) and p.suffix != '.pdf' and p.name != 'figure.png' and not p.name.endswith('-review.png')]
         for p in files:
             data = p.read_bytes()
             if p.suffix in {'.md', '.json'}:  # point the text at the reduced images
