@@ -75,6 +75,8 @@ The owner asked for optimisation figures that carry a theoretical result to a pr
 
 ## Theory, confirmed: the blind comparison, December 2026
 
+*Not in use. The owner saw this set and the next one, and chose the twelve from optimisation above. Both searches stay here as a record.*
+
 The owner found the twelve above not objective enough and asked for the true best in any science. The rule was written down before the first candidate was opened.
 
 **Who may enter.** (A) The theory gives the curve, the number or the shape without a fit to the data shown; if something is fitted, it is named. (B) Prediction and measurement stand in the same figure. (C) The figure could have come out against the theory.
@@ -134,6 +136,8 @@ The owner found the twelve above not objective enough and asked for the true bes
 
 ## From theory to a real outcome, December 2026
 
+*Not in use, see above.*
+
 The owner asked to go on until every figure truly joins a theoretical result to its practical outcome and stays in the mind without effort. The comparison above cannot show that: it says which of two figures is better, not whether either is easy. So the rule became harder, and it was again written down before the search.
 
 **Who may enter.** (1) A theoretical result, a theorem, a law or a derived prediction, that fits into one sentence. (2) The same figure shows a real outcome that follows from it: a measurement, a trained model, a thing that was built. (3) It could have failed.
@@ -162,3 +166,7 @@ All ten were recalled, and all ten sentences found their figure.
 - What the ten have in common: a real thing, two or three states of it, and words in the picture that name the states. What failed: panels without words, symbols, axes without names.
 - Weak points. The curve of `small-models-tell` is a law fitted to the smaller models, not derived. In `friends-first` the right panel is a fit; the left one is data. `inside-the-weights` shows the 24 best of its pictures. The theory of `one-fold-any-shape` is a construction and a computation, not a theorem for every surface.
 - Limits: arXiv only. The readers are AI models, all of one kind, and knew some of the results. Their memory of one look is better than that of a person, so the memory test is a weak one.
+
+## The owner's choice, 23 December 2026
+
+After three sets the owner chose the twelve from optimisation: "this was your best set keep this one". Most of them had done poorly in both tests with readers (only `edge-of-recovery` was among the ten of the first, only `background` among the ten of the second). So those tests measure how easy a picture is for a stranger. They do not measure how much it gives to a researcher in the field: a theorem, and beside it the training run that obeys it. For references, the owner's judgement decides.

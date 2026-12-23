@@ -439,7 +439,7 @@ D. Lange, Judson-Torres, Zangle & Lex. *Aardvark: Composite Visualizations of Tr
 
 - `assets/calibration/af521a16-aardvark.jpg`: Full Figure 1 from the authors' manuscript deposited in PMC. Presented at VIS 2024; TVCG volume 31(1), January 2025. The conference/journal date distinction is retained. SHA-256 `68aa01b4f6400d42629784cf8ef55c4af63f6e4330e233df3d5c9dc430e23b8b`.
 
-# Landmark figures in `atlas/landmarks/` and `atlas/confirmed/`
+# Landmark figures in `atlas/landmarks/` and `atlas/optimisation/`
 
 Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.
 
@@ -463,13 +463,15 @@ Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. 
 - `atlas/landmarks/superposition.jpg`: Elhage et al., *Toy Models of Superposition* (2022), first figure. [Source](https://arxiv.org/pdf/2209.10652#page=2). Licence: not recorded.
 - `atlas/landmarks/same-faces.jpg`: Kadkhodaie, Guth, Simoncelli, Mallat, *Generalization in diffusion models arises from geometry-adaptive harmonic representations* (2023), Figure 2, top. [Source](https://arxiv.org/pdf/2310.02557#page=5). Licence: not recorded.
 - `atlas/landmarks/electrons.jpg`: Bach, Pope, Liou, Batelaan, *Controlled double-slit electron diffraction* (2012), Figure 3, b to e. [Source](https://arxiv.org/pdf/1210.6243#page=8). Licence: not recorded. Changed: four of the five frames, in two rows and not in one column.
-- `atlas/confirmed/light-through-paint.jpg`: Vellekoop, Mosk, *Phase control algorithms for focusing light through turbid media* (2007), Figure 1. [Source](https://arxiv.org/pdf/0710.3295#page=3). Licence: not recorded.
-- `atlas/confirmed/small-models-tell.jpg`: OpenAI, *GPT-4 Technical Report* (2023), Figure 1. [Source](https://arxiv.org/pdf/2303.08774#page=3). Licence: not recorded.
-- `atlas/confirmed/inside-the-weights.jpg`: Haim, Vardi, Yehudai, Shamir, Irani, *Reconstructing Training Data from Trained Neural Networks* (2022), Figure 1. [Source](https://arxiv.org/pdf/2206.07758#page=2). Licence: not recorded.
-- `atlas/confirmed/slinky-waits.jpg`: Cross, Wheatland, *Modeling a falling slinky* (2012), Figure 2. [Source](https://arxiv.org/pdf/1208.4629#page=21). Licence: not recorded.
-- `atlas/confirmed/one-car-ends-the-jam.jpg`: Stern, Cui, Delle Monache, Bhadani and others, *Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments* (2017), Figure 1. [Source](https://arxiv.org/pdf/1705.01693#page=4). Licence: not recorded.
-- `atlas/confirmed/outline-sets-the-shape.jpg`: Hong, Chi, Li, Zhu, Yin, *Boundary curvature guided shape-programming kirigami sheets* (2021), Figure 1. [Source](https://arxiv.org/pdf/2103.11076#page=16). Licence: not recorded.
-- `atlas/confirmed/friends-first.jpg`: Christakis, Fowler, *Social Network Sensors for Early Detection of Contagious Outbreaks* (2010), Figure 3. [Source](https://arxiv.org/pdf/1004.4792#page=19). Licence: not recorded.
-- `atlas/confirmed/fed-on-itself.jpg`: Bertrand, Bose, Duplessis, Jiralerspong, Gidel, *On the Stability of Iterative Retraining of Generative Models on their own Data* (2023), Figure 1. [Source](https://arxiv.org/pdf/2310.00429#page=1). Licence: not recorded.
-- `atlas/confirmed/one-fold-any-shape.jpg`: Dudte, Vouga, Tachi, Mahadevan, *Programming Curvature using Origami Tessellations* (2018), Figure 2. [Source](https://arxiv.org/pdf/1812.08922#page=14). Licence: not recorded.
-- `atlas/confirmed/who-was-walking.jpg`: Candes, Li, Ma, Wright, *Robust Principal Component Analysis?* (2009), Figure 2. [Source](https://arxiv.org/pdf/0912.3599#page=25). Licence: not recorded. Changed: columns a to c.
+- `atlas/optimisation/edge-of-recovery.jpg`: Amelunxen, Lotz, McCoy, Tropp, *Living on the edge: Phase transitions in convex programs with random data* (2013), Figure 2.4. [Source](https://arxiv.org/pdf/1303.6672#page=9). Licence: not recorded.
+- `atlas/optimisation/rank-collapse.jpg`: Daneshmand, Kohler, Bach, Hofmann, Lucchi, *Batch Normalization Provably Avoids Rank Collapse for Randomly Initialised Deep Networks* (2020), Figure 1. [Source](https://arxiv.org/pdf/2003.01652#page=3). Licence: not recorded.
+- `atlas/optimisation/catapult.jpg`: Lewkowycz, Bahri, Dyer, Sohl-Dickstein, Gur-Ari, *The large learning rate phase of deep learning: the catapult mechanism* (2020), Figure 1. [Source](https://arxiv.org/pdf/2003.02218#page=2). Licence: not recorded.
+- `atlas/optimisation/batch-limit.jpg`: McCandlish, Kaplan, Amodei, OpenAI Dota Team, *An Empirical Model of Large-Batch Training* (2018), Figure 4. [Source](https://arxiv.org/pdf/1812.06162#page=10). Licence: not recorded.
+- `atlas/optimisation/tune-small.jpg`: Yang, Hu, Babuschkin, Sidor, Liu et al., *Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer* (2022), Figure 1. [Source](https://arxiv.org/pdf/2203.03466#page=1). Licence: not recorded.
+- `atlas/optimisation/rare-classes.jpg`: Kunstner, Yadav, Milligan, Schmidt, Bietti, *Heavy-Tailed Class Imbalance and Why Adam Outperforms Gradient Descent on Language Models* (2024), Figure 2. [Source](https://arxiv.org/pdf/2402.19449#page=3). Licence: not recorded.
+- `atlas/optimisation/bigger-batch.jpg`: Smith, Kindermans, Ying, Le, *Don't Decay the Learning Rate, Increase the Batch Size* (2017), Figures 1 and 2. [Source](https://arxiv.org/pdf/1711.00489#page=4). Licence: not recorded. Changed: the two figures of the page, one above the other.
+- `atlas/optimisation/background.jpg`: Candès, Li, Ma, Wright, *Robust Principal Component Analysis?* (2009), Figure 2, a to c. [Source](https://arxiv.org/pdf/0912.3599#page=25). Licence: not recorded. Changed: columns d and e, another method, are left out.
+- `atlas/optimisation/head-scan.jpg`: Candès, Romberg, Tao, *Robust Uncertainty Principles: Exact Signal Reconstruction from Highly Incomplete Frequency Information* (2004), Figure 1. [Source](https://arxiv.org/pdf/math/0409186#page=3). Licence: not recorded.
+- `atlas/optimisation/step-back.jpg`: Chavdarova, Pagliardini, Stich, Fleuret, Jaggi, *Taming GANs with Lookahead-Minmax* (2020), Figures 1 and 2. [Source](https://arxiv.org/pdf/2006.14567#page=2). Licence: not recorded. Changed: the captions are left out.
+- `atlas/optimisation/stability-line.jpg`: Cohen, Kaur, Li, Kolter, Talwalkar, *Gradient Descent on Neural Networks Typically Occurs at the Edge of Stability* (2021), Figure 6. [Source](https://arxiv.org/pdf/2103.00065#page=6). Licence: not recorded.
+- `atlas/optimisation/route-to-chaos.jpg`: Ghosh, Kwon, Wang, Ravishankar, Qu, *Learning Dynamics of Deep Linear Networks Beyond the Edge of Stability* (2025), Figure 1. [Source](https://arxiv.org/pdf/2502.20531#page=3). Licence: not recorded.

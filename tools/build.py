@@ -88,14 +88,14 @@ def landmark_page(name, title, intro):
     out = [f'# {title}', '', intro, '']
     for m in landmarks(name):
         out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '']
-        if 'theory' in m: out += [f'- **Theory:** {m["theory"]}', f'- **Outcome:** {m["practice"]}', f'- **How the picture does it:** {m["how"]}', '']
+        if 'theory' in m: out += [f'- **Theory:** {m["theory"]}', f'- **Practice:** {m["practice"]}', f'- **How the picture does it:** {m["how"]}', '']
         else: out += [m['how'], '']
         out += [f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})' + (f' Shown here: {m["treatment"]}.' if m.get('treatment') else ''), '']
     return '\n'.join(out).rstrip() + '\n'
 
 
 PAGES = {'landmarks': ('A very hard idea in a very simple picture', 'Twenty figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.'),
-         'confirmed': ('From theory to a real outcome', 'Ten figures from papers, in any science. Each holds a theoretical result and shows what really came out of it. Three new readers saw each picture alone, without title or caption: all three could say the theory and the outcome, with little effort. Easiest first. Afterwards one reader recalled all ten from a single look. [The rule, the numbers and the limits](../../docs/CURATION.md#from-theory-to-a-real-outcome-december-2026).')}
+         'optimisation': ('A theorem that comes true', 'Twelve figures from optimisation papers. In each, the theory says what must happen, and a real run or a real image shows that it does. Best first, by two readers who saw only the pictures.')}
 
 
 def third_party(data):
@@ -113,7 +113,7 @@ def third_party(data):
                 f'**{rt["status"]}**' + (f' · [{rt["license"]}]({rt["license_url"]})' if rt.get('license_url') else '') + f'. {rt["note"]}', '']
         out += [f'- `{a["path"]}`: {a["note"]} SHA-256 `{a["sha256"]}`.' for a in r['assets']]
         out.append('')
-    out += ['# Landmark figures in `atlas/landmarks/` and `atlas/confirmed/`', '',
+    out += ['# Landmark figures in `atlas/landmarks/` and `atlas/optimisation/`', '',
             'Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.', '']
     out += [f'- `atlas/{name}/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' + (f' Changed: {m["treatment"]}.' if m.get('treatment') else '') for name in PAGES for m in landmarks(name)]
     return '\n'.join(out).rstrip() + '\n'

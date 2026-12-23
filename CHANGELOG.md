@@ -1,10 +1,17 @@
 # Changelog
 
+## 2.8.0 — 2026-12-23
+
+The twelve theorems that come true are back, by the owner's choice, and stay.
+
+- **Back.** [`atlas/optimisation/`](atlas/optimisation) as in 2.5.0, with its sheet and the step of the method that sends an agent there.
+- **Out.** The sets of 2.6.0 and 2.7.0. How they were chosen stays in [docs/CURATION.md](docs/CURATION.md).
+
 ## 2.7.0 — 2026-12-23
 
 Ten figures that join a theory to what really came out of it, and that explain themselves.
 
-- **From theory to a real outcome.** [`atlas/confirmed/`](atlas/confirmed) is new: light through paint, a falling slinky, a jam that one car ends, friends who catch the flu first and six more. Three new readers understood each from the picture alone, and all ten were recalled after one look. Rule, numbers and limits: [docs/CURATION.md](docs/CURATION.md).
+- **From theory to a real outcome.** `atlas/confirmed/` is new: light through paint, a falling slinky, a jam that one car ends, friends who catch the flu first and six more. Three new readers understood each from the picture alone, and all ten were recalled after one look. Rule, numbers and limits: [docs/CURATION.md](docs/CURATION.md).
 - **Out.** The ten of 2.6.0 and the six from optimisation: none passed the harder rule.
 - **Method.** Step 2 asks for the real outcome without and with the cause, marked as measured or simulated.
 - **Tests.** One new topic: effort 2.5 against 3.7, but the outcome looked a little less certain (7 against 8 of 10): [docs/TESTS.md](docs/TESTS.md).
@@ -13,7 +20,7 @@ Ten figures that join a theory to what really came out of it, and that explain t
 
 The ten best figures in which an experiment confirms a theory, from all sciences, chosen blind by a rule fixed beforehand.
 
-- **Theory, confirmed.** [`atlas/confirmed/`](atlas/confirmed): wrinkles, the number of neutrinos, light through graphene, two falling stars and six more. The rule, all 40 places and the limits: [docs/CURATION.md](docs/CURATION.md).
+- **Theory, confirmed.** `atlas/confirmed/`: wrinkles, the number of neutrinos, light through graphene, two falling stars and six more. The rule, all 40 places and the limits: [docs/CURATION.md](docs/CURATION.md).
 - **Optimisation.** The twelve of 2.5.0 met the same test. One is among the ten, six stay in `atlas/optimisation/`, five left.
 - **Method.** Step 2 asks to lay the outcome on the prediction, and to draw what a wrong theory would give.
 - **Tests.** One new topic, eight figures: the confirmation is seen a little better (8.7 against 7.9 of 10), ease is the same: [docs/TESTS.md](docs/TESTS.md).

@@ -7,7 +7,7 @@
 | Worked examples | `examples/*/figure.py`, `scene.cpp` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
 | Published figures | `assets/references.json`, `assets/calibration/` | `references/`, `assets/gallery.html`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/` with `tools/sheets.py` |
 | Landmark figures | `atlas/landmarks/landmarks.json` and one JPEG each | `atlas/landmarks/README.md`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/landmarks.jpg` with `tools/sheets.py` |
-| From theory to a real outcome | `atlas/confirmed/confirmed.json` and one JPEG each | the same two tools; `atlas/confirmed.jpg` |
+| Theorem figures | `atlas/optimisation/optimisation.json` and one JPEG each | the same two tools; `atlas/optimisation.jpg` |
 | Install routes | `tools/agent_hosts.json`, `tools/install.py`, `tools/global_install.py` | none |
 
 ```bash

@@ -37,15 +37,15 @@ for k, m in enumerate(marks):
     place(sheet, ROOT / f'atlas/landmarks/{m["id"]}.jpg', x, y + 75, 470, 300)
     d.text((x, y + 390), textwrap.fill(m['how'], 50), font=HOW, fill='#16263f', spacing=3)
 sheet.save(ROOT / 'atlas/landmarks.jpg', quality=90)
-marks = json.loads((ROOT / 'atlas/confirmed/confirmed.json').read_text()); idea, how = IDEA.font_variant(size=26), HOW.font_variant(size=20)
-sheet = Image.new('RGB', (2000, len(marks) // 2 * 580), 'white'); d = ImageDraw.Draw(sheet)
+marks = json.loads((ROOT / 'atlas/optimisation/optimisation.json').read_text())
+sheet = Image.new('RGB', (2000, -(-len(marks) // 3) * 520), 'white'); d = ImageDraw.Draw(sheet)
 for k, m in enumerate(marks):
-    x, y = k % 2 * 1000 + 15, k // 2 * 580 + 10
-    d.text((x, y), m['idea'], font=idea, fill='#5f3dba')
-    place(sheet, ROOT / f'atlas/confirmed/{m["id"]}.jpg', x, y + 44, 970, 400)
-    d.text((x, y + 456), textwrap.fill('Theory: ' + m['theory'], 98), font=how, fill='#16263f', spacing=3)
-    d.text((x, y + 508), textwrap.fill('Outcome: ' + m['practice'], 98), font=how, fill='#0b6e6e', spacing=3)
-sheet.save(ROOT / 'atlas/confirmed.jpg', quality=90)
+    x, y = k % 3 * 667 + 15, k // 3 * 520 + 10
+    d.text((x, y), textwrap.fill(m['idea'], 54), font=IDEA, fill='#5f3dba', spacing=3)
+    place(sheet, ROOT / f'atlas/optimisation/{m["id"]}.jpg', x, y + 62, 637, 300)
+    d.text((x, y + 374), textwrap.fill('Theory: ' + m['theory'], 74), font=HOW, fill='#16263f', spacing=3)
+    d.text((x, y + 434), textwrap.fill('Practice: ' + m['practice'], 74), font=HOW, fill='#0b6e6e', spacing=3)
+sheet.save(ROOT / 'atlas/optimisation.jpg', quality=90)
 sheet = Image.new('RGB', (1920, 2000), 'white'); d = ImageDraw.Draw(sheet)
 for name, (x, y, w, h) in EXAMPLES.items():
     place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 50, w - 40, h - 60); d.text((x + 20, y + 12), name + '/', font=BOLD, fill='#5f3dba')
