@@ -46,6 +46,18 @@ Each figure was drawn in 60 to 110 seconds. The briefs ask for a full paper figu
 
 `eos` was drawn a second time with the same text: a good figure, but a record over time that was harder to take in. One sentence was added (draw what a teacher would draw on a whiteboard, not a record over time), and a third agent then drew nearly the same picture as the first. A brief about a pin tumbler lock tested a thing with depth: the agent chose 3D, a cutaway in three states, in under 5 minutes. No reader has rated these last figures.
 
+## Round 7: the landmarks
+
+Three new topics: [`vote`](briefs/vote.md), [`topk`](briefs/topk.md), [`proxy`](briefs/proxy.md). One agent drew each with 2.2.0, one with the sixteen landmarks and a sentence that points to them. Two new readers for each figure, picture only. 23 December 2026, Claude Opus 5.6.
+
+| Topic | 2.2.0: effort, how striking | Landmarks, first text | Landmarks, final text: 2.3.0 |
+|---|---|---|---|
+| `vote` | 2 and 2, 7 and 8 | 3 and 3, 6 and 7 | 2 and 2, 6 and 7 |
+| `topk` | 5 and 5, 5 and 6 | 5 and 5, 6 and 6 | 4 and 4, 5 and 5 |
+| `proxy` | 3 and 3, 8 and 8 | 3 and 3, 8 and 8 | 3 and 3, 8 and 8 |
+
+To look at the landmarks did not help by itself. Two sentences were added: use a thing that everybody knows, as the best landmarks do, and name each thing where the eye starts. With them the figures became concrete (*Capital of Australia? Sydney*; *The cat sat on the ...*). One topic became easier, two stayed equal, none became more striking. One figure for each cell: too few to prove a gain. The final text was written after the readers' remarks on the same three topics.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
@@ -55,4 +67,5 @@ Each figure was drawn in 60 to 110 seconds. The briefs ask for a full paper figu
 - One thing touched, and what follows from it, shows the cause: a point raised, a word added in front.
 - An invented space (weights, losses, a simplex) must be learned before the mechanism. In 5 of 5 older figures the worst obstacle was a 3D drawing of this kind, or overlap in one.
 - A fast tool makes an agent stop early. An explanation in the caption does not count.
+- A mark that is named late, or only once at the end, was the worst obstacle in most figures of round 7.
 - Examples pull every figure towards them.

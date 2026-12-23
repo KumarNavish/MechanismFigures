@@ -41,3 +41,12 @@ How they were selected:
 | Earth science and development | `azores-dike`, `christoffersen-lake`, `kennaway-growth` |
 
 Strong figures that could not be used because of their licence: the Instant-NGP hash-encoding figure, the loss-landscape surfaces of Li et al. 2018, TensoRF, EG3D, and the insect wing hinge of Melis et al. 2024.
+
+## Sixteen landmarks, December 2026
+
+The owner asked for figures from papers in their fields that carry a very complex idea in a very simple picture, without regard to licences. About 105 papers on forgetting, memorisation, distillation, voting, loss landscapes, optimisation, generative models and interpretability were found by web search, from arXiv, and their first figures were looked at page by page.
+
+- 36 figures were cut out, 21 went to two new readers who saw no caption. Each reader explained the idea, rated the effort and the depth, and named the figures to remove. Both named the same five. They ask the reader to learn symbols first, leave a mark unexplained, or show a list and not an idea.
+- The sixteen that are left are in the order of effort. In nearly all, one thing stays the same and one thing changes.
+- No figure on voting was good enough. The figures on distillation were not either.
+- The readers knew several of the famous figures, so their effort may be rated too low.

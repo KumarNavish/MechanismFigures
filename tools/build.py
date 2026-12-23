@@ -40,6 +40,7 @@ def audit(data):
             if not a.get('note'): errors.append(f'{rid}: asset has no treatment note')
     on_disk = {p.resolve() for p in (ROOT / 'assets/calibration').iterdir() if p.is_file()}
     for p in sorted(on_disk - files): errors.append('image not in the registry: ' + p.name)
+    errors += ['landmark without an image: ' + m['id'] for m in landmarks() if not (ROOT / f'atlas/landmarks/{m["id"]}.jpg').is_file()]
     retired = set(data.get('retired_ids', []))
     for rid in sorted(retired & seen): errors.append('retired reference is back: ' + rid)
     return errors
@@ -79,6 +80,18 @@ def atlas(data):
     return '\n'.join(out) + '\n'
 
 
+def landmarks():
+    return json.loads((ROOT / 'atlas/landmarks/landmarks.json').read_text())
+
+
+def landmark_page():
+    out = ['# A very hard idea in a very simple picture', '',
+           'Sixteen figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.', '']
+    for m in landmarks():
+        out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '', m['how'], '', f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})', '']
+    return '\n'.join(out).rstrip() + '\n'
+
+
 def third_party(data):
     out = ['# Reference figures: attribution and rights', '',
            'The MIT licence covers the code and the text of this repository only. **The reference figures are third-party material.** '
@@ -94,6 +107,9 @@ def third_party(data):
                 f'**{rt["status"]}**' + (f' · [{rt["license"]}]({rt["license_url"]})' if rt.get('license_url') else '') + f'. {rt["note"]}', '']
         out += [f'- `{a["path"]}`: {a["note"]} SHA-256 `{a["sha256"]}`.' for a in r['assets']]
         out.append('')
+    out += ['# Landmark figures in `atlas/landmarks/`', '',
+            'Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.', '']
+    out += [f'- `atlas/landmarks/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' for m in landmarks()]
     return '\n'.join(out).rstrip() + '\n'
 
 
@@ -141,7 +157,7 @@ def gallery(data):
 def build(check=False):
     data = load()
     errors = audit(data)
-    outputs = {ROOT / 'references/atlas.md': atlas(data), ROOT / 'THIRD_PARTY.md': third_party(data), ROOT / 'assets/gallery.html': gallery(data)}
+    outputs = {ROOT / 'references/atlas.md': atlas(data), ROOT / 'THIRD_PARTY.md': third_party(data), ROOT / 'assets/gallery.html': gallery(data), ROOT / 'atlas/landmarks/README.md': landmark_page()}
     for r in data['references']:
         outputs[ROOT / 'references/cases' / (r['id'] + '.md')] = case(r, data['moves'])
     stale = [p for p in (ROOT / 'references/cases').glob('*.md') if p not in outputs]

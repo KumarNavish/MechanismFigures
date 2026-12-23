@@ -37,7 +37,7 @@ class Repo(unittest.TestCase):
         self.assertIn((ROOT / 'VERSION').read_text().strip(), text)
 
     def test_local_links_resolve(self):
-        for p in [ROOT / 'SKILL.md', ROOT / 'README.md', ROOT / 'AGENTS.md', *ROOT.glob('references/**/*.md'), *ROOT.glob('docs/*.md'), ROOT / 'llms.txt']:
+        for p in [ROOT / 'SKILL.md', ROOT / 'README.md', ROOT / 'AGENTS.md', *ROOT.glob('references/**/*.md'), *ROOT.glob('atlas/**/*.md'), *ROOT.glob('docs/*.md'), ROOT / 'llms.txt']:
             for target in re.findall(r'\]\(([^)#]+)(?:#[^)]*)?\)', p.read_text()):
                 if not target.startswith(('http://', 'https://', 'mailto:')):
                     self.assertTrue((p.parent / target).exists(), f'{p.relative_to(ROOT)} -> {target}')
@@ -56,7 +56,7 @@ class Repo(unittest.TestCase):
         from install import install
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(install(Path(tmp))['path'])
-            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'atlas/change.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
+            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'atlas/change.jpg', 'atlas/landmarks.jpg', 'atlas/landmarks/panda.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
                 self.assertTrue((dest / name).is_file(), name)
             self.assertFalse((dest / 'tools').exists())
             self.assertFalse((dest / 'tests').exists())

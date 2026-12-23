@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.3.0 — 2026-12-23
+
+Sixteen landmark figures from papers are the standard to reach.
+
+- **Landmarks.** [`atlas/landmarks/`](atlas/landmarks): each with its idea, how the picture shows it, and a link to its page in the paper. Chosen from about 105 papers with two readers who saw only the pictures.
+- **Method.** Look at the landmarks before you think of a picture, use a thing that everybody knows, name each thing where the eye starts, and compare with the nearest landmark at the end.
+- **Tests.** Against 2.2.0 on three new topics: one easier, two equal: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.2.0 — 2026-12-23
 
 One idea in one picture. The figures of 2.1.0 were still cluttered.

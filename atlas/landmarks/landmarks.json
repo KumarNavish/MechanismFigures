@@ -1,0 +1,178 @@
+[
+ {
+  "id": "panda",
+  "idea": "A change that nobody can see makes a network certain and wrong.",
+  "how": "A sum of pictures. The first and the last look the same; only the name under them differs.",
+  "paper": "Explaining and Harnessing Adversarial Examples",
+  "authors": "Goodfellow, Shlens, Szegedy",
+  "year": 2014,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1412.6572#page=3",
+  "licence": "not recorded"
+ },
+ {
+  "id": "cat-elephant",
+  "idea": "A network sees texture where we see shape.",
+  "how": "One impossible animal: outline of a cat, skin of an elephant. The answer below it is the proof.",
+  "paper": "ImageNet-trained CNNs are biased towards texture",
+  "authors": "Geirhos et al.",
+  "year": 2018,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1811.12231#page=1",
+  "licence": "not recorded"
+ },
+ {
+  "id": "landscape",
+  "idea": "Skip connections make a hopeless loss surface easy.",
+  "how": "The same network twice. Only the skip connections differ, and mountains become a bowl.",
+  "paper": "Visualizing the Loss Landscape of Neural Nets",
+  "authors": "Li, Xu, Taylor, Studer, Goldstein",
+  "year": 2017,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1712.09913#page=1",
+  "licence": "not recorded"
+ },
+ {
+  "id": "capitals",
+  "idea": "Meaning is a direction: a country and its capital differ by one arrow.",
+  "how": "Names that everyone knows. Ten arrows, all almost parallel.",
+  "paper": "Distributed Representations of Words and Phrases and their Compositionality",
+  "authors": "Mikolov, Sutskever, Chen, Corrado, Dean",
+  "year": 2013,
+  "figure": "Figure 2",
+  "source": "https://arxiv.org/pdf/1310.4546#page=4",
+  "licence": "not recorded"
+ },
+ {
+  "id": "flat-sharp",
+  "idea": "A wide minimum survives the step from training to test data, a narrow one does not.",
+  "how": "The same small sideways shift, applied to a wide and to a narrow valley.",
+  "paper": "On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima",
+  "authors": "Keskar, Mudigere, Nocedal, Smelyanskiy, Tang",
+  "year": 2016,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1609.04836#page=3",
+  "licence": "not recorded"
+ },
+ {
+  "id": "waves",
+  "idea": "Two black holes merge, and space itself shakes in their rhythm.",
+  "how": "The event is drawn above its signal, on one time axis. Each part of the wave gets a cause.",
+  "paper": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+  "authors": "LIGO Scientific Collaboration and Virgo Collaboration",
+  "year": 2016,
+  "figure": "Figure 2",
+  "source": "https://arxiv.org/pdf/1602.03837#page=3",
+  "licence": "CC BY 3.0"
+ },
+ {
+  "id": "task-arithmetic",
+  "idea": "A skill is an arrow between two networks: reverse it, add it, combine it.",
+  "how": "The long winding training path is replaced by one straight arrow. The rest is school geometry.",
+  "paper": "Editing Models with Task Arithmetic",
+  "authors": "Ilharco et al.",
+  "year": 2022,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2212.04089#page=2",
+  "licence": "not recorded"
+ },
+ {
+  "id": "interpolate",
+  "idea": "A model with far more parameters can fit every point and be calmer.",
+  "how": "Two curves through the same ten points: one goes wild between them, one stays calm.",
+  "paper": "Reconciling modern machine learning practice and the bias-variance trade-off",
+  "authors": "Belkin, Hsu, Ma, Mandal",
+  "year": 2018,
+  "figure": "Figure 3",
+  "source": "https://arxiv.org/pdf/1812.11118#page=6",
+  "licence": "not recorded"
+ },
+ {
+  "id": "grokking-circle",
+  "idea": "Long after it has memorised the answers, a network finds the structure.",
+  "how": "The same numbers, three times. Disorder, disorder, then a ring: understanding is a shape.",
+  "paper": "Towards Understanding Grokking: An Effective Theory of Representation Learning",
+  "authors": "Liu, Kitouni, Nolte, Michaud, Tegmark, Williams",
+  "year": 2022,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2205.10343#page=2",
+  "licence": "not recorded"
+ },
+ {
+  "id": "two-tasks",
+  "idea": "To learn a new task and keep the old one, go where both are good.",
+  "how": "Three arrows start at one point. Only one ends where the two regions overlap.",
+  "paper": "Overcoming catastrophic forgetting in neural networks",
+  "authors": "Kirkpatrick et al.",
+  "year": 2016,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1612.00796#page=3",
+  "licence": "not recorded"
+ },
+ {
+  "id": "shortcut",
+  "idea": "A network can pass the test with the wrong rule.",
+  "how": "A puzzle of stars and moons. The reader sees shape, then finds that position explains the answers too.",
+  "paper": "Shortcut Learning in Deep Neural Networks",
+  "authors": "Geirhos et al.",
+  "year": 2020,
+  "figure": "Figure 2",
+  "source": "https://arxiv.org/pdf/2004.07780#page=5",
+  "licence": "not recorded"
+ },
+ {
+  "id": "superposition",
+  "idea": "A network stores more ideas than it has dimensions, if few are active at once.",
+  "how": "The flat square stays the same. The spokes in it go from two to four to five.",
+  "paper": "Toy Models of Superposition",
+  "authors": "Elhage et al.",
+  "year": 2022,
+  "figure": "first figure",
+  "source": "https://arxiv.org/pdf/2209.10652#page=2",
+  "licence": "not recorded"
+ },
+ {
+  "id": "same-faces",
+  "idea": "With enough data, a generative model stops copying and learns the world.",
+  "how": "Two models that share no training image. From left to right, the two middle rows become the same person.",
+  "paper": "Generalization in diffusion models arises from geometry-adaptive harmonic representations",
+  "authors": "Kadkhodaie, Guth, Simoncelli, Mallat",
+  "year": 2023,
+  "figure": "Figure 2, top",
+  "source": "https://arxiv.org/pdf/2310.02557#page=5",
+  "licence": "not recorded"
+ },
+ {
+  "id": "re-basin",
+  "idea": "Two networks that seem different are one solution with its neurons in another order.",
+  "how": "The straight way crosses a barrier. After one jump into the other valley, it does not. A cross and a tick.",
+  "paper": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
+  "authors": "Ainsworth, Hayase, Srinivasa",
+  "year": 2022,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2209.04836#page=3",
+  "licence": "not recorded"
+ },
+ {
+  "id": "central-flow",
+  "idea": "Training that jumps from wall to wall still follows one smooth path.",
+  "how": "A smooth line runs through the middle of the zigzag. The valley beside it shows why it zigzags.",
+  "paper": "Understanding Optimization in Deep Learning with Central Flows",
+  "authors": "Cohen, Damian, Talwalkar, Kolter, Lee",
+  "year": 2024,
+  "figure": "Figure 2",
+  "source": "https://arxiv.org/pdf/2410.24206#page=2",
+  "licence": "not recorded"
+ },
+ {
+  "id": "belief-fractal",
+  "idea": "A network that only predicts the next symbol builds a map of the hidden world behind it.",
+  "how": "First the fractal that theory predicts, then the network’s own states. They sharpen into it, colour by colour.",
+  "paper": "Transformers Represent Belief State Geometry in their Residual Stream",
+  "authors": "Shai et al.",
+  "year": 2024,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2405.15943#page=2",
+  "licence": "not recorded"
+ }
+]

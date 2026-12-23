@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Build the contact sheets: atlas/*.jpg from the published figures, examples/sheet.jpg from the worked examples. Needs Pillow."""
+"""Build the contact sheets: atlas/*.jpg from the published figures and the landmarks, examples/sheet.jpg from the worked examples. Needs Pillow."""
+import json
+import textwrap
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
-BOLD, PLAIN = [ImageFont.truetype(str(ROOT / f'kit/fonts/Inter-{w}.ttf'), s) for w, s in (('SemiBold', 24), ('Regular', 20))]
+BOLD, PLAIN, IDEA, HOW = [ImageFont.truetype(str(ROOT / f'kit/fonts/Inter-{w}.ttf'), s) for w, s in (('SemiBold', 24), ('Regular', 20), ('SemiBold', 20), ('Regular', 17))]
 ATLAS = {'inside':[('tokamak-cutaway.png','tokamak','Cut the vessel open; the same section beside it, flat'),('kent-hopfion.png','kent-hopfion','A quarter cut shows a field inside a solid'),('t3ss-needle.png','t3ss-needle','Outside and section, same view'),
  ('photonic-braids-figure.png','photonic-braids','The whole device, then one unit enlarged'),('alphatensor-block.png','alphatensor','An equation as a block: only the active terms are solid'),('birch-skyrmion.png','birch-skyrmion','Ghost body, solid faces, one enlarged point')],
 'change':[('kennaway-growth.png','kennaway-growth','Rows change the rule, columns change the time'),('christoffersen-lake.jpg','christoffersen-lake','One block, one camera, four states'),('fc3c6acf-kirigami.jpg','kirigami','Before and after; only the cut outline differs'),
@@ -27,6 +29,14 @@ for name, entries in ATLAS.items():
         place(sheet, ROOT / 'assets/calibration' / file, x + 20, y + 70, 920, 550)
         d.text((x + 20, y + 12), rid, font=BOLD, fill='#5f3dba'); d.text((x + 20, y + 40), idea, font=PLAIN, fill='#16263f')
     sheet.save(ROOT / f'atlas/{name}.jpg', quality=88)
+marks = json.loads((ROOT / 'atlas/landmarks/landmarks.json').read_text())
+sheet = Image.new('RGB', (2000, 1960), 'white'); d = ImageDraw.Draw(sheet)
+for k, m in enumerate(marks):
+    x, y = k % 4 * 500 + 15, k // 4 * 490 + 10
+    d.text((x, y), textwrap.fill(m['idea'], 42), font=IDEA, fill='#5f3dba', spacing=3)
+    place(sheet, ROOT / f'atlas/landmarks/{m["id"]}.jpg', x, y + 75, 470, 300)
+    d.text((x, y + 390), textwrap.fill(m['how'], 50), font=HOW, fill='#16263f', spacing=3)
+sheet.save(ROOT / 'atlas/landmarks.jpg', quality=90)
 sheet = Image.new('RGB', (1920, 2000), 'white'); d = ImageDraw.Draw(sheet)
 for name, (x, y, w, h) in EXAMPLES.items():
     place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 50, w - 40, h - 60); d.text((x + 20, y + 12), name + '/', font=BOLD, fill='#5f3dba')

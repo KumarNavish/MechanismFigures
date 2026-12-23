@@ -438,3 +438,24 @@ D. Lange, Judson-Torres, Zangle & Lex. *Aardvark: Composite Visualizations of Tr
 **reference-excerpt**. Approved published figure included for source-specific critical visual study. Original author/publisher rights remain; the repository MIT license does not license this image or grant further republication rights. A broadly reusable image license has not been established.
 
 - `assets/calibration/af521a16-aardvark.jpg`: Full Figure 1 from the authors' manuscript deposited in PMC. Presented at VIS 2024; TVCG volume 31(1), January 2025. The conference/journal date distinction is retained. SHA-256 `68aa01b4f6400d42629784cf8ef55c4af63f6e4330e233df3d5c9dc430e23b8b`.
+
+# Landmark figures in `atlas/landmarks/`
+
+Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.
+
+- `atlas/landmarks/panda.jpg`: Goodfellow, Shlens, Szegedy, *Explaining and Harnessing Adversarial Examples* (2014), Figure 1. [Source](https://arxiv.org/pdf/1412.6572#page=3). Licence: not recorded.
+- `atlas/landmarks/cat-elephant.jpg`: Geirhos et al., *ImageNet-trained CNNs are biased towards texture* (2018), Figure 1. [Source](https://arxiv.org/pdf/1811.12231#page=1). Licence: not recorded.
+- `atlas/landmarks/landscape.jpg`: Li, Xu, Taylor, Studer, Goldstein, *Visualizing the Loss Landscape of Neural Nets* (2017), Figure 1. [Source](https://arxiv.org/pdf/1712.09913#page=1). Licence: not recorded.
+- `atlas/landmarks/capitals.jpg`: Mikolov, Sutskever, Chen, Corrado, Dean, *Distributed Representations of Words and Phrases and their Compositionality* (2013), Figure 2. [Source](https://arxiv.org/pdf/1310.4546#page=4). Licence: not recorded.
+- `atlas/landmarks/flat-sharp.jpg`: Keskar, Mudigere, Nocedal, Smelyanskiy, Tang, *On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima* (2016), Figure 1. [Source](https://arxiv.org/pdf/1609.04836#page=3). Licence: not recorded.
+- `atlas/landmarks/waves.jpg`: LIGO Scientific Collaboration and Virgo Collaboration, *Observation of Gravitational Waves from a Binary Black Hole Merger* (2016), Figure 2. [Source](https://arxiv.org/pdf/1602.03837#page=3). Licence: CC BY 3.0.
+- `atlas/landmarks/task-arithmetic.jpg`: Ilharco et al., *Editing Models with Task Arithmetic* (2022), Figure 1. [Source](https://arxiv.org/pdf/2212.04089#page=2). Licence: not recorded.
+- `atlas/landmarks/interpolate.jpg`: Belkin, Hsu, Ma, Mandal, *Reconciling modern machine learning practice and the bias-variance trade-off* (2018), Figure 3. [Source](https://arxiv.org/pdf/1812.11118#page=6). Licence: not recorded.
+- `atlas/landmarks/grokking-circle.jpg`: Liu, Kitouni, Nolte, Michaud, Tegmark, Williams, *Towards Understanding Grokking: An Effective Theory of Representation Learning* (2022), Figure 1. [Source](https://arxiv.org/pdf/2205.10343#page=2). Licence: not recorded.
+- `atlas/landmarks/two-tasks.jpg`: Kirkpatrick et al., *Overcoming catastrophic forgetting in neural networks* (2016), Figure 1. [Source](https://arxiv.org/pdf/1612.00796#page=3). Licence: not recorded.
+- `atlas/landmarks/shortcut.jpg`: Geirhos et al., *Shortcut Learning in Deep Neural Networks* (2020), Figure 2. [Source](https://arxiv.org/pdf/2004.07780#page=5). Licence: not recorded.
+- `atlas/landmarks/superposition.jpg`: Elhage et al., *Toy Models of Superposition* (2022), first figure. [Source](https://arxiv.org/pdf/2209.10652#page=2). Licence: not recorded.
+- `atlas/landmarks/same-faces.jpg`: Kadkhodaie, Guth, Simoncelli, Mallat, *Generalization in diffusion models arises from geometry-adaptive harmonic representations* (2023), Figure 2, top. [Source](https://arxiv.org/pdf/2310.02557#page=5). Licence: not recorded.
+- `atlas/landmarks/re-basin.jpg`: Ainsworth, Hayase, Srinivasa, *Git Re-Basin: Merging Models modulo Permutation Symmetries* (2022), Figure 1. [Source](https://arxiv.org/pdf/2209.04836#page=3). Licence: not recorded.
+- `atlas/landmarks/central-flow.jpg`: Cohen, Damian, Talwalkar, Kolter, Lee, *Understanding Optimization in Deep Learning with Central Flows* (2024), Figure 2. [Source](https://arxiv.org/pdf/2410.24206#page=2). Licence: not recorded.
+- `atlas/landmarks/belief-fractal.jpg`: Shai et al., *Transformers Represent Belief State Geometry in their Residual Stream* (2024), Figure 1. [Source](https://arxiv.org/pdf/2405.15943#page=2). Licence: not recorded.
