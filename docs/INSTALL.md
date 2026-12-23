@@ -19,7 +19,7 @@ python3 install.py --global --agents all
 python3 install.py --doctor
 ```
 
-Python 3.9+ standard library only. For this Python route: no package installation, API key, model execution, subscription, administrator privileges, or modification of unrelated configuration is required. For a fixed release, clone with `--branch v2.0.0`.
+Python 3.9+ standard library only. For this Python route: no package installation, API key, model execution, subscription, administrator privileges, or modification of unrelated configuration is required.
 
 **Global means one operating-system user on this machine, across local projects.** It does not mean all users, remote machines, web/mobile accounts, all cloud workers, or guaranteed automatic invocation in every message.
 

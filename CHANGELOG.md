@@ -2,7 +2,7 @@
 
 ## 2.0.0 — 2026-12-23
 
-Rebuilt for an agent that gets only the link. Version 1.0.2 is kept under the tag `v1.0.2`.
+Rebuilt for an agent that gets only the link. Version 1.0.2 is kept in the branch `version-1.0.2`.
 
 - **C++ renderer.** `kit/mf.hpp`, one header: ray-traced scenes with surfaces, solids, closed cuts, glass, contours and named points. It replaces the three.js stage, Node and Chrome.
 - **Layout tool.** `kit/mf.py`: vector labels on 3D points, plots, drafts of several ideas side by side, one scene from nine directions, layout checks, and a review sheet.
