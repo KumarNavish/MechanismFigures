@@ -46,15 +46,16 @@ for k, m in enumerate(marks):
     d.text((x, y + 374), textwrap.fill('Theory: ' + m['theory'], 74), font=HOW, fill='#16263f', spacing=3)
     d.text((x, y + 434), textwrap.fill('Practice: ' + m['practice'], 74), font=HOW, fill='#0b6e6e', spacing=3)
 sheet.save(ROOT / 'atlas/optimisation.jpg', quality=90)
-marks = json.loads((ROOT / 'atlas/contours/contours.json').read_text())
-sheet = Image.new('RGB', (2000, -(-len(marks) // 3) * 540), 'white'); d = ImageDraw.Draw(sheet)
-for k, m in enumerate(marks):
-    x, y = k % 3 * 667 + 15, k // 3 * 540 + 10
-    d.text((x, y), textwrap.fill(m['idea'], 54), font=IDEA, fill='#5f3dba', spacing=3)
-    place(sheet, ROOT / f'atlas/contours/{m["id"]}.jpg', x, y + 62, 637, 300)
-    d.text((x, y + 374), textwrap.fill(m['see'], 74), font=HOW, fill='#16263f', spacing=3)
-    d.text((x, y + 454), textwrap.fill('How: ' + m['how'], 74), font=HOW, fill='#0b6e6e', spacing=3)
-sheet.save(ROOT / 'atlas/contours.jpg', quality=90)
+every = json.loads((ROOT / 'atlas/contours/contours.json').read_text())
+for name, marks in (('contours', every[:12]), ('contours-more', every[12:])):
+    sheet = Image.new('RGB', (2000, -(-len(marks) // 3) * 540), 'white'); d = ImageDraw.Draw(sheet)
+    for k, m in enumerate(marks):
+        x, y = k % 3 * 667 + 15, k // 3 * 540 + 10
+        d.text((x, y), textwrap.fill(m['idea'], 54), font=IDEA, fill='#5f3dba', spacing=3)
+        place(sheet, ROOT / f'atlas/contours/{m["id"]}.jpg', x, y + 62, 637, 300)
+        d.text((x, y + 374), textwrap.fill(m['see'], 74), font=HOW, fill='#16263f', spacing=3)
+        d.text((x, y + 454), textwrap.fill('How: ' + m['how'], 74), font=HOW, fill='#0b6e6e', spacing=3)
+    sheet.save(ROOT / f'atlas/{name}.jpg', quality=90)
 sheet = Image.new('RGB', (1920, 2000), 'white'); d = ImageDraw.Draw(sheet)
 for name, (x, y, w, h) in EXAMPLES.items():
     place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 50, w - 40, h - 60); d.text((x + 20, y + 12), name + '/', font=BOLD, fill='#5f3dba')

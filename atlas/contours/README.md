@@ -1,6 +1,126 @@
 # An update on a map
 
-Twelve figures that draw what an update does on the level lines of a loss or a density. The lines are the ground and stay pale. The path is the actor. Where it ends is the point.
+Twenty-four figures that draw what an update does on the level lines of a loss or a density, or as paths in a space whose regions have a meaning. Best first. The lines are the ground and stay pale. The path is the actor. Where it ends is the point.
+
+## Four networks in four valleys may be one network with its neurons in another order.
+
+![renamed-neurons](renamed-neurons.jpg)
+
+- **What you see:** Left: rename the neurons of B, C and D, and they should land in the valley of A. Right: if that is so, renamed copies of one network must behave like networks trained apart. They do, in more than 3,000 runs.
+- **How the picture does it:** The guess is three white arrows. The test is one diagonal: what the guess predicts against what was measured.
+- **What it is:** a drawing of the conjecture, and its test on real networks.
+
+[Entezari, Sedghi, Saukh, Neyshabur, *The Role of Permutation Invariance in Linear Mode Connectivity of Neural Networks*, 2021, Figure 1](https://arxiv.org/pdf/2110.06296v2#page=2)
+
+## Momentum wins because it survives a larger step, not because it rolls faster.
+
+![river](river.jpg)
+
+- **What you see:** Same start, same step. Without momentum (blue) the run swings across the valley and goes nowhere. With it (red) the swings die out and it follows the river. The largest safe step grows as the formula says (c).
+- **How the picture does it:** One map shows the cause, one curve with dots tests it. Both use the same two colours.
+- **What it is:** computed on a small example.
+
+[Lu, Bian, Wen, Wu et al., *Towards Understanding Momentum Acceleration in River-Valley Loss Landscape*, 2026, Figure 2](https://arxiv.org/pdf/2609.30957v1#page=8)
+
+## One valley of equally good solutions holds many different functions.
+
+![same-loss](same-loss.jpg)
+
+- **What you see:** Walk along the bright valley. The fit to the data points hardly changes. Between and beyond them the curve changes shape at every stop.
+- **How the picture does it:** Each point on the map is shown again as the function that it stands for. The map alone would hide the difference.
+- **What it is:** computed on a small network.
+
+[Wilson, Izmailov, *Bayesian Deep Learning and a Probabilistic Perspective of Generalization*, 2020, Figure 11](https://arxiv.org/pdf/2002.08791v4#page=22)
+
+## Two trained networks look separated, until you leave the straight line.
+
+![low-road](low-road.jpg)
+
+- **What you see:** The straight line climbs over a hill. The curved road through the dark valley costs nothing, as the flat orange line shows.
+- **How the picture does it:** The same two roads twice: on the map, and as a height along the way.
+- **What it is:** measured on a real network.
+
+[Draxler, Veschgini, Salmhofer, Hamprecht, *Essentially No Barriers in Neural Network Energy Landscape*, 2018, Figure 1](https://arxiv.org/pdf/1803.00885v5#page=1)
+
+## With few examples the model stores points. With many it finds the shape they come from.
+
+![ring](ring.jpg)
+
+- **What you see:** The data lie on a circle. With 2 examples there are two holes, with 9 some false ones between them, with 1,000 one closed ring, as in the exact solution at the right.
+- **How the picture does it:** One map, one number that grows. The truth is a thin circle in every picture, so each error is visible.
+- **What it is:** computed on a small example.
+
+[Pham, Raya, Negri, Zaki et al., *Memorization to Generalization: Emergence of Diffusion Models from Associative Memory*, 2025, Figure 2](https://arxiv.org/pdf/2505.21777v3#page=7)
+
+## Training can settle on a circle that is no solution at all.
+
+![false-orbit](false-orbit.jpg)
+
+- **What you see:** The solution is the dot in the middle. Every run (red) ends on the white loop. In the right picture a second small loop shields the solution and pushes runs away.
+- **How the picture does it:** Theory is one white line, the noisy runs are thin red ones, and they pile up on it.
+- **What it is:** computed on two small games.
+
+[Hsieh, Mertikopoulos, Cevher, *The limits of min-max optimization algorithms: convergence to spurious non-critical sets*, 2020, Figure 2](https://arxiv.org/pdf/2006.09065v2#page=12)
+
+## The cheapest way across is a detour around the most difficult point.
+
+![detour](detour.jpg)
+
+- **What you see:** To flip a magnet, the straight road leads past the critical point, where everything reacts slowly. The cheapest road (outer line) goes far around it. The inner two are held to less heat and still go around.
+- **How the picture does it:** Three roads, one obstacle, and at each place a small picture of the material. The reason for the detour can be seen.
+- **What it is:** computed on the Ising model.
+
+[Rotskoff, Crooks, *Dynamic Riemannian Geometry of the Ising Model*, 2015, Figure 1](https://arxiv.org/pdf/1510.06734v1#page=1)
+
+## Cooperation or competition alone decides whether a group agrees or splits.
+
+![agree-or-split](agree-or-split.jpg)
+
+- **What you see:** Each corner is an option, each thin line one agent. Below a threshold all stay undecided. Above it, agents that cooperate go to one corner together, and agents that compete spread over all three.
+- **How the picture does it:** Two by two: one row for each kind of group, one column for each side of the threshold.
+- **What it is:** computed on a small model.
+
+[Franci, Golubitsky, Bizyaeva, Leonard, *A model-independent theory of consensus and dissensus decision making*, 2019, Figure 4](https://arxiv.org/pdf/1909.05765v2#page=16)
+
+## First noise, then a decision, then a copy.
+
+![three-regimes](three-regimes.jpg)
+
+- **What you see:** Read upwards. In the grey zone all paths are one bundle. At the first line they split by class. At the last line each is pulled to one training image.
+- **How the picture does it:** Two maps are the ends, the paths fill the time between them, and two lines cut it where the theory says.
+- **What it is:** computed on a small example, with images from a real model.
+
+[Biroli, Bonnaire, de Bortoli, Mézard, *Dynamical Regimes of Diffusion Models*, 2024, Figure 1](https://arxiv.org/pdf/2402.18491v1#page=3)
+
+## One rule stretches every small error into a storm. A small change to it makes errors shrink.
+
+![spiral](spiral.jpg)
+
+- **What you see:** A square of starting points, drawn again after each stretch of time in another colour. Left: from the small square outwards into a spiral. Right: from the large red square inwards.
+- **How the picture does it:** It follows a whole patch and not a single path, so growing or shrinking is an area.
+- **What it is:** computed on a two-player game.
+
+[Cheung, Piliouras, *Chaos, Extremism and Optimism: Volume Analysis of Learning in Games*, 2020, Figure 1](https://arxiv.org/pdf/2005.13996v1#page=1)
+
+## With a large step, training can leave the flat valleys and end in the sharp ones.
+
+![sharper](sharper.jpg)
+
+- **What you see:** 2,000 runs start all over the square. After two steps they have left the middle. At the end all sit in the two narrow minima, although many began in the flat ones.
+- **How the picture does it:** The level lines stay fixed, the crowd moves. Three moments are enough.
+- **What it is:** computed on a small example.
+
+[Ziyin, Li, Simon, Ueda, *SGD with a Constant Large Learning Rate Can Converge to Local Maxima*, 2021, Figure 7](https://arxiv.org/pdf/2107.11774v4#page=14)
+
+## Stop when the path begins to turn back.
+
+![u-turn](u-turn.jpg)
+
+- **What you see:** From the black dot the path bounces along the narrow valley. At the end the direction of travel (pink) points back against the road covered (blue). That is the signal.
+- **How the picture does it:** The whole rule is the angle between two arrows.
+- **What it is:** computed on a small example.
+
+[Hoffman, Gelman, *The No-U-Turn Sampler: Adaptively Setting Path Lengths in Hamiltonian Monte Carlo*, 2011, Figure 2](https://arxiv.org/pdf/1111.4246v1#page=6)
 
 ## When a step is too large, the overshoot itself brings training back.
 

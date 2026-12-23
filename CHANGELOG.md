@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.10.0 — 2026-12-23
+
+A second, wider search for updates on a map, at the owner's request.
+
+- **Twelve new contour figures.** They now make the sheet `atlas/contours.jpg`: four networks that are one network in another order, momentum in a river valley, one valley with many functions, runs that settle on a circle that is no solution, a detour around a critical point, agents that agree or split, and six more. About 100 more papers, now also from games, sampling, physics and biology. The search: [docs/CURATION.md](docs/CURATION.md).
+- **Kept.** The twelve of 2.9.0 stay in `atlas/contours/`, with their own sheet `atlas/contours-more.jpg`. The method is unchanged.
+
 ## 2.9.0 — 2026-12-23
 
 Twelve updates drawn on level lines, at the owner's request.

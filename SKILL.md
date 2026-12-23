@@ -5,7 +5,7 @@ license: MIT for code and text. Published reference figures keep their own licen
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "2.9.0"
+  version: "2.10.0"
 ---
 
 # Mechanism figures

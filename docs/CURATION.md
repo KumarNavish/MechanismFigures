@@ -177,3 +177,11 @@ The owner asked for extraordinary diagrams that show a mechanism through updates
 
 - Four are measured on real networks: `half-way-back`, `centre`, `memory-map`, `bat`. Six are computed on small examples, two are drawings (`satellite`, `two-basins`).
 - Left out although good: elastic weight consolidation (a landmark already covers forgetting), complex momentum, adaptive restart, model soups and Model Stock (the same idea as `centre`), symmetry teleportation, the octopus of saddle points, conflict-averse gradients (too many small panels), central flows, constant step size as sampling.
+
+### The second search (2.10.0)
+
+The owner found some of the twelve good and asked for much better ones. The first search had stayed close to optimisers. The second asked where else something moves over a map: learning in games, samplers, thermodynamics, cell fates, active particles, groups that decide, diffusion models. About 100 more papers were opened, about 35 figures looked at closely, twelve kept. The question was the same as before, and one more was asked: does the picture change what the reader believed? The choice is by one judge and was not tested with readers.
+
+- One is measured on a real network (`low-road`), one joins a drawing to more than 3,000 trained networks (`renamed-neurons`), ten are computed on small examples, one of these with images from a real model.
+- Not all are contour plots in the strict sense. `agree-or-split`, `spiral`, `detour` and `three-regimes` draw paths or patches in a space whose regions have a meaning.
+- Left out although good: fractal basins of gradient descent and riddled basins (striking, but the cause is not in the picture), sloppy models as a curved sheet (too many labels), Frank-Wolfe zigzags, funnels for samplers, ridge riding, two channels between two wells, cell-fate landscapes (long captions needed).
