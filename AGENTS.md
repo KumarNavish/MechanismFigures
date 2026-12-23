@@ -17,6 +17,6 @@ Needs a C++20 compiler, and Python with matplotlib, numpy and pillow.
 - Atlas images are published figures or crops of them. No generated image goes into the atlas.
 - Retired references do not come back. Their IDs are in `assets/references.json`.
 - The user retained twelve references on 2026-10-08. Do not remove them or change their image bytes without the user's instruction.
-- The sixteen figures in `atlas/landmarks/` were asked for by the owner on 2026-12-23, who said not to select by licence. A new one must be easier to understand than the hardest that is there, by the test in `docs/TESTS.md`, round 7.
+- The twenty figures in `atlas/landmarks/` were asked for by the owner on 2026-12-23, who said not to select by licence and to search widely, beyond the famous ones. A new one must be easier to understand than the hardest that is there, by the test in `docs/TESTS.md`, round 8.
 - Any other new reference needs a verified licence, a source URL, a treatment note and a look at the real image. Record who selected it in `approval`.
 - The installer does not call a model, change account settings or write outside its declared paths.

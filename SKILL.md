@@ -5,7 +5,7 @@ license: MIT for code and text. Published reference figures keep their own licen
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # Mechanism figures
@@ -16,7 +16,7 @@ If there is no `kit/` folder beside this file, get it first: `git clone --depth 
 
 **1. Find the one idea.** Work from the equations, the code or the data. Write the answer to "why does this happen?" as you would say it to a friend, in one sentence of at most 15 words, without a symbol. *Eight parameters, eight points: only one curve fits, so it must go wild.* If the sentence needs "and also", you have two figures. Choose the idea that surprises most and explains most. All the rest goes to the caption. If the user asked for more than one idea, draw one figure for each, and say so.
 
-**2. Find the picture of that sentence.** First open [atlas/landmarks.jpg](atlas/landmarks.jpg): sixteen figures from papers that made a very hard idea simple. This is the standard, and yours must reach it or go beyond. In each, one thing stays the same, one thing changes, and the change is the idea: the same panda with another name, the same shift on a wide and a narrow valley, the same numbers that become a ring. The best of them use things that everybody knows: a panda, a cat, cities, faces, stars and moons. Say for your sentence what stays the same, what changes, and which familiar thing can stand in the picture: *The cat sat on the ...* with its real next words, not word 1 to word 12. Take their way of thinking, not their subject or their style.
+**2. Find the picture of that sentence.** First open [atlas/landmarks.jpg](atlas/landmarks.jpg): twenty figures from papers that made a very hard idea simple. This is the standard, and yours must reach it or go beyond. In each, one thing stays the same, one thing changes, and the change is the idea. Four ways to do it: turn one knob until two things become one (`cannon`), put the cause beside its effect (`black-hole`, `waves`), take the suspect away and put it elsewhere (`clever`), carry one object through (`owls`). The best use things that everybody knows: a throw, an owl, a cat, faces. Say for your sentence what stays the same, what changes, and which familiar thing can stand in the picture: *The cat sat on the ...* with its real next words, not word 1 to word 12. Take their thinking, not their style.
 
 Then take the smallest real case and compute it: 8 points, 5 keys, 4 words, 16 layers. Think of five pictures in one line each. For each ask: is the consequence **visible as a shape**, before a word is read? A curve that shoots away, one bar that is left alone, an angle that stays, a pile half as high. Take the one that a good teacher would draw on a whiteboard: the thing at the moment when it happens, with the fewest marks. Not a record of it over time, not a plot of a result.
 

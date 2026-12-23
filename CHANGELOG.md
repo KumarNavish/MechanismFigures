@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.4.0 — 2026-12-23
+
+Twenty landmark figures, from a search idea by idea across the sciences.
+
+- **Landmarks.** Eight new, among them Newton's cannon, Lorenz's printout, a protein's contacts read from evolution, light bent around a black hole, and the first ones on voting and on distillation. Four weaker ones left. How they were chosen: [docs/CURATION.md](docs/CURATION.md).
+- **Method.** Step 2 names four ways in which the best figures work.
+- **Tests.** Against 2.3.0 on two new topics: one better, one slightly worse: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.3.0 — 2026-12-23
 
 Sixteen landmark figures from papers are the standard to reach.

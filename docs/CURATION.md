@@ -50,3 +50,14 @@ The owner asked for figures from papers in their fields that carry a very comple
 - The sixteen that are left are in the order of effort. In nearly all, one thing stays the same and one thing changes.
 - No figure on voting was good enough. The figures on distillation were not either.
 - The readers knew several of the famous figures, so their effort may be rated too low.
+
+## Twenty landmarks: the second search, December 2026
+
+The owner found the first sixteen not ambitious enough and the search not thoughtful enough: it had mostly returned famous machine learning figures. The second search began with a list of hard ideas, in the four fields of the owner and in physics, astronomy, biology, mathematics and the history of science, and looked for each idea separately. About 175 more papers were looked through, page by page, and about 60 figures were cut out.
+
+- 32 finalists and the sixteen went to readers who saw only the picture, two for each picture. They explained it and rated clarity, depth and insight. Insight counted double, depth half.
+- Eight came in: `cannon`, `lorenz`, `coev`, `black-hole`, `owls`, `clever`, `districts`, `electrons`. Four went out: `task-arithmetic`, `interpolate`, `re-basin`, `belief-fractal`. The best of all was Newton's cannon.
+- Left out although famous: Hubble's 1929 plot, Penrose's collapse diagram, the Bullet Cluster, the first black-hole simulation, Galileo's Jupiter. Their importance lies outside the picture, or the symbols must be known. The dartboard of bias and variance is clear, but the idea is easy. `central-flow` stayed by choice: other figures were as good, but none on optimisation dynamics.
+- Voting and distillation now have one figure each. On replay and drift `two-tasks` is still the best that was found.
+- What the best do: turn one knob until two things become one; put the cause beside its effect; take the suspect away and put it elsewhere; carry one object through.
+- Limits: all sources are on arXiv, because the sites of journals and archives could not be opened. The readers are AI models and knew nearly all the figures, so the scores are generous.

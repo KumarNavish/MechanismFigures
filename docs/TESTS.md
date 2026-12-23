@@ -58,6 +58,17 @@ Three new topics: [`vote`](briefs/vote.md), [`topk`](briefs/topk.md), [`proxy`](
 
 To look at the landmarks did not help by itself. Two sentences were added: use a thing that everybody knows, as the best landmarks do, and name each thing where the eye starts. With them the figures became concrete (*Capital of Australia? Sydney*; *The cat sat on the ...*). One topic became easier, two stayed equal, none became more striking. One figure for each cell: too few to prove a gain. The final text was written after the readers' remarks on the same three topics.
 
+## Round 8: twenty landmarks
+
+Two new topics: [`softlabels`](briefs/softlabels.md), [`luckypick`](briefs/luckypick.md). One agent drew each with 2.3.0, one with 2.4.0. Two new readers saw all four, picture only, in opposite order. 23 December 2026, Claude Opus 5.6.
+
+| Topic | 2.3.0: effort, how striking | 2.4.0: effort, how striking |
+|---|---|---|
+| `softlabels` | 3 and 2, 8 and 9 | 3 and 3, 7 and 8 |
+| `luckypick` | 4 and 4, 5 and 4 | 3 and 3, 7 and 6 |
+
+One topic became better, one slightly worse, where the 2.4.0 figure used one colour for two parts that join. One figure for each cell: too few to prove a gain. The bar for a new landmark: the readers of the second search ([CURATION.md](CURATION.md)) gave the hardest one, `electrons`, a clarity of 6.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
@@ -69,3 +80,4 @@ To look at the landmarks did not help by itself. Two sentences were added: use a
 - A fast tool makes an agent stop early. An explanation in the caption does not count.
 - A mark that is named late, or only once at the end, was the worst obstacle in most figures of round 7.
 - Examples pull every figure towards them.
+- When two parts join into one thing, each keeps its own colour, so that the reader sees where each came from (round 8).

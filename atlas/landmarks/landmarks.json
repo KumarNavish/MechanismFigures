@@ -1,16 +1,5 @@
 [
  {
-  "id": "panda",
-  "idea": "A change that nobody can see makes a network certain and wrong.",
-  "how": "A sum of pictures. The first and the last look the same; only the name under them differs.",
-  "paper": "Explaining and Harnessing Adversarial Examples",
-  "authors": "Goodfellow, Shlens, Szegedy",
-  "year": 2014,
-  "figure": "Figure 1",
-  "source": "https://arxiv.org/pdf/1412.6572#page=3",
-  "licence": "not recorded"
- },
- {
   "id": "cat-elephant",
   "idea": "A network sees texture where we see shape.",
   "how": "One impossible animal: outline of a cat, skin of an elephant. The answer below it is the proof.",
@@ -22,6 +11,39 @@
   "licence": "not recorded"
  },
  {
+  "id": "owls",
+  "idea": "A student model takes over a trait that its training data never mentions.",
+  "how": "One owl goes from the teacher to the student. Between them there is nothing but numbers.",
+  "paper": "Subliminal Learning: Language models transmit behavioral traits via hidden signals in data",
+  "authors": "Cloud, Le et al.",
+  "year": 2025,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2507.14805#page=1",
+  "licence": "not recorded"
+ },
+ {
+  "id": "panda",
+  "idea": "A change that nobody can see makes a network certain and wrong.",
+  "how": "A sum of pictures. The first and the last look the same; only the name under them differs.",
+  "paper": "Explaining and Harnessing Adversarial Examples",
+  "authors": "Goodfellow, Shlens, Szegedy",
+  "year": 2014,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1412.6572#page=3",
+  "licence": "not recorded"
+ },
+ {
+  "id": "cannon",
+  "idea": "Falling and orbiting are the same motion.",
+  "how": "A throw that everybody knows, a little faster each time. At last the ground curves away and the ball never lands.",
+  "paper": "How to make the Earth orbit the Sun in 1614 (reproduces Isaac Newton, A Treatise of the System of the World, 1728)",
+  "authors": "Graney",
+  "year": 2019,
+  "figure": "Figure 7",
+  "source": "https://arxiv.org/pdf/1902.04617#page=11",
+  "licence": "not recorded"
+ },
+ {
   "id": "landscape",
   "idea": "Skip connections make a hopeless loss surface easy.",
   "how": "The same network twice. Only the skip connections differ, and mountains become a bowl.",
@@ -30,6 +52,28 @@
   "year": 2017,
   "figure": "Figure 1",
   "source": "https://arxiv.org/pdf/1712.09913#page=1",
+  "licence": "not recorded"
+ },
+ {
+  "id": "clever",
+  "idea": "The classifier did not learn the horse. It learned the tag in the corner.",
+  "how": "An experiment in pictures: take the tag away and the horse is gone, put it on a car and the car is a horse.",
+  "paper": "Unmasking Clever Hans Predictors and Assessing What Machines Really Learn",
+  "authors": "Lapuschkin et al.",
+  "year": 2019,
+  "figure": "Figure 2a",
+  "source": "https://arxiv.org/pdf/1902.10178#page=4",
+  "licence": "not recorded"
+ },
+ {
+  "id": "coev",
+  "idea": "Two places in a protein that change together over evolution touch in the folded protein.",
+  "how": "Two coloured columns in a list of sequences, and the same two colours side by side in the fold.",
+  "paper": "3D Protein Structure Predicted from Sequence",
+  "authors": "Marks et al.",
+  "year": 2011,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1110.5091#page=2",
   "licence": "not recorded"
  },
  {
@@ -55,6 +99,28 @@
   "licence": "not recorded"
  },
  {
+  "id": "lorenz",
+  "idea": "A difference too small to notice makes the future impossible to predict.",
+  "how": "Two lines that begin as one. No equation: the eye finds the place where they part.",
+  "paper": "Chaos at Fifty (reproduces the printout of Edward Lorenz)",
+  "authors": "Motter, Campbell",
+  "year": 2013,
+  "figure": "Figure 1b",
+  "source": "https://arxiv.org/pdf/1306.5777#page=10",
+  "licence": "not recorded"
+ },
+ {
+  "id": "shortcut",
+  "idea": "A network can pass the test with the wrong rule.",
+  "how": "A puzzle of stars and moons. The reader sees shape, then finds that position explains the answers too.",
+  "paper": "Shortcut Learning in Deep Neural Networks",
+  "authors": "Geirhos et al.",
+  "year": 2020,
+  "figure": "Figure 2",
+  "source": "https://arxiv.org/pdf/2004.07780#page=5",
+  "licence": "not recorded"
+ },
+ {
   "id": "waves",
   "idea": "Two black holes merge, and space itself shakes in their rhythm.",
   "how": "The event is drawn above its signal, on one time axis. Each part of the wave gets a cause.",
@@ -64,39 +130,6 @@
   "figure": "Figure 2",
   "source": "https://arxiv.org/pdf/1602.03837#page=3",
   "licence": "CC BY 3.0"
- },
- {
-  "id": "task-arithmetic",
-  "idea": "A skill is an arrow between two networks: reverse it, add it, combine it.",
-  "how": "The long winding training path is replaced by one straight arrow. The rest is school geometry.",
-  "paper": "Editing Models with Task Arithmetic",
-  "authors": "Ilharco et al.",
-  "year": 2022,
-  "figure": "Figure 1",
-  "source": "https://arxiv.org/pdf/2212.04089#page=2",
-  "licence": "not recorded"
- },
- {
-  "id": "interpolate",
-  "idea": "A model with far more parameters can fit every point and be calmer.",
-  "how": "Two curves through the same ten points: one goes wild between them, one stays calm.",
-  "paper": "Reconciling modern machine learning practice and the bias-variance trade-off",
-  "authors": "Belkin, Hsu, Ma, Mandal",
-  "year": 2018,
-  "figure": "Figure 3",
-  "source": "https://arxiv.org/pdf/1812.11118#page=6",
-  "licence": "not recorded"
- },
- {
-  "id": "grokking-circle",
-  "idea": "Long after it has memorised the answers, a network finds the structure.",
-  "how": "The same numbers, three times. Disorder, disorder, then a ring: understanding is a shape.",
-  "paper": "Towards Understanding Grokking: An Effective Theory of Representation Learning",
-  "authors": "Liu, Kitouni, Nolte, Michaud, Tegmark, Williams",
-  "year": 2022,
-  "figure": "Figure 1",
-  "source": "https://arxiv.org/pdf/2205.10343#page=2",
-  "licence": "not recorded"
  },
  {
   "id": "two-tasks",
@@ -110,14 +143,48 @@
   "licence": "not recorded"
  },
  {
-  "id": "shortcut",
-  "idea": "A network can pass the test with the wrong rule.",
-  "how": "A puzzle of stars and moons. The reader sees shape, then finds that position explains the answers too.",
-  "paper": "Shortcut Learning in Deep Neural Networks",
-  "authors": "Geirhos et al.",
-  "year": 2020,
+  "id": "black-hole",
+  "idea": "A black hole shows us the back of its own disc.",
+  "how": "The bent rays stand beside the photograph that they make. A strange picture explains itself.",
+  "paper": "An Illustrated History of Black Hole Imaging: Personal Recollections (1972-2002)",
+  "authors": "Luminet",
+  "year": 2019,
+  "figure": "Figure 3",
+  "source": "https://arxiv.org/pdf/1902.11196#page=5",
+  "licence": "not recorded"
+ },
+ {
+  "id": "districts",
+  "idea": "The same votes give another winner when they are grouped in another way.",
+  "how": "Fifty dots that never move. Only the lines around them do: 3 to 2, 5 to 0, 2 to 3.",
+  "paper": "Gerrymandering and computational redistricting",
+  "authors": "Guest, Kanayet, Love",
+  "year": 2017,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/1711.04640#page=2",
+  "licence": "not recorded",
+  "treatment": "without the panel letters a, b, c"
+ },
+ {
+  "id": "grokking-circle",
+  "idea": "Long after it has memorised the answers, a network finds the structure.",
+  "how": "The same numbers, three times. Disorder, disorder, then a ring: understanding is a shape.",
+  "paper": "Towards Understanding Grokking: An Effective Theory of Representation Learning",
+  "authors": "Liu, Kitouni, Nolte, Michaud, Tegmark, Williams",
+  "year": 2022,
+  "figure": "Figure 1",
+  "source": "https://arxiv.org/pdf/2205.10343#page=2",
+  "licence": "not recorded"
+ },
+ {
+  "id": "central-flow",
+  "idea": "Training that jumps from wall to wall still follows one smooth path.",
+  "how": "A smooth line runs through the middle of the zigzag. The valley beside it shows why it zigzags.",
+  "paper": "Understanding Optimization in Deep Learning with Central Flows",
+  "authors": "Cohen, Damian, Talwalkar, Kolter, Lee",
+  "year": 2024,
   "figure": "Figure 2",
-  "source": "https://arxiv.org/pdf/2004.07780#page=5",
+  "source": "https://arxiv.org/pdf/2410.24206#page=2",
   "licence": "not recorded"
  },
  {
@@ -143,36 +210,15 @@
   "licence": "not recorded"
  },
  {
-  "id": "re-basin",
-  "idea": "Two networks that seem different are one solution with its neurons in another order.",
-  "how": "The straight way crosses a barrier. After one jump into the other valley, it does not. A cross and a tick.",
-  "paper": "Git Re-Basin: Merging Models modulo Permutation Symmetries",
-  "authors": "Ainsworth, Hayase, Srinivasa",
-  "year": 2022,
-  "figure": "Figure 1",
-  "source": "https://arxiv.org/pdf/2209.04836#page=3",
-  "licence": "not recorded"
- },
- {
-  "id": "central-flow",
-  "idea": "Training that jumps from wall to wall still follows one smooth path.",
-  "how": "A smooth line runs through the middle of the zigzag. The valley beside it shows why it zigzags.",
-  "paper": "Understanding Optimization in Deep Learning with Central Flows",
-  "authors": "Cohen, Damian, Talwalkar, Kolter, Lee",
-  "year": 2024,
-  "figure": "Figure 2",
-  "source": "https://arxiv.org/pdf/2410.24206#page=2",
-  "licence": "not recorded"
- },
- {
-  "id": "belief-fractal",
-  "idea": "A network that only predicts the next symbol builds a map of the hidden world behind it.",
-  "how": "First the fractal that theory predicts, then the network’s own states. They sharpen into it, colour by colour.",
-  "paper": "Transformers Represent Belief State Geometry in their Residual Stream",
-  "authors": "Shai et al.",
-  "year": 2024,
-  "figure": "Figure 1",
-  "source": "https://arxiv.org/pdf/2405.15943#page=2",
-  "licence": "not recorded"
+  "id": "electrons",
+  "idea": "Electrons land one by one like grains, and together they make a wave.",
+  "how": "The same screen, four times. Only the number of dots grows, and stripes appear.",
+  "paper": "Controlled double-slit electron diffraction",
+  "authors": "Bach, Pope, Liou, Batelaan",
+  "year": 2012,
+  "figure": "Figure 3, b to e",
+  "source": "https://arxiv.org/pdf/1210.6243#page=8",
+  "licence": "not recorded",
+  "treatment": "four of the five frames, in two rows and not in one column"
  }
 ]

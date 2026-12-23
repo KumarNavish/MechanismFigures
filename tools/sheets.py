@@ -30,7 +30,7 @@ for name, entries in ATLAS.items():
         d.text((x + 20, y + 12), rid, font=BOLD, fill='#5f3dba'); d.text((x + 20, y + 40), idea, font=PLAIN, fill='#16263f')
     sheet.save(ROOT / f'atlas/{name}.jpg', quality=88)
 marks = json.loads((ROOT / 'atlas/landmarks/landmarks.json').read_text())
-sheet = Image.new('RGB', (2000, 1960), 'white'); d = ImageDraw.Draw(sheet)
+sheet = Image.new('RGB', (2000, len(marks) // 4 * 490), 'white'); d = ImageDraw.Draw(sheet)
 for k, m in enumerate(marks):
     x, y = k % 4 * 500 + 15, k // 4 * 490 + 10
     d.text((x, y), textwrap.fill(m['idea'], 42), font=IDEA, fill='#5f3dba', spacing=3)

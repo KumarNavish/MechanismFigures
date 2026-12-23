@@ -8,9 +8,9 @@
 
 ## The standard
 
-Sixteen figures from papers that made a very hard idea simple. The agent looks at them first, and compares its own figure with them last. [See each one large, with its paper](atlas/landmarks).
+Twenty figures from papers that made a very hard idea simple. The agent looks at them first, and compares its own figure with them last. [See each one large, with its paper](atlas/landmarks).
 
-<p align="center"><a href="atlas/landmarks"><img src="atlas/landmarks.jpg" width="900" alt="Sixteen published figures, each with its idea in one sentence and how the picture shows it."></a></p>
+<p align="center"><a href="atlas/landmarks"><img src="atlas/landmarks.jpg" width="900" alt="Twenty published figures, each with its idea in one sentence and how the picture shows it."></a></p>
 
 ## Use it
 
@@ -29,7 +29,7 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 ## What the agent gets
 
 - **[One page of method](SKILL.md).** Say the one idea in a sentence, find the shape that shows it, draw it large, take away all that can go, ask a stranger.
-- **[Sixteen landmark figures](atlas/landmarks)** as the standard to reach.
+- **[Twenty landmark figures](atlas/landmarks)** as the standard to reach.
 - **[A C++ ray tracer and a layout tool](kit/API.md).** One header and one Python file. Surfaces, solids, cuts, glass, arrows, exact colours, vector labels, plots beside the scene, and a check of the layout. A draft takes seconds.
 - **[Eight worked examples](examples)** with their short source.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).
@@ -46,7 +46,7 @@ New readers saw only the picture, without caption, and rated the effort to follo
 | Rectified flow | 7 | 3 |
 | Neural collapse | 8 | 3 |
 
-Drawing took 1 to 2 minutes, against 10 to 21. One AI reader for each figure. The sixteen landmarks were added later; on three other topics they changed the effort little (5 to 4 on one, equal on two). [All rounds, also the lost ones](docs/TESTS.md).
+Drawing took 1 to 2 minutes, against 10 to 21. One AI reader for each figure. Sixteen landmarks were added later; on three other topics they changed the effort little (5 to 4 on one, equal on two). With the present twenty, one of two topics became better and one slightly worse. [All rounds, also the lost ones](docs/TESTS.md).
 
 A person must still check the science.
 

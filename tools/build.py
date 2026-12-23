@@ -86,9 +86,9 @@ def landmarks():
 
 def landmark_page():
     out = ['# A very hard idea in a very simple picture', '',
-           'Sixteen figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.', '']
+           'Twenty figures from papers, easiest first. In each, one thing stays the same and one thing changes, and the change is the idea. A new figure should be as quick to understand as these, or quicker.', '']
     for m in landmarks():
-        out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '', m['how'], '', f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})', '']
+        out += [f'## {m["idea"]}', '', f'![{m["id"]}]({m["id"]}.jpg)', '', m['how'], '', f'[{m["authors"]}, *{m["paper"]}*, {m["year"]}, {m["figure"]}]({m["source"]})' + (f' Shown here: {m["treatment"]}.' if m.get('treatment') else ''), '']
     return '\n'.join(out).rstrip() + '\n'
 
 
@@ -109,7 +109,7 @@ def third_party(data):
         out.append('')
     out += ['# Landmark figures in `atlas/landmarks/`', '',
             'Cropped from the arXiv PDF of each paper and saved as JPEG, for critical study. No general reuse licence is claimed. Where the licence is "not recorded", check the arXiv page of the paper before you reuse the figure.', '']
-    out += [f'- `atlas/landmarks/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' for m in landmarks()]
+    out += [f'- `atlas/landmarks/{m["id"]}.jpg`: {m["authors"]}, *{m["paper"]}* ({m["year"]}), {m["figure"]}. [Source]({m["source"]}). Licence: {m["licence"]}.' + (f' Changed: {m["treatment"]}.' if m.get('treatment') else '') for m in landmarks()]
     return '\n'.join(out).rstrip() + '\n'
 
 
