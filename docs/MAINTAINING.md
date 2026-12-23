@@ -4,7 +4,7 @@
 |---|---|---|
 | The method | `SKILL.md`, one page | none |
 | The kit | `kit/mf.hpp`, `kit/mf.py`, and `kit/API.md` for each change that an agent can see | none |
-| Worked examples | `examples/*/{scene.cpp,figure.py}` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
+| Worked examples | `examples/*/figure.py`, `kit/scenes/*` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
 | Published figures | `assets/references.json`, `assets/calibration/` | `references/`, `assets/gallery.html`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/` with `tools/sheets.py` |
 | Install routes | `tools/agent_hosts.json`, `tools/install.py`, `tools/global_install.py` | none |
 
@@ -17,7 +17,7 @@ The tests compile one scene and lay out one figure. A test that passes does not 
 
 ## Change the method
 
-Test a change of `SKILL.md` as in [TESTS.md](TESTS.md): two agents, one brief, blind readers. Use a new brief. Advice that sounds right often makes figures worse.
+Test a change of `SKILL.md` as in [TESTS.md](TESTS.md): two agents, one brief, and new readers who see only the picture and explain it. Use a new brief. Advice that sounds right often makes figures worse.
 
 ## Add a reference
 

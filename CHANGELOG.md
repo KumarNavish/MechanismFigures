@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.1.0 — 2026-12-23
+
+The figures of 2.0.0 looked like abstract art. The method now starts from one small real case.
+
+- **Method.** Work one case by hand, draw the things themselves, change one thing and show what follows. No invented spaces. A stranger who sees only the picture must explain it.
+- **Examples.** `double-descent` and `attention-scaling` are redrawn from one concrete case each. `rotary-positions` and `speculative-decoding` are new, drawn by agents that had only this repository. Four technique scenes moved to `kit/scenes/`.
+- **Tests.** A new round in which readers explain the picture and do not choose between two: [docs/TESTS.md](docs/TESTS.md).
+
 ## 2.0.0 — 2026-12-23
 
 Rebuilt for an agent that gets only the link. Version 1.0.2 is kept in the branch `version-1.0.2`.

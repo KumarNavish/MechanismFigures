@@ -1,4 +1,4 @@
-import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parents[2] / "kit"))
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parents[2]))
 import mf
 fig = mf.Figure(135, 88)
 a = fig.scene("scene.cpp", "update", 2, 9)

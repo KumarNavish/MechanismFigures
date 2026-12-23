@@ -1,4 +1,4 @@
-import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parents[2] / "kit"))
+import sys, pathlib; sys.path.insert(0, str(pathlib.Path(__file__).parents[2]))
 import mf
 fig = mf.Figure(180, 66)
 a, b, c = [fig.scene("scene.cpp", n, 60 * i, 8) for i, n in enumerate(["flat", "turning", "folded"])]

@@ -11,12 +11,32 @@ One agent draws a [brief](briefs) with the repository, another draws it without.
 
 Version 1.0.2 took 13 to 22 minutes on three of the topics. Against the first draft of 2.0, two readers preferred the new figure in 1 topic and were split in 2.
 
-What the numbers do not show: round 4 used topics that earlier versions had seen, with one figure for each topic and side, and three readers that are the same model. The result is a direction, not a proof. Two of the figures of round 4 are now worked examples, so those two topics (`scaling`, `descent`) cannot be used for a test again.
+**These rounds asked the wrong question.** The readers knew the brief and said which figure they preferred. That rewards figures that look sophisticated. The owner of this repository looked at two winners of round 4 and called them abstract art: surfaces and planes in invented spaces that the reader must learn first.
+
+## Round 5: only the picture
+
+One new reader for each figure sees the image without caption or brief, explains what happens and why, lists what had to be guessed, and rates the effort from 1 (instant) to 10 (a puzzle). 23 December 2026, Claude Opus 5.6.
+
+| Topic | Figure | Effort | Worst obstacle that the reader named |
+|---|---|---|---|
+| `scaling` | 2.0.0 | 6 | the domes: nothing says what a position on the surface means |
+| | 2.1.0 | 4 | the last column: when is 1 added (relabelled after this reading) |
+| `descent` | 2.0.0 | 6 | the planes that hide the line and the points |
+| | 2.1.0 | 3 | a band without a label (labelled after this reading) |
+| `rope` | without the repository | 5 | the 3D view with overlapping curves and sheets |
+| | with 2.1.0 | 4 | the words "query", "key" and "pair" |
+| `spec` | without the repository | 5 | a slanted slab with time, place and verdict in one shape |
+| | with 2.1.0 | 4 | from one rejected word to stacks of ten draws |
+| `collapse` | without the repository | 5 | threads, curves and fans that overlap |
+| | with 2.1.0 | 4 | arrows, rods and dots that overlap |
+
+All readers explained the mechanism correctly, so the test separates figures by effort only. The two redrawn figures for `scaling` and `descent` were made by the session that wrote the method, not by a test agent. The agents for `rope`, `spec` and `collapse` had only the repository and the brief; `rope`, `spec` and `collapse` were also used in earlier rounds, and the figures without the repository are the ones from those rounds. One reader for each figure, the same model as the agents: a direction, not a proof. Five topics (`scaling`, `descent`, `rope`, `spec`, and checkpointing) are now worked examples and cannot be used for a test again.
 
 ## What was learned
 
-- A fast tool makes an agent stop early. The instruction to design first and to draft twice helped more than any advice about style.
-- Examples shown before the design pull every figure towards the examples.
-- An explanation in the caption does not count. Readers prefer the picture that answers "why this and no other" itself.
-- Countable things win: blocks that overflow here and fill gaps there. Curtains, ribbons and stacked sheets that hide each other lose.
-- The open weakness is the striking single picture.
+- Ask a reader to explain, not to choose. Preference between two figures rewards rich pictures.
+- One small real case, carried through every step, beats a general picture. The reader checks it by eye.
+- One thing touched, and what follows from it, shows the cause: a point raised, a word added in front.
+- An invented space (weights, losses, a simplex) must be learned before the mechanism. In 5 of 5 older figures the worst obstacle was a 3D drawing of this kind, or overlap in one.
+- A fast tool makes an agent stop early. An explanation in the caption does not count.
+- Examples pull every figure towards them.

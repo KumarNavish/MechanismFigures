@@ -12,8 +12,7 @@ ATLAS = {'inside':[('tokamak-cutaway.png','tokamak','Cut the vessel open; the sa
  ('cohen-untangling.png','cohen-untangling','Two sheets come apart, layer by layer'),('flagellar-stator.jpg','flagellar-stator','Without the part, then with it, in the same views'),('myosin-stroke.png','myosin-stroke','Two states laid over each other')],
 'space':[('weiler-gauge-mobius.png','weiler-gauge','A surface and its flat map; one lizard is followed through both'),('a4bc70a9-torus-a.png','torus','The same field on a torus and unrolled'),('safaie-dynamics.png','safaie-dynamics','One path in two planes, then aligned'),
  ('plenoxels.png','plenoxels','One ray goes through every panel'),('wolf-tomography.png','wolf-tomography','A volume and the projections that it casts'),('frenzel-chiral.png','frenzel-chiral','A field on the real structure, and its simplest path')]}
-EXAMPLES = {'double-descent': (0, 0, 960, 640), 'attention-scaling': (960, 0, 960, 640), 'checkpointing': (0, 640, 960, 640), 'averaging': (960, 640, 960, 640),
-            'shadows': (0, 1280, 640, 560), 'rank-one': (640, 1280, 640, 560), 'folding': (1280, 1280, 640, 560)}
+EXAMPLES = {'double-descent': (0, 0, 960, 760), 'attention-scaling': (960, 0, 960, 760), 'rotary-positions': (0, 760, 960, 640), 'speculative-decoding': (960, 760, 960, 640), 'checkpointing': (480, 1400, 960, 640)}
 
 
 def place(sheet, file, x, y, w, h):
@@ -28,7 +27,7 @@ for name, entries in ATLAS.items():
         place(sheet, ROOT / 'assets/calibration' / file, x + 20, y + 70, 920, 550)
         d.text((x + 20, y + 12), rid, font=BOLD, fill='#5f3dba'); d.text((x + 20, y + 40), idea, font=PLAIN, fill='#16263f')
     sheet.save(ROOT / f'atlas/{name}.jpg', quality=88)
-sheet = Image.new('RGB', (1920, 1840), 'white'); d = ImageDraw.Draw(sheet)
+sheet = Image.new('RGB', (1920, 2040), 'white'); d = ImageDraw.Draw(sheet)
 for name, (x, y, w, h) in EXAMPLES.items():
     place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 50, w - 40, h - 60); d.text((x + 20, y + 12), name + '/', font=BOLD, fill='#5f3dba')
 sheet.save(ROOT / 'examples/sheet.jpg', quality=90)

@@ -1,46 +1,47 @@
 ---
 name: mechanism-figures
-description: Make a figure that shows HOW something works - a paper's figure 1, a method, model, algorithm, proof idea, device or process - as a ray-traced 3D picture with vector labels, or repair one that looks like boxes and arrows. Also for result plots that sit beside a mechanism.
+description: Make a figure that shows HOW something works - a paper's figure 1, a method, model, algorithm, proof idea, device or process - from one concrete worked case that a stranger can follow, or repair one that looks like boxes and arrows. Also for result plots that sit beside a mechanism.
 license: MIT for code and text. Published reference figures keep their own licences, see THIRD_PARTY.md.
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "2.0.0"
+  version: "2.1.0"
 ---
 
 # Mechanism figures
 
-A reader who sees the picture with every word covered can say what the system does next, and what changes when one part is changed.
+**A stranger who sees only the picture can say what happens, why, and what changes if one thing changes.** Beautiful shapes that need a caption are abstract art. They fail, however rich they look.
 
-The kit in this repository (a C++ ray tracer and a layout tool) makes drawing cheap: a full draft takes a minute. If there is no `kit/` folder beside this file, get it first: `git clone --depth 1 --filter=blob:none --sparse https://github.com/KumarNavish/MechanismFigures && cd MechanismFigures && git sparse-checkout set kit examples atlas`.
+If there is no `kit/` folder beside this file, get it first: `git clone --depth 1 --filter=blob:none --sparse https://github.com/KumarNavish/MechanismFigures && cd MechanismFigures && git sparse-checkout set kit examples atlas`. The kit makes a draft cheap. Spend the time on the idea.
 
-**Spend the time you save on the idea and on a second version.** Agents that stopped at their first good-looking figure lost to agents without this repository.
-
-**1. Design first, before you open any other file here.** Work from the equations, the code or the data.
+**1. Work one case by hand, before you open any other file here.** Start from the equations, the code or the data.
 
 - Write the mechanism in one sentence: *this happens because that acts on this thing.*
-- Write the questions of a sharp reader: how does it show, why does it happen, why this value or shape and no other, what would happen without it. Each needs its answer **in the picture**. An answer that stands only in the caption is missing.
-- Design **two complete figures** that differ in the object they draw, not in style. For each panel write: its claim, the thing the reader sees, what position, height, size and colour mean, and what is computed. Good objects can be counted, measured or watched as they move, and need no legend.
+- Take the smallest real case that shows it: 8 points and the curve through them, 5 keys and their scores, 6 words and their next word. Compute it. Choose a typical case, not a lucky one, and say how it was chosen.
+- Follow the same things through every step: what goes in, what is done to it, what comes out. Do it for the case that works, the case that fails, and the case that goes too far.
+- Then **touch one thing** and compute what follows: move a point, raise a score, remove a part. This shows the cause better than any explanation.
 
-**2. Draft both.** Read [kit/API.md](kit/API.md). [examples/sheet.jpg](examples/sheet.jpg) shows what it can do; `examples/double-descent` and `examples/checkpointing` are complete paper figures with their source. The published figures in `atlas/` ([inside](atlas/inside.jpg), [change](atlas/change.jpg), [space](atlas/space.jpg)) show how others make an operation visible. Take techniques from them, not the design. Compute everything from the real equations or data, with parameters that make one full cycle fit and the steps visible.
+**2. Design the figure as that story.** The rows or columns are the cases, side by side at the same scale. The reader's eye goes from the thing, to the operation, to the consequence. One small plot at the end shows that the case holds in general, with the cases marked on it in their colours.
 
-**3. Choose as a hostile reviewer.** Open both drafts. For each: what do I understand in ten seconds? What is tangled, hidden, or drawn twice? Which panel must be decoded? What in the picture seems to argue against the claim? Keep the better figure, and take the best panel of the other one. If a panel fails, replace its construction. Moving labels does not repair it.
+- Draw the things themselves, as the reader already knows them. Position means something that the reader knew before (time, value, place) or that one axis label gives.
+- Do not draw an invented space: a surface over a triangle of weights, planes in the space of the parameters, a landscape, a cloud of an embedding. The reader must learn the space before the mechanism. Use one only if the space itself is the subject.
+- Each case gets a heading of a few words that says what happens in it. If the heading cannot be checked in the picture under it, change the picture.
+- Use 3D when the things have depth, enclose each other or move in space: a device, a molecule, a volume, a tensor cut into blocks. Consider it first, and drop it if the third axis has no name. Numbers that must be compared stay flat.
 
-**4. Finish.** Render it in full, open `figure-review.png`, and repair the largest weakness first, until a reviewer would have only small complaints.
+**3. Draw it.** Read [kit/API.md](kit/API.md). Five complete figures with source are in `examples/` ([sheet](examples/sheet.jpg)). Take their way of telling, not their design. `kit/scenes/` shows what the ray tracer can draw. For things in space, the published figures in `atlas/` ([inside](atlas/inside.jpg), [change](atlas/change.jpg), [space](atlas/space.jpg)) show how others open, cut and compare them.
 
-## What wins
+**4. Give the picture to a stranger.** A new agent that sees only the image is best: no brief, no caption, no topic. If you cannot start one, answer as a stranger, only from what is visible. Ask:
 
-- The thing itself, first and large: the real curves, images, tokens or points, going right and going wrong, each state apart from the others so that it can be read. Then the cause. Then the test: one thing changed, or taken away, with the same camera and scale.
-- All cases that must be compared in one picture, on the same objects.
-- One picture that people remember, on about half of the page. Not a grid of equal panels.
-- Numbers on the objects they belong to, so that the reader can check the claim. A trend over the whole range as a small flat plot.
-- Large clean shapes and strong colour with a meaning. Many thin lines, stacked sheets and rows that hide each other look rich and explain nothing.
+> What happens, and by what steps? Why this and not the alternatives, and what in the picture shows it? What does every axis, colour and shape stand for, and which did you have to guess? What was the worst obstacle?
+
+Do not ask whether the figure is good. Repair the worst obstacle by changing or removing the construction, not by adding text. Ask a new stranger. Stop when the answers are right and the obstacles are small.
 
 ## Always
 
-- 3D where depth carries something, orthographic. `mf.py turn` shows a scene from nine directions: take one where no important part hides another. Flat when the reader must compare exact values, angles or straightness, and for all result plots: keep every value, unit and interval exactly as in the source.
-- One colour has one meaning everywhere. No grey.
-- Titles are claims. A label names a visible thing in one to four words. Text is vector, at least 6.5 pt at print size.
-- Never draw a result that the project does not have. If you exaggerate, write the factor on the figure. The caption says what is measured, simulated, derived or schematic.
+- One colour has one meaning everywhere. No grey. Large clean shapes, few marks.
+- Words are plain and name visible things. No symbol that the picture does not explain. Text is vector, at least 6.5 pt at print size.
+- Anything in the picture that seems to argue against the claim is explained in the picture.
+- Result plots stay flat and keep every value, unit and interval exactly as in the source.
+- Never draw a result that the project does not have. If you exaggerate, write the factor on the figure. The caption says what is measured, simulated, derived or schematic, and how the case was chosen.
 
-Deliver `figure.pdf`, `figure.png`, the source files and a caption. If you could not open the images, say that nobody has looked at the figure.
+Open every render and `figure-review.png`. Deliver `figure.pdf`, `figure.png`, the source files and a caption. If you could not open the images, say that nobody has looked at the figure.

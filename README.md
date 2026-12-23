@@ -2,8 +2,8 @@
 
 <p align="center"><b>Give an agent this link, and it draws figures that show how something works.</b></p>
 
-<p align="center"><img src="examples/double-descent/figure.png" width="900" alt="Twelve noisy points fitted with 6, 12 and 1200 features; the fit goes wild at 12. Below, the reason in the space of the weights: two nearly parallel lines cross far from zero, and a third dimension opens a nearer solution."></p>
-<p align="center"><sub>Made by an agent in 6 minutes from a one-page brief and this repository. <a href="examples/double-descent">Source and caption</a>.</sub></p>
+<p align="center"><img src="examples/double-descent/figure.png" width="900" alt="Eight noisy points fitted with 4, 8 and 800 waves. With 8 waves exactly one curve reaches every point and it goes wild; one point is raised and the whole curve is thrown. With 4 or 800 waves it hardly moves. Below, the test error with its peak at 8."></p>
+<p align="center"><sub>Why the test error peaks when a model has as many parameters as data points. <a href="examples/double-descent">Source and caption</a>.</sub></p>
 
 ## Use it
 
@@ -21,16 +21,16 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 
 ## What the agent gets
 
-- **[One page of method](SKILL.md).** Design before looking at examples, draft two different figures, choose as a hostile reviewer, finish.
+- **[One page of method](SKILL.md).** Work one small real case by hand, draw the things themselves, change one thing and show what follows, then give the picture to a stranger who must explain it.
 - **[A C++ ray tracer and a layout tool](kit/API.md).** One header and one Python file. Surfaces, solids, cuts, glass, arrows, exact colours, vector labels, plots beside the scene, and a check of the layout. A draft takes seconds.
-- **[Seven worked examples](examples)** with their source.
+- **[Five worked examples](examples)** with their source, and [four scenes](kit/scenes) that show what the ray tracer can draw.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).
 
-<p align="center"><img src="examples/sheet.jpg" width="900" alt="The seven worked examples."></p>
+<p align="center"><img src="examples/sheet.jpg" width="900" alt="The five worked examples."></p>
 
 ## Does it help?
 
-Agents drew the same briefs with and without the repository, and new readers compared the figures without knowing which was which. With this version the figure was easier to understand in 3 of 4 topics, was the one to publish in 2 of 4, and took 4 to 6 minutes in place of 10 to 21. The figures without the repository looked more striking in all 4. [All rounds, also the lost ones](docs/TESTS.md).
+Agents drew three topics with and without the repository. New readers saw only the picture, without caption, and had to explain the mechanism. All readers got it right. They rated the effort 4 of 10 with the repository and 5 of 10 without it, in every topic, with one reader for each figure. This is a small difference. Drawing took 2 to 9 minutes; without the repository, earlier runs took 10 to 21. [All rounds, also the lost ones](docs/TESTS.md).
 
 A person must still check the science.
 
