@@ -3,8 +3,8 @@
 | Concern | Edit | Generated from it |
 |---|---|---|
 | The method | `SKILL.md`, one page | none |
-| The kit | `kit/mf.hpp`, `kit/mf.py`, and `kit/API.md` for each change that an agent can see | none |
-| Worked examples | `examples/*/figure.py`, `scene.cpp` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py` |
+| The kit | `kit/run.hpp`, `kit/mf.hpp`, `kit/mf.py`, and `kit/API.md` for each change that an agent can see | none |
+| Worked examples | `examples/*/figure.py`, `sim.cpp`, `scene.cpp` | `figure.png` (the PDF is not kept); then `examples/sheet.jpg` with `tools/sheets.py`, which holds the line for each example. Numbers in `caption.txt` are counted again after each change of a simulation |
 | Published figures | `assets/references.json`, `assets/calibration/` | `references/`, `assets/gallery.html`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/` with `tools/sheets.py` |
 | Landmark figures | `atlas/landmarks/landmarks.json` and one JPEG each | `atlas/landmarks/README.md`, `THIRD_PARTY.md` with `tools/build.py`; `atlas/landmarks.jpg` with `tools/sheets.py` |
 | Theorem figures | `atlas/optimisation/optimisation.json` and one JPEG each | the same two tools; `atlas/optimisation.jpg` |
@@ -20,7 +20,7 @@ The tests compile one scene and lay out one figure. A test that passes does not 
 
 ## Change the method
 
-Test a change of `SKILL.md` as in [TESTS.md](TESTS.md): two agents, one brief, and new readers who see only the picture and explain it. Use a new brief. Advice that sounds right often makes figures worse.
+Test a change of `SKILL.md` as in [TESTS.md](TESTS.md): two agents, one brief, and new readers who see only the picture and explain it. Use a new brief. Fix the questions beforehand, and try them first on figures that the owner has already judged: a question that does not agree with the owner measures something else. Advice that sounds right often makes figures worse.
 
 ## Add a reference
 

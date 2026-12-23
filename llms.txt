@@ -1,12 +1,12 @@
 # MechanismFigures
 
-> Make a figure that shows how something works: a one-page method, a C++ ray tracer, a layout tool, worked examples and published references.
+> Make a figure that shows why something happens and that the prediction holds: a one-page method, fast simulations, paper panels, a C++ ray tracer, worked examples and published references.
 
 - [Start here](AGENTS.md)
 - [The method, one page](SKILL.md)
-- [The standard: twenty landmark figures](atlas/landmarks/README.md)
+- [The worked examples](examples/sheet.jpg)
 - [Theorem to practice: twelve optimisation figures](atlas/optimisation/README.md)
 - [An update on a map: twenty-four contour figures](atlas/contours/README.md)
+- [Hard ideas made simple: twenty landmark figures](atlas/landmarks/README.md)
 - [The kit, one page](kit/API.md)
-- [Worked examples](examples/sheet.jpg)
 - [Published figures](references/atlas.md)

@@ -1,13 +1,53 @@
 # The kit in one page
 
-Two files: `scene.cpp` builds the 3D scenes with `mf.hpp`, `figure.py` lays them out with `mf.py`.
+`sim.cpp` runs the real thing, `figure.py` draws it, `scene.cpp` builds what is in space. Most figures need the first two.
 
 ```bash
-python3 <repo>/kit/mf.py sketch ideas.cpp    # draft of every scene in the file, side by side, a few seconds
+python3 figure.py          # figure.pdf (vector text), figure.png, figure-review.png (the figure, without words, in greyscale)
+python3 figure.py --draft  # the same with fast 3D
+python3 <repo>/kit/mf.py sketch ideas.cpp    # draft of every 3D scene in the file, side by side
 python3 <repo>/kit/mf.py turn scene.cpp name # one scene from nine directions, to find the camera that hides nothing
-python3 figure.py --draft                    # the whole figure, fast
-python3 figure.py                            # final, 10 to 30 s for each scene: figure.pdf (vector text), figure.png, figure-review.png
 ```
+
+## sim.cpp
+
+```cpp
+#include "run.hpp"
+int main() {
+  save("map", grid(600, 400, {1e-3, 10}, {0, 1}, [](double x, double y) { return my_run(x, y); }, "logx"));  // each pixel is one run, on all cores; NAN if it blew up
+  std::vector<double> out(2 * n); parallel(n, [&](int i) { Rng rng(i); ... rng.uniform() rng.normal() rng.below(k) ... out[2 * i] = ...; });
+  save("runs", out, 2);                                                                                    // 2 columns
+}
+```
+
+`d = mf.run("sim.cpp")` compiles, runs and keeps the result: `d["map"]`, `d["runs"].T`. For matrices and eigenvalues, numpy inside `figure.py` is enough.
+
+## figure.py
+
+```python
+import sys; sys.path.insert(0, "<repo>/kit"); import mf, numpy as np
+d = mf.run("sim.cpp"); mf.ideas(first_picture, second_picture, ...)            # functions that draw on the axes they get: ideas.png, to choose from
+fig = mf.Paper(171, 56)                                                        # mm: 171 for two ICML columns, 82 for one, 140 for NeurIPS
+ax = fig.panel(12, 3, 60, 38, "step size $\\eta$", "loss", "(a) What it is", xscale="log", xlim=(1e-3, 1))   # plot area at x, y, w, h; leave 12 left, 14 below. Set the limits here.
+```
+
+| On a panel | |
+|---|---|
+| `mf.landscape(ax, f, levels=9, vmax=)` | f(x, y) as pale levels; paths stay in front |
+| `mf.heat(ax, d["map"], vmin=, vmax=, log=True, bad="#fbe3df")` `mf.scale(ax, im, "steps", (1, 10, 100))` | one value for each run, and its colour scale at the right (leave 13 mm) |
+| `mf.path(ax, x, y, mf.RED, arrows=2)` | a run: open circle at the start, a dot for each step, full circle at the end |
+| `mf.theory(ax, x, y, "2/η", at=0.6)` | the prediction, dashed, with its name along it |
+| `mf.forbid(ax, x, y, up=True)` | tints the side where theory says that nothing can be; same tint in all panels |
+| `mf.along(ax, x, y, "words", at=0.6, color=mf.RED, off=4)` | words that follow a curve; off in points, negative for below |
+| `mf.say(ax, x, y, "words", mf.RED, to=(x1, y1), halo=False)` | words at a data point, `to=` for a thin line; no halo on a coloured map |
+| `fig.moment((top, low), x)` | one line through several panels at the instant when it happens |
+| `ax.plot(x, y, "o", ms=5, color=mf.BLUE, mec="white", mew=0.6, zorder=7)` | measured dots, over the dashed theory |
+
+Everything of matplotlib works on `ax`. Colours: `mf.BLUE RED GREEN ORANGE VIOLET GOLD INK`; maps `mf.LAND mf.HEAT mf.ramp("#ffffff", mf.BLUE)`.
+
+`s = fig.scene("scene.cpp", "name", x, y, data=d)` places a 3D scene; in C++ `Table m = load("map")` reads an array of `d`: `m(row, column)`, or `m.at(u, v)` between the samples. `s.label("mark", "words", dx=6, dy=-6, color=mf.BLUE, leader=False)` writes at a named 3D point, dx and dy in mm, dy down. `fig.text(x, y, "(a) What it is", 8.5, ha="center")` writes at a place on the page. `s.at((x, y, z))` gives the page position of any 3D point.
+
+`fig.save()` prints possible layout faults. Look at each: words on a coloured face can be right, words on an edge are not.
 
 ## scene.cpp
 
@@ -39,24 +79,10 @@ Meshes have `.move(v)`, `.rotate(axis, degrees, about)`, `.scale(s, about)`, `.m
 
 `s.cut(id, {{point, normal}})` removes the side to which the normal points and closes the section. Two planes remove a quarter.
 `s.mark("name", point)` names a point for a label. `s.eye()`, `s.right()`, `s.up()` are the view directions: add `s.eye() * r` to put a mark on the visible side of a sphere or tube.
-`s.render("name")` comes last. Several scenes can be in one file. Data files: read `"../data.csv"`.
+`s.render("name")` comes last. Several scenes can be in one file. Data: `load("name")`, see above, or read `"../data.csv"`.
 
-## figure.py
+## A figure without axes
 
-```python
-import sys; sys.path.insert(0, "<repo>/kit"); import mf
-fig = mf.Figure(180, 90)                                   # mm
-a = fig.scene("scene.cpp", "name", x, y)                   # x, y in mm from the top left
-fig.text(5, 7, "The state", 11, mf.INK, "bold"); fig.text(5, 13, "What happens in it", 8.5)
-a.label("mark", "words", dx=6, dy=-6, color=mf.BLUE)       # dx, dy in mm, dy down; leader=False for no line; ha, va, size, weight
-a.at((x, y, z))                                            # page position of any 3D point; label() takes points too
-a.axis((0, 0, 0), (4, 0, 0), ["0", "1", "2"], "steps", dy=3.5)   # numbers along a 3D line
-fig.text(x, y, "$\\eta S$", color=mf.INK, ha="left", size=7.5, weight="bold")
-fig.link(p, q, bend=0.2)                                   # flat arrow: then, becomes
-ax = fig.plot(x, y, w, h)                                  # matplotlib axes, styled
-fig.save()
-```
+`mf.Figure(180, 66)` is the same page in a sans-serif style for devices and objects, as in `examples/pin-lock`: `fig.text(5, 7, "Right key", 11, mf.INK, "bold")`, `a.axis((0, 0, 0), (4, 0, 0), ["0", "1", "2"], "steps", dy=3.5)` for numbers along a 3D line, `fig.link(p, q, bend=0.2)` for an arrow that means then or becomes, `fig.plot(x, y, w, h)` for plain axes.
 
 Write √, ≤, ÷ and Greek letters as plain characters; use `$...$` for italics and indices. Words may contain `\n`. In C++, `y0 y1 j0 j1` are taken by the maths library.
-
-The last lines printed are possible layout faults. Look at each: words on a coloured face can be right, words on an edge are not. `figure-review.png` shows the figure, the figure without words, and greyscale.

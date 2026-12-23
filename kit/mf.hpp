@@ -203,6 +203,21 @@ inline Mesh sdf(const std::function<float(V)> &d, V lo, V hi, int n = 120) {
   return m;
 }
 
+// ---------- data ----------
+/// An array that figure.py gave to fig.scene(..., data=...): load("map")(row, column), or .at(u, v) between the samples, u along a row and v along the rows, both 0 to 1.
+struct Table {
+  int rows = 0, cols = 0; std::vector<float> z;
+  float operator()(int r, int c = 0) const { return z[size_t(r) * cols + c]; }
+  float at(float u, float v) const {
+    float x = clamp01(u) * (cols - 1), y = clamp01(v) * (rows - 1); int i = std::min((int)x, cols - 2), j = std::min((int)y, rows - 2); float a = x - i, b = y - j;
+    return ((*this)(j, i) * (1 - a) + (*this)(j, i + 1) * a) * (1 - b) + ((*this)(j + 1, i) * (1 - a) + (*this)(j + 1, i + 1) * a) * b; }
+};
+inline Table load(const std::string &name) {
+  Table t; FILE *f = std::fopen((name + ".table").c_str(), "rb"); int32_t n[2];
+  if (!f || std::fread(n, 4, 2, f) != 2) { std::fprintf(stderr, "no table %s: pass data={\"%s\": array} to fig.scene\n", name.c_str(), name.c_str()); std::exit(1); }
+  t.rows = n[0]; t.cols = n[1]; t.z.resize(size_t(t.rows) * t.cols); size_t got = std::fread(t.z.data(), 4, t.z.size(), f); std::fclose(f); if (got != t.z.size()) std::exit(1); return t;
+}
+
 // ---------- looks ----------
 using Paint = std::function<V(V)>;         // position -> colour
 struct Look {

@@ -117,10 +117,42 @@ Two new topics, one figure for each side: why momentum helps and then circles ([
 
 No gain was seen. Both sides drew momentum as paths on pale level lines, also without the new figures. On the second topic neither side drew a map, both drew the data and the line, and the old side had the clearer data. So the contour figures are there because the owner wants this standard, and the step that opens them is one short paragraph for ideas about updates only. One figure for each side is too few to say more.
 
+## Round 13: a run, its cause and its prediction
+
+The owner had judged many figures of this repository. The questions were tried on ten of them first: five that the owner liked and five that the owner did not. Two blind readers gave the liked ones 7.3 of 10 as the main figure of a paper and the others 6.0; the liked one was higher in about 20 of 25 pairs. The question "is the cause visible" did not separate them. So the agreement is good, not perfect.
+
+Then three new topics: [`averaging`](briefs/averaging.md), [`forgetting`](briefs/forgetting.md), [`stages`](briefs/stages.md). One agent drew each with 2.10.0, one with the draft of 3.0.0, from the same brief. Three new readers for each figure, picture only, in different orders: nine readings on each side. 23 December 2026, Claude Opus 5.6.
+
+| Mean of 9 readings | 2.10.0 | 3.0.0 draft |
+|---|---|---|
+| main figure of a strong paper, of 10 | 5.2 | 8.2 |
+| a prediction is tested, and could have failed, of 10 | 3.4 | 8.2 |
+| the cause is visible, of 10 | 8.0 | 8.2 |
+| effort, 1 is best | 2.1 | 4.2 |
+
+The new figures were stronger and harder to read: three panels, marks without a name, widths and shades with a meaning. The method was repaired for this: two panels, each thing named where it first appears, theory marked as theory, at most three things on a surface.
+
+## Round 14: the repaired method, on three other topics
+
+[`sync`](briefs/sync.md), [`clipping`](briefs/clipping.md), [`balance`](briefs/balance.md), with the same questions, fixed beforehand, and new readers. Nine readings on each side.
+
+| Mean of 9 readings | 2.10.0 | 3.0.0 |
+|---|---|---|
+| main figure of a strong paper, of 10 | 5.0 | 8.3 |
+| a prediction is tested, and could have failed, of 10 | 3.7 | 8.4 |
+| the cause is visible, of 10 | 7.1 | 8.2 |
+| effort, 1 is best | 2.8 | 3.9 |
+
+In both rounds together, each of the 18 readings of a new figure as a main figure (8 or more) is above each of the 18 readings of an old one (6 or less). [All twelve figures side by side](rounds-13-14.jpg).
+
+Limits. The readers are models, and the questions reward a tested prediction, which is what the owner asked for. One drawing for each side and topic. The new figures still take more effort than the old ones, which explain less. After round 14 one line was added (about five labels in a panel, no two cases on top of each other); that wording is not tested.
+
 ## What was learned
 
 - One idea is worth more than any other rule here. It moved the effort from about 4 to about 3, and from cluttered to clean.
 
+- A figure that explains and does not test reads like an infographic. The same idea with a real run, the hidden quantity beside it and a line that the run could have missed reads like a paper (rounds 13 and 14).
+- Six new worked examples with their simulations moved the results more than any number of published figures did in rounds 8 to 12.
 - Ask a reader to explain, not to choose. Preference between two figures rewards rich pictures.
 - One small real case, carried through every step, beats a general picture. The reader checks it by eye.
 - One thing touched, and what follows from it, shows the cause: a point raised, a word added in front.

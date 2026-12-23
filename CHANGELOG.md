@@ -1,5 +1,15 @@
 # Changelog
 
+## 3.0.0 — 2026-12-23
+
+The figures now show a real run, its hidden cause and the prediction that it had to obey, in the look of a paper.
+
+- **Method.** `SKILL.md` is rewritten. Say why it happens and what must follow, make it happen in the smallest real system, record the quantity that nobody plots, sketch four to six pictures of the same run, take the one in which the law is a shape. Two panels, everything named, no headlines and cards.
+- **Kit.** `kit/run.hpp` runs a small system thousands of times on all cores and hands the arrays to Python. `mf.Paper` makes boxed axes in serif type; `landscape`, `heat`, `forbid`, `theory`, `moment`, `along` and `ideas` draw what such figures need. A measured surface goes to the ray tracer with `data=`.
+- **Examples.** Six new ones, each from real runs: `where-it-rests`, `momentum-plateau`, `adam-spike`, `signal-escapes`, `mirror`, `way-round`. `pin-lock` stays. The other seven are out: they explained without a test, or were hard to read.
+- **Tests.** Six new topics, 18 readings on each side. As the main figure of a paper 8.3 against 5.1 of 10, no overlap between the two sides; a little harder to read, 4.1 against 2.4. [docs/TESTS.md](docs/TESTS.md), rounds 13 and 14.
+- **Kept.** All published figures in `atlas/` are unchanged.
+
 ## 2.10.0 — 2026-12-23
 
 A second, wider search for updates on a map, at the owner's request.

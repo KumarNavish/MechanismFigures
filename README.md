@@ -2,15 +2,15 @@
 
 <p align="center"><b>Give an agent this link, and it draws figures that show how something works.</b></p>
 
-<p align="center"><img src="examples/pin-lock/figure.png" width="900" alt="Three cutaway locks. With the right key all five joints between the pins lie on one line and the plug has turned. With one cut too deep or too shallow, one red pin crosses the line and blocks it."></p>
-<p align="center"><img src="examples/double-descent/figure.png" width="900" alt="The same eight points fitted with 4, 8 and 800 parameters. With 8, the only curve that reaches all points swings wildly. With 800, many curves do and the calmest is taken."></p>
-<p align="center"><sub>One idea, one picture. <a href="examples">All eight examples with source and captions</a>.</sub></p>
+<p align="center"><img src="examples/where-it-rests/figure.png" width="900" alt="Two maps of a loss with the path of one run. The part that is sharper than two over the step size is tinted red, and it grows with the step size: the run with the larger step leaves it and rests below the border. Right: 3,280 runs that came to rest, none of them above the border that the theory gives."></p>
+<p align="center"><img src="examples/way-round/figure.png" width="900" alt="The measured loss of a network as a hill between two trained networks. The straight way in red climbs over it, the green way goes round it in the valley. Right: the loss along both ways for eight pairs of networks."></p>
+<p align="center"><sub>A real run, the hidden cause, and the prediction that it had to obey. <a href="examples">All seven examples with source and captions</a>.</sub></p>
 
 ## The standard
 
-Twenty figures from papers that made a very hard idea simple. The agent looks at them first, and compares its own figure with them last. [See each one large, with its paper](atlas/landmarks).
+Twelve theorems that come true in a real run, from published papers. The agent looks at them before it draws. [See each one large, with its paper](atlas/optimisation).
 
-<p align="center"><a href="atlas/landmarks"><img src="atlas/landmarks.jpg" width="900" alt="Twenty published figures, each with its idea in one sentence and how the picture shows it."></a></p>
+<p align="center"><a href="atlas/optimisation"><img src="atlas/optimisation.jpg" width="900" alt="Twelve published figures from optimisation, each with what the theory says and the run that shows it."></a></p>
 
 ## Use it
 
@@ -28,27 +28,28 @@ It needs a C++20 compiler, and Python with matplotlib, numpy and pillow. Other h
 
 ## What the agent gets
 
-- **[One page of method](SKILL.md).** Say the one idea in a sentence, find the shape that shows it, draw it large, take away all that can go, ask a stranger.
-- **[Twenty landmark figures](atlas/landmarks)** as the standard to reach.
-- **[Twelve theorems that come true](atlas/optimisation)**, from optimisation: what the theory says, and the real run or image that shows it.
+- **[One page of method](SKILL.md).** Say why it happens and what must follow. Make it happen in the smallest real system. Record the quantity that nobody plots. Sketch several pictures of the same run and take the one in which the law is a shape. Take away what can go. Ask a stranger.
+- **[Seven worked examples](examples)** with their simulations and short source.
+- **[A kit](kit/API.md)** of four files. `run.hpp` runs a small system thousands of times in seconds. `mf.py` draws paper panels: maps, forbidden parts, theory lines, one run for each pixel. `mf.hpp` is a C++ ray tracer for what is truly in space, measured surfaces too. The layout is checked at each render.
+- **[Twelve theorems that come true](atlas/optimisation)**: what the theory says, and the real run or image that shows it.
 - **[Twenty-four updates on a map](atlas/contours)**: what a step of training does, drawn on the level lines of the loss.
-- **[A C++ ray tracer and a layout tool](kit/API.md).** One header and one Python file. Surfaces, solids, cuts, glass, arrows, exact colours, vector labels, plots beside the scene, and a check of the layout. A draft takes seconds.
-- **[Eight worked examples](examples)** with their short source.
+- **[Twenty landmark figures](atlas/landmarks)** from all sciences that made a very hard idea simple.
 - **[42 published figures](https://kumarnavish.github.io/MechanismFigures/assets/gallery.html)** that make an operation visible, three contact sheets of the best for a quick look, and [an index](references/atlas.md).
 
-<p align="center"><img src="examples/sheet.jpg" width="900" alt="The eight worked examples."></p>
+<p align="center"><img src="examples/sheet.jpg" width="900" alt="The seven worked examples."></p>
 
 ## Does it help?
 
-New readers saw only the picture, without caption, and rated the effort to follow it from 1 (instant) to 10 (a puzzle).
+Six new topics from optimisation and dynamics. One agent drew each with the version before, one with this one. New readers saw only the picture, 18 readings on each side.
 
-| Topic | Agent without the repository | Agent with it |
+| Mean of 18 readings | Before (2.10.0) | Now |
 |---|---|---|
-| Edge of stability | 7 | 2 |
-| Rectified flow | 7 | 3 |
-| Neural collapse | 8 | 3 |
+| main figure of a strong paper, of 10 | 5.1 | 8.3 |
+| a prediction is tested, and could have failed, of 10 | 3.6 | 8.3 |
+| the cause is visible, of 10 | 7.6 | 8.2 |
+| effort to read, 1 is best | 2.4 | 4.1 |
 
-Drawing took 1 to 2 minutes, against 10 to 21. One AI reader for each figure. Sixteen landmarks were added later; on three other topics they changed the effort little (5 to 4 on one, equal on two). With the present twenty, one of two topics became better and one slightly worse. [All rounds, also the lost ones](docs/TESTS.md).
+On the first question, no reading of a new figure was below any reading of an old one. The price is a little more effort. The readers are models, and there is one drawing for each side and topic. [All twelve figures side by side](docs/rounds-13-14.jpg) and [all rounds, also the lost ones](docs/TESTS.md).
 
 A person must still check the science.
 

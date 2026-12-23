@@ -1,1 +1,0 @@
-Why attention divides its scores by √d. Five random keys, sorted. A score is a sum of d products, so its typical size grows as √d; softmax then gives everything to the largest. Divided by √d, the scores have the same size for every d. Derived: expected sorted values of five standard normal draws, times √d, for d = 4 and d = 64, and their softmax. Same scale in each row.

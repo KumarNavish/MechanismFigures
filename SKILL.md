@@ -1,51 +1,57 @@
 ---
 name: mechanism-figures
-description: Make a figure that shows HOW something works - a paper's figure 1, a method, model, algorithm, proof idea, device or process - as one simple picture that a stranger understands in seconds, or repair one that is cluttered. Also for result plots that sit beside a mechanism.
+description: Make a figure that shows WHY something happens and that the prediction holds - a paper's figure 1, a theorem beside the run that obeys it, an optimiser on its loss surface, a method, algorithm, device or process - or repair one that is cluttered, decorative or a plain plot. Also for result plots.
 license: MIT for code and text. Published reference figures keep their own licences, see THIRD_PARTY.md.
 compatibility: A C++20 compiler (g++ or clang++) and Python 3.9+ with matplotlib, numpy and pillow. The agent must be able to open images.
 metadata:
   author: Navish Kumar
-  version: "2.10.0"
+  version: "3.0.0"
 ---
 
 # Mechanism figures
 
-**One idea, in one picture, that a stranger understands in ten seconds.** A figure that explains four things explains none.
+**Show the thing happening in a real run, the hidden cause beside it, and the prediction that it had to obey.** A reader sees why, and believes it.
 
 If there is no `kit/` folder beside this file, get it first: `git clone --depth 1 --filter=blob:none --sparse https://github.com/KumarNavish/MechanismFigures && cd MechanismFigures && git sparse-checkout set kit examples atlas`.
 
-**1. Find the one idea.** Work from the equations, the code or the data. Write the answer to "why does this happen?" as you would say it to a friend, in one sentence of at most 15 words, without a symbol. *Eight parameters, eight points: only one curve fits, so it must go wild.* If the sentence needs "and also", you have two figures. Choose the idea that surprises most and explains most. All the rest goes to the caption. More ideas, more figures.
+**See the standard first.** Open [examples/sheet.jpg](examples/sheet.jpg) and [atlas/optimisation.jpg](atlas/optimisation.jpg), twelve theorems that come true. For updates also [atlas/contours.jpg](atlas/contours.jpg); for hard ideas made simple [atlas/landmarks.jpg](atlas/landmarks.jpg).
 
-**2. Find the picture of that sentence.** First open [atlas/landmarks.jpg](atlas/landmarks.jpg): twenty figures from papers that made a very hard idea simple. Yours must reach this standard. In each, one thing stays the same and one thing changes. Four ways to do it: turn one knob until two things become one (`cannon`), put the cause beside its effect (`black-hole`, `waves`), take the suspect away and put it elsewhere (`clever`), carry one object through (`owls`). The best use things that everybody knows: a throw, an owl, a cat, faces. Say for your sentence what stays the same, what changes, and which familiar thing can stand in the picture: *The cat sat on the ...* with its real next words, not word 1 to word 12.
+**1. Say it in two sentences.** *It happens because ...*: at most 20 words, no symbols, as to a friend. *So if ..., then ...*: a prediction that could have failed. One figure, one such pair.
 
-Is your idea a theorem or a prediction? Open [atlas/optimisation.jpg](atlas/optimisation.jpg) too: twelve theorems that come true. Show the prediction, named as one, under the real outcome.
+**2. Make it happen.** Run the smallest real system in which it happens, thousands of times: [kit/run.hpp](kit/run.hpp) does that in seconds. Or use the project's results. Record above all the quantity that nobody plots and that decides the outcome: the effective step, the sharpness, the overlap. Then turn the one knob from where nothing happens to where it does.
 
-Is it about what an update or a step does? Open [atlas/contours.jpg](atlas/contours.jpg): twelve updates on a map. Few pale level lines, one or two strong paths from the same start, and where a path ends is the idea.
+**3. Look for the picture.** Put four to six pictures of the same run on one sheet with `mf.ideas(...)` and open it. A raw curve over time is rarely the one. Change the axes until the law becomes a shape: a border that no run crosses, a bar that just fits, two lines that mirror each other, a dot that leaves the crowd, a hill with a way round it.
 
-Then take the smallest real case and compute it: 8 points, 5 keys, 4 words, 16 layers. Think of five pictures in one line each. For each ask: is the consequence **visible as a shape**, before a word is read? A curve that shoots away, one bar that is left alone, an angle that stays, a pile half as high. Take the one that a good teacher would draw on a whiteboard: the thing at the moment when it happens, with the fewest marks. Not a record of it over time, not a plot of a result.
+| The idea | Show | Example |
+|---|---|---|
+| where a process can go or stay | its map, the forbidden part tinted, a few strong paths, then every run against the same border | `where-it-rests` |
+| how two settings decide together | one run for each pixel, theory as lines over it, the problem as an object that must fit between them | `momentum-plateau` |
+| why something is sudden | the outcome above its hidden cause on one axis, one line through both at the moment | `adam-spike` `signal-escapes` |
+| what is split, kept or lost | the geometry in space, then the measured law in the same colours | `mirror` |
+| how solutions or routes lie | the measured surface in space, the routes on it, then their heights | `way-round` |
+| how a device works | cut it open: working, and stuck for one reason | `pin-lock` |
 
-- Show two or three states side by side, equal in all but the one thing that matters: before and after, without and with, too few, just enough and many.
-- Draw the thing itself: points, words, bars, blocks, the device. No invented space, no diagram of boxes. A map of two parameters: only for updates.
-- 3D for a thing that has depth: a device, a molecule, a volume, a field in space. Without a named third axis, stay flat.
+The best picture for your idea may be none of these. Think of what a good teacher would draw with chalk: two states, equal in all but the one thing that matters. Then let the run draw it. Choose the picture whose shape surprises, and in which you can point at the reason with a finger.
 
-**3. Draw it large.** Read [kit/API.md](kit/API.md). Look at [examples/sheet.jpg](examples/sheet.jpg): eight figures of this kind. Their short sources are in `examples/`: `pin-lock` for 3D, `edge-of-stability` and `double-descent` for the rest. The published figures in `atlas/` ([inside](atlas/inside.jpg), [change](atlas/change.jpg), [space](atlas/space.jpg)) help with things in space.
+**First ask what a third dimension could carry.** A height that was measured, a direction, a part inside another: then build it in space, one body or surface with at most three things on it. Nothing? Then flat. Depth never decorates or repeats a flat panel.
 
-- At most 3 states, 3 colours, 35 words and 2 text sizes. No panel letters, no legend, no second plot, no inset, no formula.
-- One strong colour where the eye must go. The rest quiet. No grey.
-- Above each state: what it is, in bold, and below that what happens, in at most six words.
-- The eye starts at the top left. Name each thing there, at its first appearance: what a column is, what a line is, what a dot is.
-- An axis, a tick, a number or an arrow stays only if the idea is lost without it.
-- Thick lines, large type (8.5 pt or more).
+**4. Draw it.** Read [kit/API.md](kit/API.md) and the short source of the example nearest to yours.
 
-**4. Take away.** Open the figure. Hide each element in your mind, one after another. If the idea survives, delete the element. Then look at what is left: is the shape itself surprising? If it is merely tidy, go back to step 2.
+- One row, two panels. Left the cause, in one case. Right the consequence, in all cases, with the prediction as a dashed line that the runs could have missed. A third panel only as a second state of the left one.
+- Each panel is read in one glance: one sentence, about five labels, no two cases on top of each other. The case from the left is marked on the right. A colour means the same thing everywhere, the strongest is for the event.
+- Name each thing where it first appears: start and end, a dot, the theory. A width, size or shade that needs explaining goes.
+- Paper look: boxed axes, serif type, white ground, no grey. No headlines, legends, cards, icons, boxed formulas. The explanation goes to the caption.
+- If the effect is small, find the setting, or the quantity, in which it is large.
 
-**5. Ask a stranger.** A new agent that sees only the image, without caption or topic, is best. If you cannot start one, answer as a stranger yourself: *What does it show, in one sentence? Why does it happen? What did you have to guess?* The first answer must be your sentence from step 1. If it is not, change the picture. Do not add text. Last, put your figure beside the landmark that is nearest to it. If the landmark is understood faster, go back to step 2.
+**5. Take away.** At print size, hide each element in your mind. If the reason and the prediction survive, delete it. Is the reason visible, or only the result? If only the result, go back to step 2.
+
+**6. Ask a stranger.** A new agent that sees only the image is best; else ask yourself: *What happens? Why? Which prediction was tested, and could it have failed? What did you have to guess? How hard was it, from 1 to 10?* The first three answers must be your two sentences, the last at most 3. If not, take away or change the picture. Add no text.
 
 ## Always true
 
-- Computed from the real equation or data, same scale in all states. Never a result that the project does not have. Write any exaggeration on the figure.
-- Simple is not false: if a detail that you removed would change the conclusion, the caption says it.
-- Plots of results stay flat and keep every value, unit and interval of the source.
-- The caption says what is measured, simulated, derived or schematic, how the case was chosen, and what was left out.
+- Every point comes from a run, the data or an equation, and the caption says which. Never a result that the project does not have.
+- The theory line is computed, not fitted. If runs miss it, show that and say why.
+- The caption counts what was left out, and names a removed detail that would change the conclusion.
+- Plots of the project's results stay flat and keep every value, unit and interval of the source.
 
-Deliver `figure.pdf`, `figure.png`, the source and a caption. If you could not open the images, say that nobody has looked at the figure.
+Deliver `figure.pdf`, `figure.png`, the source and a caption of three to five sentences that starts with the idea. If you could not open the images, say that nobody has looked at the figure.

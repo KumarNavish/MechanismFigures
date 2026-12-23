@@ -56,7 +56,7 @@ class Repo(unittest.TestCase):
         from install import install
         with tempfile.TemporaryDirectory() as tmp:
             dest = Path(install(Path(tmp))['path'])
-            for name in ['SKILL.md', 'scripts/refs.py', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'atlas/change.jpg', 'atlas/landmarks.jpg', 'atlas/landmarks/panda.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
+            for name in ['SKILL.md', 'scripts/refs.py', 'kit/run.hpp', 'kit/mf.hpp', 'kit/mf.py', 'kit/API.md', 'kit/fonts/OFL.txt', 'examples/sheet.jpg', 'examples/pin-lock/scene.cpp', 'examples/where-it-rests/sim.cpp', 'atlas/change.jpg', 'atlas/landmarks.jpg', 'atlas/landmarks/panda.jpg', 'assets/references.json', 'references/atlas.md', 'THIRD_PARTY.md']:
                 self.assertTrue((dest / name).is_file(), name)
             self.assertFalse((dest / 'tools').exists())
             self.assertFalse((dest / 'tests').exists())
@@ -93,6 +93,24 @@ fig.save()
             for args, out in ((['sketch', 'scene.cpp'], 'scene.png'), (['turn', 'scene.cpp', 'two'], 'two-turn.png')):
                 r = subprocess.run([sys.executable, str(ROOT / 'kit/mf.py'), *args], cwd=tmp, capture_output=True, text=True, timeout=240)
                 self.assertEqual(r.returncode, 0, r.stdout + r.stderr); self.assertTrue((Path(tmp) / out).is_file())
+
+    @unittest.skipUnless(CXX, 'needs a C++20 compiler')
+    def test_kit_runs_a_system_and_draws_a_paper_figure(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / 'sim.cpp').write_text('''#include "run.hpp"
+int main() {
+  std::vector<double> z(2000), pair(2000);
+  parallel(1000, [&](int i) { Rng a(i), b(i + 1); z[2 * i] = a.normal(); z[2 * i + 1] = b.normal(); pair[2 * i] = i / 1000.0; pair[2 * i + 1] = pair[2 * i] * pair[2 * i]; });
+  save("noise", z, 2); save("runs", pair, 2);
+}
+''')
+            (Path(tmp) / 'figure.py').write_text(f'''import sys; sys.path.insert(0, {str(ROOT / 'kit')!r}); import mf, numpy as np
+d = mf.run("sim.cpp"); z = d["noise"]; assert z.shape == (1000, 2) and abs(np.corrcoef(z.T)[0, 1]) < 0.12 and abs(z.std() - 1) < 0.08
+fig = mf.Paper(82, 50); a = fig.panel(12, 4, 60, 32, "knob", "outcome", "(a) One thousand runs", xlim=(0, 1), ylim=(0, 1.2))
+x = np.linspace(0, 1, 50); a.plot(*d["runs"].T, ".", ms=2, color=mf.BLUE); mf.theory(a, x, x ** 2); mf.say(a, 0.3, 0.7, "theory"); fig.save()
+''')
+            r = subprocess.run([sys.executable, 'figure.py'], cwd=tmp, capture_output=True, text=True, timeout=240)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr); self.assertGreater((Path(tmp) / 'figure.pdf').stat().st_size, 5000)
 
 
 if __name__ == '__main__':

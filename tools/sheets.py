@@ -14,7 +14,8 @@ ATLAS = {'inside':[('tokamak-cutaway.png','tokamak','Cut the vessel open; the sa
  ('cohen-untangling.png','cohen-untangling','Two sheets come apart, layer by layer'),('flagellar-stator.jpg','flagellar-stator','Without the part, then with it, in the same views'),('myosin-stroke.png','myosin-stroke','Two states laid over each other')],
 'space':[('weiler-gauge-mobius.png','weiler-gauge','A surface and its flat map; one lizard is followed through both'),('a4bc70a9-torus-a.png','torus','The same field on a torus and unrolled'),('safaie-dynamics.png','safaie-dynamics','One path in two planes, then aligned'),
  ('plenoxels.png','plenoxels','One ray goes through every panel'),('wolf-tomography.png','wolf-tomography','A volume and the projections that it casts'),('frenzel-chiral.png','frenzel-chiral','A field on the real structure, and its simplest path')]}
-EXAMPLES = {name: (k % 2 * 960, k // 2 * 500, 960, 500) for k, name in enumerate(['pin-lock', 'double-descent', 'edge-of-stability', 'rectified-flow', 'attention-scaling', 'rotary-positions', 'speculative-decoding', 'checkpointing'])}
+EXAMPLES = {'where-it-rests': 'No run stops where the theory says that none can', 'momentum-plateau': 'Each pixel is a run; the problem is a bar that must fit', 'adam-spike': 'The outcome above its hidden cause, and the moment', 'way-round': 'The measured loss as a surface, two routes on it',
+ 'mirror': 'The geometry, then the law in the same colours', 'signal-escapes': 'One eigenvalue leaves the crowd, and the signal appears', 'pin-lock': 'A device cut open: working, and stuck for one reason'}
 
 
 def place(sheet, file, x, y, w, h):
@@ -56,7 +57,8 @@ for name, marks in (('contours', every[:12]), ('contours-more', every[12:])):
         d.text((x, y + 374), textwrap.fill(m['see'], 74), font=HOW, fill='#16263f', spacing=3)
         d.text((x, y + 454), textwrap.fill('How: ' + m['how'], 74), font=HOW, fill='#0b6e6e', spacing=3)
     sheet.save(ROOT / f'atlas/{name}.jpg', quality=90)
-sheet = Image.new('RGB', (1920, 2000), 'white'); d = ImageDraw.Draw(sheet)
-for name, (x, y, w, h) in EXAMPLES.items():
-    place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 50, w - 40, h - 60); d.text((x + 20, y + 12), name + '/', font=BOLD, fill='#5f3dba')
+sheet = Image.new('RGB', (2000, -(-len(EXAMPLES) // 2) * 440), 'white'); d = ImageDraw.Draw(sheet)
+for k, (name, idea) in enumerate(EXAMPLES.items()):
+    x, y = k % 2 * 1000, k // 2 * 440
+    place(sheet, ROOT / 'examples' / name / 'figure.png', x + 20, y + 66, 960, 360); d.text((x + 20, y + 8), name + '/', font=BOLD, fill='#5f3dba'); d.text((x + 20, y + 38), idea, font=PLAIN, fill='#16263f')
 sheet.save(ROOT / 'examples/sheet.jpg', quality=90)

@@ -1,1 +1,0 @@
-Why checkpointing saves memory. Height: layer inputs held in memory. Time runs to the right, one layer per step, in a network of 16 layers. Going back needs the input of every layer. Kept inputs are blue, recomputed ones orange. Derived by counting: 32 steps and a peak of 16, against 44 steps and a peak of 7.
